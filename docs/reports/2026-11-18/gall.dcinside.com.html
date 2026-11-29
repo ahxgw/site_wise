@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gall.dcinside.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-11-18</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>gall.dcinside.com</h1>
+      <p class="lede">DC Inside's gallery host: about 94K Korean forum boards whose posts are reachable only through list pages, not sitemaps.</p>
+      <div class="tag-row">
+        <span class="tag">Forum / community</span>
+        <span class="tag">Korean</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+      <p class="muted">Backfill note: this report fills the missing 2026-11-18 slot. Probes ran on 2026-11-29.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>DC Inside is a Korean anonymous-posting community made of topic "galleries" (boards). Each gallery is a numbered post stream with comments and uploaded images. For an index builder the unit that matters is the post, but the sitemaps list only galleries, so post discovery needs list-page walks.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>gall.dcinside.com</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://gall.dcinside.com</dd></div>
+        <div><dt>Category</dt><dd>Forum / community</dd></div>
+        <div><dt>Grouped hosts</dt><dd>None grouped. Image hosts <code>dcimg2.dcinside.com</code>, <code>zzbang.dcinside.com</code> and static hosts are noted below.</dd></div>
+        <div><dt>Owner</dt><dd>DC Inside Inc.; a 2025-08 press report says a sale was being pursued, outcome not found <a href="https://www.heraldk.com/article/2025080720032197824">Herald</a> <span class="evidence open">open</span></dd></div>
+        <div><dt>Founded / launched</dt><dd>Community opened 1999 per the same press report; company registered 2010-12 per <a href="https://thevc.kr/dcinside">The VC</a> <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Business model</dt><dd>Advertising on community pages <span class="evidence inferred">inferred</span> Basis: page HTML loads ad-script hosts and no paywall or login gate appeared on any probed list or post page.</dd></div>
+        <div><dt>Scale anchor</dt><dd>2025 revenue 27.5B KRW, operating profit 11.0B KRW per <a href="https://thevc.kr/dcinside/financials">The VC</a> <span class="evidence verified">verified</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <p class="muted">Gallery counts are Site Wise measurements of the four robots.txt sitemaps.</p>
+      <dl class="fact-list">
+        <div>
+          <dt>Galleries in sitemaps</dt>
+          <dd>93,747 unique gallery URLs as of 2026-11-29 (2,656 + 40,000 + 27,814 + 23,277), calculated by Site Wise. Probe Log row 3 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Main galleries</dt>
+          <dd>2,652 <code>/board/lists/</code> URLs plus 4 portal URLs in <code>main_gall.xml</code>, 2026-11-29. Probe Log row 3 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Post-number depth, busiest sampled boards</dt>
+          <dd>Minor gallery <code>chzzk</code> top post no. 12,529,725; <code>dcbest</code> top post no. 482,414, both read from list pages on 2026-11-29. Probe Log row 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Revenue / operating profit, 2025</dt>
+          <dd>27.5B KRW / 11.0B KRW. <a href="https://thevc.kr/dcinside/financials">The VC</a> <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations made for this report. These are the only rows that may back a <em>verified</em> tag without an external link.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe"><code>curl -s https://gall.dcinside.com/robots.txt</code></td><td data-label="Observation">200, 4,575 bytes, nginx, <code>last-modified</code> 2026-05-26. Blocks 14 AI/other crawlers outright (GPTBot, ClaudeBot, anthropic-ai, Claude-Web, Google-Extended, Applebot-Extended, CCBot, Bytespider, Amazonbot, Meta-ExternalAgent, cohere-ai, PerplexityBot, three Baiduspider variants). Everyone else: <code>Allow: /</code> with per-gallery and per-post Disallows and 4 Sitemap lines.</td></tr>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe"><code>curl -sI -A Mozilla/5.0 https://gall.dcinside.com/</code></td><td data-label="Observation">200 over HTTP/2, nginx, no CDN header seen. Sets <code>PHPSESSID</code> and <code>ci_c</code> cookies on first hit; home HTML 792,647 bytes.</td></tr>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe">Sitemap census of <code>/_seo/{main_gall,mgall_gall1,mgall_gall2,migall_gall}.xml</code></td><td data-label="Observation">All 200. 2,656 / 40,000 / 27,814 / 23,277 unique locs, all with <code>lastmod</code> 2026-11-29. Every loc is a gallery list URL (<code>/board/</code>, <code>/mgallery/board/</code>, <code>/mini/board/</code>); no post URLs. <code>mgall_gall1</code> is exactly 40,000 so it may be capped (see Open Questions).</td></tr>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe">Structured-data and meta sample on <code>dc_challenge</code> list and post no. 1</td><td data-label="Observation">List and post pages carry self-referencing canonical and OpenGraph tags. The only JSON-LD is a BreadcrumbList (4 levels); no <code>DiscussionForumPosting</code> or <code>Comment</code> types.</td></tr>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe">List pages of <code>dcbest</code> and minor gallery <code>chzzk</code></td><td data-label="Observation">Both 200 (about 250KB each); post numbers present in <code>gall_num</code> cells. Top numbers 482,414 and 12,529,725 respectively.</td></tr>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe">One anonymous POST to <code>/board/comment/</code> with an unrelated token value</td><td data-label="Observation">200 JSON with <code>total_cnt</code> 356 and comment objects (id, nick, <code>reg_date</code>, memo). Comments are retrievable without login or a valid session token for that post.</td></tr>
+            <tr><td data-label="Date">2026-11-29</td><td data-label="Probe">Asset hosts seen in post HTML</td><td data-label="Observation"><code>dcimg2.dcinside.com</code> (uploads), <code>zzbang.dcinside.com</code> (gallery og:image), <code>nstatic</code> and <code>wstatic</code> (static).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects</th><th>Path</th><th>Auth</th><th>License</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text</td><td data-label="Objects">Posts per gallery, post numbers up to 12.5M on the largest sampled board</td><td data-label="Path">List-page walk, then <code>/board/view/?id=&amp;no=</code>; galleries from sitemaps</td><td data-label="Auth">None seen on sampled pages; rate limit not measured</td><td data-label="License">No license page read; robots disallows AI crawlers <span class="evidence open">open</span></td><td data-label="Freshness">Sitemap lastmod is the crawl day for every URL, so it carries no signal</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects">Uploads in posts</td><td data-label="Path">Parse post HTML for <code>dcimg2</code> URLs</td><td data-label="Auth">Not tested</td><td data-label="License">User-uploaded, rights unknown</td><td data-label="Freshness">Tied to post lifetime</td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects">Not measured</td><td data-label="Path">Open</td><td data-label="Auth">Open</td><td data-label="License">Open</td><td data-label="Freshness">Open</td></tr>
+            <tr><td data-label="Modality">Audio</td><td data-label="Objects">Not measured</td><td data-label="Path">Open</td><td data-label="Auth">Open</td><td data-label="License">Open</td><td data-label="Freshness">Open</td></tr>
+            <tr><td data-label="Modality">Comments</td><td data-label="Objects">356 on the one probed post</td><td data-label="Path">Anonymous POST <code>/board/comment/</code>, paged JSON</td><td data-label="Auth">None observed</td><td data-label="License">User content</td><td data-label="Freshness">Live; deletes carry a <code>del_yn</code> flag</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects">93,747 galleries</td><td data-label="Path">Sitemaps, then list-page headers and OpenGraph</td><td data-label="Auth">None</td><td data-label="License">Metadata only</td><td data-label="Freshness">Daily</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Key is (gallery type, gallery id, post no). The type is the path prefix: none for main, <code>/mgallery/</code> for minor, <code>/mini/</code> for mini. Canonical tag is self-referencing and keeps the query string, so the same id could exist across types <span class="evidence open">open</span>.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>The post with its comment thread. Gallery pages work as entity cards.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Post number joins post, comments and images; gallery id joins posts to gallery metadata. Both observed in URLs and POST fields.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>Post body HTML. OpenGraph description is a truncated copy of the body.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Because lastmod is uniform, change detection has to come from list-page post numbers and dates (<code>gall_date</code>).</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Not measured. Robots.txt hand-lists galleries and single posts as disallowed, which shows takedown requests are handled by robots edits <span class="evidence inferred">inferred</span> Basis: the Disallow list names individual post numbers such as <code>hajungwoo&amp;no=12995</code>.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Not probed.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Korean slang and topic-board queries <span class="evidence inferred">inferred</span> Basis: gallery names in sitemaps are Korean topic names such as streaming, games and stocks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> post plus comments.</li>
+        <li><strong>Primary keys &amp; joins:</strong> (type, gallery id, post no); images join through post HTML.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) sitemaps for the 93.7K gallery seed, no auth; 2) list-page walks per gallery for post numbers, coverage ceiling the board's retained history; 3) comment POST per post.</li>
+        <li><strong>Recrawl cadence:</strong> hot galleries hourly on list pages; the rest weekly, from observed post-number growth.</li>
+        <li><strong>Derivatives to generate:</strong> Korean tokenization for text; OCR on uploaded images only after a hit-rate sample.</li>
+        <li><strong>Demo to build:</strong> gallery list walk that reconstructs a day of posts for one board and joins their comments.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The robots.txt already disallows AI crawlers and will likely grow; check it per crawl run.</li>
+        <li>An ownership change (sale reported in 2025) could alter terms and access.</li>
+        <li>The comment endpoint is a private AJAX interface and can change without notice.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://thevc.kr/dcinside">The VC company profile</a>, <a href="https://thevc.kr/dcinside/financials">financials</a></li>
+        <li><a href="https://www.heraldk.com/article/2025080720032197824">Herald Business, 2025-08-07</a></li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>Ad-funded. <em>Basis:</em> ad-script hosts in HTML and no login or paywall on probed pages.</li>
+        <li>Takedowns handled via robots.txt edits. <em>Basis:</em> per-post Disallow lines.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>Is <code>mgall_gall1.xml</code> truncated at 40,000? Probe a possible <code>mgall_gall3.xml</code> and compare against minor-gallery counts shown on the portal.</li>
+        <li>Who owns DC Inside now, and who is CEO? A post on the site is signed by a CEO named differently from The VC's record; check the 2026 corporate registry or a filing.</li>
+        <li>What is the request rate before blocking? Walk 200 list pages at 1 req/s and watch status codes.</li>
+        <li>How many posts exist in total? Sample random post numbers on 30 galleries to estimate density and deletion.</li>
+        <li>What is the video and audio share of posts? Parse 500 post bodies for media tags.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
