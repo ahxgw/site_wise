@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>learn.microsoft.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-11-30</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>learn.microsoft.com</h1>
+      <p class="lede">Microsoft Learn lists 5.2M English sitemap URLs, serves Markdown on request, runs a keyless search API and an open MCP server, under restrictive terms.</p>
+      <div class="tag-row">
+        <span class="tag">Technical documentation</span>
+        <span class="tag">Training &amp; certification</span>
+        <span class="tag">Q&amp;A forum</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Microsoft Learn is Microsoft's single home for product documentation, API reference, self-paced training, certification pages, Microsoft Q&amp;A and the Shows video library. The old <code>docs.microsoft.com</code> host now 301s to it (Probe Log row 12), and the robots.txt header comment is dated 08/19/2022 (row 1). For an index builder it is the most machine-friendly large site examined so far: robots.txt has no AI-crawler rules, every article can be fetched as Markdown with source-repo metadata, the search backend is a public JSON API, and Microsoft ships an anonymous MCP server over the same content. The weight sits in generated API reference (.NET alone is 2.9M English URLs) and in a 4M-URL Q&amp;A forum. The catch is legal: the site's terms bar copying, while the source repositories are CC-BY-4.0.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>learn.microsoft.com (302 from <code>/</code> to <code>/en-us/</code>, Probe Log row 2)</dd></div>
+        <div><dt>Canonical URL</dt><dd><code>/{locale}/{product}/{path}</code> · <code>/{locale}/answers/questions/{id}/{slug}</code> · <code>/{locale}/training/modules/{uid}/</code></dd></div>
+        <div><dt>Category</dt><dd>Documentation, training, Q&amp;A, video</dd></div>
+        <div><dt>Grouped hosts</dt><dd>None in the candidate list. <code>docs.microsoft.com</code> is a redirect-only legacy host (row 12)</dd></div>
+        <div><dt>Owner</dt><dd>Microsoft (Terms of Use at <a href="https://learn.microsoft.com/en-us/legal/termsofuse">/legal/termsofuse</a> <span class="evidence verified">verified</span>)</dd></div>
+        <div><dt>Business model</dt><dd>Free support surface for Microsoft products and certification funnel; no ad scripts in the CSP script-src list (row 2) <span class="evidence inferred">inferred</span>. Basis: the CSP allowlist names Clarity, Arkose and a fraud-metrics host but no ad network.</dd></div>
+        <div><dt>Scale anchor</dt><dd>5.19M English documentation URLs in sitemaps plus ~1.9M English Q&amp;A URLs (Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <p class="muted">All counts are Site Wise measurements on 2026-11-30 UTC (Probe Log). Sitemap entries are a lower bound on indexable URLs. No official audience figure was found; see Open Questions.</p>
+      <dl class="fact-list">
+        <div>
+          <dt>Sitemap structure</dt>
+          <dd>5,547 child sitemaps across 70 locales, listed by one index. 356 are en-us. Probe Log row 3 (calculated by Site Wise) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>English documentation URLs</dt>
+          <dd>5,188,883 URLs in 356 en-us parts, none empty, none failed (calculated by Site Wise). Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Where the English URLs sit</dt>
+          <dd><code>dotnet</code> 2,910,212 (56%); <code>previous-versions</code> 1,096,709 (21%); <code>openspecs</code> 197,869; <code>javascript</code> 138,351; <code>windows</code> 132,970; <code>azure</code> 84,414. 3,355,008 URLs (65%) carry a <code>?view=</code> moniker (calculated by Site Wise). Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Locale variants listed</dt>
+          <dd>24,102,614 hreflang alternate links on the 5.19M English entries, 4.65 per URL (calculated by Site Wise). Translation coverage is therefore partial and uneven. Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap lastmod</dt>
+          <dd>3,560,422 English entries (69%) have a 2026 lastmod and 992,264 have 2021. The newest value is 2026-12-10, ten days after the probe (calculated by Site Wise). Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Q&amp;A questions</dt>
+          <dd>80 sitemap parts: parts 1–38 en-us, then 42 other-locale parts; parts 1, 2 and 40 hold exactly 50,000 URLs and part 80 holds 16,184. Total ≈3.97M, assuming parts 3–79 are full (calculated by Site Wise). Probe Log row 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Search index by type (en-us)</dt>
+          <dd><code>search=*</code> returned 6,717,988 results: Reference 3,074,692; QnA 2,846,041; Documentation 733,295; ConceptualChunk 37,407; Show 21,348; Training 4,683; Credential 522. Probe Log row 7 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Training catalog (en-us)</dt>
+          <dd>3,506 modules, 28,303 units, 841 learning paths, 153 certifications, 143 exams, 136 courses, 37 applied skills. Catalog JSON is 3.27MB. Probe Log row 8 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Shows (video)</dt>
+          <dd>21,358 <code>/shows/</code> URLs and 18,704 <code>video:video</code> tags across the en-us sitemaps (calculated by Site Wise). Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Markdown vs HTML weight</dt>
+          <dd>One article: 32,534 bytes as Markdown against 88,609 as HTML. The .NET <code>System.String</code> page is 606,195 bytes of HTML. Probe Log rows 10–11 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Source repositories</dt>
+          <dd>The MicrosoftDocs GitHub org lists 688 public repos; <code>azure-docs</code> is CC-BY-4.0, not archived, last pushed 2026-11-29. <a href="https://api.github.com/orgs/MicrosoftDocs">GitHub API</a> <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations on 2026-11-30 UTC from a US egress with a generic browser UA, paced 1–3s apart (the sitemap census at 1s). No 403, 429 or challenge appeared. DNS probe skipped: <code>dig</code> returns implausible IPs in this sandbox, so hosting comes from response headers.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>curl -sL https://learn.microsoft.com/robots.txt</code></td><td data-label="Observation">765 bytes, one <code>*</code> group, comment dated 08/19/2022. Disallows only Q&amp;A account, user, sort, search and comment paths, <code>/*/opbuildpdf/</code>, <code>/*/search/?*terms</code>, <code>/api/nextsteps/*</code> and <code>/api/attachments/*</code>. No named agents: GPTBot, ClaudeBot, PerplexityBot and Google-Extended are all unrestricted. Two <code>Sitemap:</code> lines (main index and Q&amp;A index). <code>/api/search</code>, <code>/api/catalog</code> and <code>/api/mcp</code> are not disallowed.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>curl -sI https://learn.microsoft.com/</code> and <code>/en-us/azure/</code></td><td data-label="Observation"><code>/</code> returns 302 to <code>/en-us/</code>. The article returns 200, 673,074 bytes, <code>cache-control: public, max-age=386</code>, <code>akamai-cache-status: Hit from child</code>, <code>x-azure-ref</code> (Azure Front Door), <code>last-modified</code> and an ETag, so conditional requests are possible. <code>x-buildversion: 0.4.03603.8379-b7d5d6ac</code>. The CSP allows <code>clarity.ms</code>, Arkose and <code>online-metrix.net</code>.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>curl</code> on <code>/_sitemaps/sitemapindex.xml</code></td><td data-label="Observation">661,616 bytes, 5,547 child entries with lastmod, 2021-10-20 to 2026-11-19. Children are named <code>{product}_{locale}_{n}.xml</code>: 199 product prefixes (dotnet 945 parts, javascript 305, azure 184, windows 174, previous-versions 132) and 70 locales (zh-cn 644, en-us 356, fr-fr 251, ja-jp 251).</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe">Python census of all 356 en-us children, 1 req/s, gzip</td><td data-label="Observation">356 of 356 fetched, 221MB compressed and 5.05GB raw XML. Parts are size-capped, not count-capped: 2,832 to 45,853 URLs (<code>azure_en-us_1</code> 2,832; <code>previous-versions_en-us_1</code> 45,853; <code>dotnet_en-us_1</code> 22,000). Totals in Verified Metrics. Each entry has lastmod and hreflang alternates; some carry <code>video:video</code>. Served gzip-compressed even from a plain GET with <code>Accept-Encoding: gzip</code>.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>curl</code> on <code>/answers/sitemaps/sitemap.xml</code>, parts 1, 2, 40, 80 and 80 ranged first bytes</td><td data-label="Observation">80 parts; index lastmods seen range from 2025-10-28 (part 6) to 2026-11-29. Parts hold 50,000 URLs, one locale per part: 1–38 en-us, 39–42 es-es, 43–45 fr-fr, 46–48 de-de, through 80 th-th. Part 1 lastmods are all 2026, mostly 2026-11-29 (recently active threads first). en-us IDs run 241 to 6,085,946 in the sampled parts.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>/api/search?search=…&amp;locale=en-us&amp;$top=…</code></td><td data-label="Observation">Keyless JSON. Fields: <code>title, url, displayUrl, description, descriptions, lastUpdatedDate, breadcrumbs, category, products</code>. <code>$top</code> is capped at 30 and <code>$skip</code> at 100,000 (both rejected with a 400 naming the range). <code>facet=category</code> and <code>facet=products</code> return counts; <code>$filter=category eq 'Show'</code> works. <code>search=zzzqqq1234xx</code> returns 0, so matching is not a free-for-all. Roughly a dozen calls at 2s intervals all returned 200 (the over-cap ones returned 400).</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>/api/catalog/?locale=en-us</code></td><td data-label="Observation">200, 3,265,626 bytes, <code>access-control-allow-origin: *</code>, <code>cache-control: public, max-age=86398</code>. Keys: modules, units, learningPaths, appliedSkills, certifications, exams, courses, products (61), roles (35), subjects, levels. Module fields include <code>uid, summary, levels, roles, products, duration_in_minutes, popularity, last_modified, url, units</code>. All 3,506 module <code>last_modified</code> values fall between 2026-10-22 and 2026-11-28. <code>locale=fr-fr</code> returned 3,519 modules.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe">POST <code>/api/mcp</code> (JSON-RPC <code>initialize</code>, <code>tools/list</code>, one <code>tools/call</code>)</td><td data-label="Observation">Streamable HTTP, no auth, returns an <code>mcp-session-id</code>. Server name "Microsoft Learn MCP Server". Three tools: <code>microsoft_docs_search</code> (query), <code>microsoft_code_sample_search</code> (query, language), <code>microsoft_docs_fetch</code> (url). A search call for "azure functions timeout" returned 10 chunks of up to 500 tokens, each with <code>title, content, contentUrl</code> (anchor-level URLs). A plain GET returns 405 with a pointer to the <code>microsoftdocs/mcp</code> repo. <code>docs_fetch</code> was not called.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>curl -H "Accept: text/markdown"</code> on an article</td><td data-label="Observation">200 <code>text/markdown; charset=utf-8</code>, 32,534 bytes, <code>text/plain</code> gets the same. The page's HTML head also carries <code>markdown_url</code> = <code>…?accept=text/markdown</code>. YAML frontmatter holds <code>title, canonicalUrl, description, ms.topic, ms.date, ms.service, author, ms.author, locale, document_id, updated_at, original_content_git_url, git_commit_id, depot_name</code>. Suffixing <code>.md</code> to the URL returns 404.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe">Structured-data sample, 15 pages (docs, .NET API, training module and path, certification, Q&amp;A, Shows, previous-versions, REST, PowerShell, Win32, Entra, samples, ARM template)</td><td data-label="Observation">15 of 15 returned 200. JSON-LD on 1 of 15 (the Q&amp;A page, <code>QAPage</code> with question, accepted answer, author id, <code>updatedAt</code>); 0 of 14 docs-type pages carry JSON-LD. All 15 have OpenGraph. 14 of 15 expose <code>updated_at</code> and <code>original_content_git_url</code>; <code>ms.date</code> on 11. Articles expose <code>word_count</code>, <code>source_path</code>, <code>document_id</code>. No <code>rel=alternate hreflang</code> in the HTML; locale links live only in sitemaps.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe"><code>curl -sI</code> on legacy and alias URLs</td><td data-label="Observation"><code>docs.microsoft.com/en-us/azure/…</code> returns 301 to learn. A locale-less path returns 302 to <code>/en-us/…</code>. <code>/en-us/questions/5600000</code> is 404 while <code>/en-us/answers/questions/5600000/</code> resolves to a slugged URL, though the JSON-LD <code>@id</code> still uses the old <code>/en-us/questions/…</code> form. <code>/llms.txt</code> and <code>/en-us/azure/feed.xml</code> are 404; <code>/en-us/answers/feed</code> returns an HTML page, not a feed.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe">GitHub API <code>/repos/MicrosoftDocs/azure-docs/license</code>; fetch of <code>/legal/termsofuse</code></td><td data-label="Observation">Repo license CC-BY-4.0. The Terms of Use page (54,687 bytes) limits the Services to personal, non-commercial use and says users may not copy, distribute, publicly display, reproduce or create derivative works without Microsoft's prior written consent. It has no clause naming robots, crawlers or AI.</td></tr>
+            <tr><td data-label="Date">2026-11-30</td><td data-label="Probe">Search facet plus Shows page</td><td data-label="Observation"><code>search=*</code> facets match the sitemap closely for Shows (21,348 vs 21,358). A sampled Shows episode page had no <code>.mp4</code>, <code>.vtt</code> or <code>.m3u8</code> URL in its static HTML, so the video asset path was not resolved.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">Counts are the measured figures in Verified Metrics. English is the base locale; other locales are partial.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects</th><th>Best path</th><th>Auth &amp; quota</th><th>License</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text: conceptual docs</td><td data-label="Objects">~0.73M Documentation in search; ~2M en-us URLs outside <code>dotnet</code> and <code>previous-versions</code> (calculated)</td><td data-label="Best path">Sitemap URLs, fetched with <code>Accept: text/markdown</code>; MCP <code>microsoft_docs_fetch</code> as a fallback</td><td data-label="Auth &amp; quota">None observed; no 429 at 1–3s pacing. Markdown gives frontmatter and git SHA <span class="evidence verified">verified</span></td><td data-label="License">Repos CC-BY-4.0; site terms say non-commercial only. Conflict unresolved</td><td data-label="Freshness">Per-page <code>updated_at</code> and sitemap lastmod; 69% of URLs show 2026 lastmod</td></tr>
+            <tr><td data-label="Modality">Text: API reference</td><td data-label="Objects">~3.07M Reference in search; 2.91M <code>dotnet</code> URLs in sitemaps</td><td data-label="Best path">Sitemap parts <code>dotnet_en-us_*</code> (945 parts across locales); moniker-aware canonicalization needed</td><td data-label="Auth &amp; quota">None observed; HTML pages reach 606KB, so Markdown is the cheaper path</td><td data-label="License">Same split as above</td><td data-label="Freshness">Regenerated per package version; 65% of URLs carry a <code>?view=</code> moniker</td></tr>
+            <tr><td data-label="Modality">Text: previous versions</td><td data-label="Objects">1.10M en-us URLs</td><td data-label="Best path">Sitemap parts <code>previous-versions_en-us_*</code></td><td data-label="Auth &amp; quota">None observed</td><td data-label="License">Same</td><td data-label="Freshness">Several index entries have lastmod in 2021–2024 (row 3), so parts are low-churn <span class="evidence verified">verified</span></td></tr>
+            <tr><td data-label="Modality">Comments / Q&amp;A</td><td data-label="Objects">~1.9M en-us questions (38 parts); ≈3.97M all locales; 2.85M QnA in search</td><td data-label="Best path">Q&amp;A sitemap parts, then page JSON-LD <code>QAPage</code></td><td data-label="Auth &amp; quota">None observed for reading. Author id and name appear in the JSON-LD</td><td data-label="License">User-generated; terms unclear; personal data present</td><td data-label="Freshness">Part 1 is mostly 2026-11-29; threads keep changing</td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects">21,358 Shows URLs; 18,704 <code>video:video</code> tags in sitemaps</td><td data-label="Best path">Shows pages and sitemap video tags; asset and caption URLs not resolved (open)</td><td data-label="Auth &amp; quota">Open</td><td data-label="License">Open</td><td data-label="Freshness">Sampled Shows results carry lastUpdatedDate from 2024-05 to 2025-11</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects">Catalog: 3,506 modules, 28,303 units, 841 paths, 153 certifications, 143 exams</td><td data-label="Best path"><code>/api/catalog/</code> in one 3.27MB request</td><td data-label="Auth &amp; quota">None; CORS open; daily cache</td><td data-label="License">Terms apply; no API licence found</td><td data-label="Freshness">Cache max-age ~24h</td></tr>
+            <tr><td data-label="Modality">Code samples</td><td data-label="Objects">Count open</td><td data-label="Best path">MCP <code>microsoft_code_sample_search</code> (language filter); sample repos</td><td data-label="Auth &amp; quota">None observed</td><td data-label="License">Open</td><td data-label="Freshness">Open</td></tr>
+            <tr><td data-label="Modality">Images, audio</td><td data-label="Objects">Open</td><td data-label="Best path">OpenGraph image on every sampled page; in-article media not enumerated; no audio category in search facets</td><td data-label="Auth &amp; quota">Open</td><td data-label="License">Open</td><td data-label="Freshness">Open</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The same page lives at <code>/{locale}/…</code> with <code>?view={moniker}</code> variants (65% of en-us URLs). Markdown frontmatter has <code>document_id</code> and <code>document_version_independent_id</code>; the second looks like the dedup key across monikers <span class="evidence inferred">inferred</span>. Basis: one page, same value in HTML meta and Markdown frontmatter, name says version-independent.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>Article by heading section. The MCP server already returns anchor-level chunks of up to 500 tokens (row 9), and search has a 14K-object <code>ConceptualChunk</code> type, which shows how Microsoft chunks. Q&amp;A: question plus accepted answer.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Article to source file via <code>original_content_git_url</code> and <code>git_commit_id</code>: a stable key to the CC-BY repo. Module <code>uid</code> joins catalog to training pages. Product facets join search to catalog <code>products</code>. Shows to video asset: open.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>Markdown body over HTML: the HTML is 2.7x heavier on the sampled article (row 11) and carries UI chrome ("Summarize this article for me" appears in search descriptions). The search <code>description</code> field is derived from page text, not curated.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Sitemap lastmod is the change signal, and it is not fully trustworthy: the newest value is ten days in the future (row 4). Pair it with the page's <code>updated_at</code> and <code>ETag</code>.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Docs are first-party and low-spam. Q&amp;A mixes Microsoft staff, "Independent Advisor" answers (JSON-LD <code>authorRole</code>) and user text; weight by <code>authorRole</code>.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Internal search is semantic (<code>searchType: semantic</code>) with synonyms, and it is deep-pageable to only 100,030 results per query. A full export through search alone is not possible; the sitemap is the enumerator.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> heading-level section of a Markdown article; question-with-accepted-answer for Q&amp;A; module and unit for training.</li>
+        <li><strong>Primary keys &amp; joins:</strong> <code>document_version_independent_id</code> for articles, <code>git_commit_id</code> for provenance, <code>uid</code> for training, numeric ID for Q&amp;A.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) Sitemap enumeration, then Markdown fetch: ceiling 5.19M English URLs plus ~1.9M Q&amp;A, about 5GB of sitemap XML to refresh. 2) MCP search and fetch for on-demand grounding, not bulk. 3) Catalog JSON for training entities, one request. 4) The CC-BY-4.0 GitHub repos for bulk source text without hitting the site, subject to the licence review below.</li>
+        <li><strong>Recrawl cadence:</strong> Q&amp;A part 1 daily; catalog daily; en-us docs weekly by lastmod diff; <code>previous-versions</code> monthly (low churn).</li>
+        <li><strong>Derivatives to generate:</strong> section embeddings from Markdown; moniker-collapsed canonical per article; no ASR until Shows video and caption URLs are resolved.</li>
+        <li><strong>Demo to build:</strong> a Markdown-only section index of one product folder (for example <code>/azure/azure-functions/</code>) with a diff against MCP search results.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Terms of Use limit use to personal, non-commercial and require written consent for reproduction (row 12); the GitHub licence is CC-BY-4.0. Which governs a derived index is a legal question, not a technical one.</li>
+        <li>Markdown-by-Accept-header and the MCP server are young interfaces with no documented stability guarantee found; the <code>.md</code> suffix already 404s.</li>
+        <li>Search caps ($top 30, $skip 100,000) and the 5GB sitemap set make polite full refresh a multi-hour job at 1 req/s.</li>
+        <li>Akamai and Azure Front Door sit in front (row 2); no challenge was seen, but bot management is present on the edge <span class="evidence inferred">inferred</span>. Basis: the <code>ak_bmsc</code> cookie set on the article response.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://learn.microsoft.com/robots.txt">robots.txt</a>, <a href="https://learn.microsoft.com/_sitemaps/sitemapindex.xml">sitemap index</a> and <a href="https://learn.microsoft.com/answers/sitemaps/sitemap.xml">Q&amp;A sitemap index</a>, fetched 2026-11-30.</li>
+        <li><a href="https://learn.microsoft.com/en-us/legal/termsofuse">Microsoft Learn Terms of Use</a>.</li>
+        <li><a href="https://api.github.com/orgs/MicrosoftDocs">GitHub API, MicrosoftDocs org</a> and <a href="https://github.com/microsoftdocs/mcp">microsoftdocs/mcp</a> (named in the MCP 405 page).</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>Open Questions contain no inferences. The inferences above each carry their basis inline.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>Audience size: no official or estimator figure was collected. Closed by a named third-party estimate, or Microsoft's own disclosure if any.</li>
+        <li>Why search reports 2.85M en-us QnA while the Q&amp;A sitemap holds ~1.9M en-us URLs, and 3.83M non-archive Reference/Documentation/Show/Training/Credential items against ~4.09M non-archive sitemap URLs: diff a sample of search URLs against the sitemap.</li>
+        <li>Shows video and caption URLs: inspect the player network calls for one episode and test for WebVTT.</li>
+        <li>Whether the sitemap's future lastmod (2026-12-10) is scheduled content or clock skew: re-fetch that part after the date passes.</li>
+        <li>Number of in-article images and code samples: crawl Markdown for 1,000 sampled articles and count image and fenced-block syntax.</li>
+        <li>Total across all 70 locales: census a sample of non-en-us parts per locale and scale by part count.</li>
+        <li>Whether the Markdown and MCP paths are covered by the Terms of Use or by the CC-BY-4.0 repo licence: ask Microsoft Learn's legal contact or review the repo LICENSE files and any content-use FAQ.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
