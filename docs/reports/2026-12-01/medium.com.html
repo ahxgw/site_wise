@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>medium.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-01</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>medium.com</h1>
+      <p class="lede">Medium challenges all HTML, yet its open sitemaps list about 39.5M posts and its author and publication feeds serve full-text HTML.</p>
+      <div class="tag-row">
+        <span class="tag">Publishing platform</span>
+        <span class="tag">Long-form text</span>
+        <span class="tag">Paid membership</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Medium is a blogging and long-form publishing platform where individual authors and topical publications post under <code>medium.com/@author/slug-id</code> or <code>medium.com/publication/slug-id</code>. Revenue is memberships plus a Partner Program that pays writers by member reading time, not banner ads (Wikipedia, below). The business facts come from secondary sources and are dated; Medium publishes no current audience figure. For an index builder the site splits in two: the HTML, oEmbed and <code>/_/api/</code> paths sit behind a Cloudflare challenge for plain clients (Probe Log rows 2, 12), while sitemaps, RSS and the image CDN are open (rows 3, 8, 9, 10). Eight AI crawlers are disallowed everywhere except seven marketing pages (row 1).</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>medium.com</dd></div>
+        <div><dt>Canonical URL</dt><dd><code>/@{author}/{slug}-{12-hex id}</code> · <code>/{publication}/{slug}-{id}</code> · <code>/p/{id}</code> (post ID, also the RSS guid)</dd></div>
+        <div><dt>Category</dt><dd>Publishing platform, long-form text</dd></div>
+        <div><dt>Grouped hosts</dt><dd>None in the candidate list. Custom-domain publications are not listed in the sitemap sample (row 4)</dd></div>
+        <div><dt>Owner</dt><dd>A Medium Corporation, privately held; Ev Williams chair, Tony Stubblebine CEO since 2022-07-20 (<a href="https://en.wikipedia.org/wiki/Medium_(website)">Wikipedia</a>, fetched 2026-12-01) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Founded / launched</dt><dd>2012-08-15 (<a href="https://en.wikipedia.org/wiki/Medium_(website)">Wikipedia</a>) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Business model</dt><dd>$5 per month or $50 per year membership, plus Partner Program payouts by member reading (same page). Partner Program terms effective 2024-08-01 are on the <a href="https://help.medium.com/hc/en-us/articles/115011927148">help center</a> <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Scale anchor</dt><dd>~39.5M post URLs in sitemaps, 2006–2026 (calculated by Site Wise, row 5)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <p class="muted">Site Wise measurements are dated 2026-12-01 UTC (Probe Log). No current official audience figure was found; see Open Questions.</p>
+      <dl class="fact-list">
+        <div>
+          <dt>Sitemap structure</dt>
+          <dd>28,408 child sitemaps in one 3.42MB index: posts 10,282; users 5,232; tags 4,317; publications 4,153; lists 1,995; catalogs 1,996; removed-posts 350; topics 75; removed-users 7; staticpaths 1 (calculated by Site Wise). Probe Log row 3 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Post URLs listed, 2006–2026</dt>
+          <dd>~39.5M, estimated from 255 Range-request size reads, one per 30 daily children, divided by 201 bytes per URL (calculated by Site Wise; the ratio comes from six fully downloaded files). Probe Log row 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Recent daily volume</dt>
+          <dd>11,374 post URLs in the 2026-11-29 child; 11,416 on 2026-11-15; 15,435 on 2025-06-10. Sampled-year estimates: 2025 5.25M, 2024 3.98M, 2023 4.50M, 2017 3.65M, 2019 1.88M (calculated by Site Wise). Probe Log rows 4–5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>URL host mix</dt>
+          <dd>88% of 2026-11-29 post URLs are <code>/@author/</code> paths (9,980 of 11,374); the rest are publication paths. All 65K URLs in the eight sampled children stayed on <code>medium.com</code> (calculated by Site Wise). Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Tombstone feed</dt>
+          <dd>350 <code>removed-posts</code> children (2013–2026) and 7 <code>removed-users</code>; the 2026-11-27 removed-posts child lists 4 posts. Probe Log row 6 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Full-text feed items</dt>
+          <dd>10 items per feed; publication feed bodies 9,670–18,566 characters, user feed bodies 713–4,168 (calculated by Site Wise). Probe Log row 9 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Tag-feed latency</dt>
+          <dd>Newest tag-feed item was published 2026-11-30 23:55:02 GMT and the feed built 2026-12-01 00:05:56 GMT, so under 11 minutes. Probe Log row 8 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Historic audience</dt>
+          <dd>60M unique monthly readers, May 2017, a company figure quoted on <a href="https://en.wikipedia.org/wiki/Medium_(website)">Wikipedia</a>; the page notes Medium publishes no official user statistics <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Staff</dt>
+          <dd>77 employees, July 2025, per <a href="https://en.wikipedia.org/wiki/Medium_(website)">Wikipedia</a> <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes ran 2026-12-01 from a plain curl client with a descriptive research UA. Sitemap requests were paced at 1–2 per second with an abort rule on 403/429; none fired.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="#">1</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl -sL https://medium.com/robots.txt</code></td><td data-label="Observation">200, 884 bytes. The <code>*</code> group disallows <code>/m/</code>, <code>/me/</code>, <code>/media/</code>, <code>/r/</code>, <code>/trending</code>, <code>/p/*/share</code>, edit paths and all <code>search?q=</code> forms. It explicitly allows five <code>/_/api/</code> paths (users meta, profile stream, posts responses, responsesStream, related). One group names Amazonbot, Applebot-Extended, Bytespider, ClaudeBot, FacebookBot, GoogleOther, GPTBot and meta-externalagent: <code>Disallow: /</code> with Allow only for <code>/about /business /earn /gift /membership /partner-program /verified-authors</code>. PerplexityBot, CCBot and Google-Extended are not named. Lines also point to the sitemap index and <code>https://medium.com/license.xml</code>.</td></tr>
+            <tr><td data-label="#">2</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl -sI -A "SiteWise research" https://medium.com/</code>, plus an article URL, <code>/oembed</code>, <code>/p/{id}</code>, the three robots-allowed <code>/_/api/</code> paths tried, <code>/license.xml</code>, <code>/llms.txt</code>, <code>/ads.txt</code></td><td data-label="Observation">Every one returned 403 with <code>cf-mitigated: challenge</code> and a 5.4–5.6KB "Just a moment" page; <code>server: cloudflare</code>, HSTS preload, COOP/COEP set. The robots.txt Allow lines therefore do not translate into access for a plain client.</td></tr>
+            <tr><td data-label="#">3</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl https://medium.com/sitemap/sitemap.xml</code> (parse index)</td><td data-label="Observation">200, <code>binary/octet-stream</code>, 3,419,624 bytes, 28,408 children, all with lastmod. Families and counts are in Verified Metrics. Posts children are daily files <code>/sitemap/posts/{yyyy}/posts-{yyyy-mm-dd}.xml</code>, 333 so far in 2026. Bad dates exist: seven 1970 children, one 2030-01-11, one 2041-04-01. Newest lastmods are 2026-11-30.</td></tr>
+            <tr><td data-label="#">4</td><td data-label="Date">2026-12-01</td><td data-label="Probe">Full download of 8 posts children (2007, 2012, 2016, 2020, 2023, 2025, 2026 ×2)</td><td data-label="Observation">All 200. URLs per file: 73; 339; 4,175; 8,980; 13,103; 15,435; 11,416; 11,374. Entries are <code>loc/lastmod/changefreq/priority</code>. In 2026-11-29 the lastmod equals the file date on all 11,374 entries; in 2023, 2025 and 2026-11-15 it equals the file date on 78%, 84% and 89%, the rest on the next day. Priority is 0.1–1.0 in tiers (2026-11-29: 0.2 for 7,684 URLs, 0.5 for 2,286, 0.1 for 1,046, 0.7 for 313); changefreq is <code>daily</code> for 89–91% of the two 2026 files and <code>monthly</code> in older ones.</td></tr>
+            <tr><td data-label="#">5</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl -H "Range: bytes=0-0"</code> on every 30th posts child, 2006–2026 (255 requests, 1 per second)</td><td data-label="Observation">HEAD returns 405, but a one-byte Range returns 206 with <code>Content-Range: bytes 0-0/{total}</code>. All 255 were 206. At 201 bytes per URL the estimate is 39.5M URLs; year estimates (M): 2016 2.48, 2017 3.65, 2018 3.38, 2019 1.88, 2020 2.44, 2021 2.74, 2022 3.04, 2023 4.50, 2024 3.98, 2025 5.25, 2026 (to 11-29) 4.31, all years 2006–2012 together 0.34. Calculated by Site Wise.</td></tr>
+            <tr><td data-label="#">6</td><td data-label="Date">2026-12-01</td><td data-label="Probe">Latest child of each non-post family, full download</td><td data-label="Observation">users 45 URLs (<code>/@name</code>), tags 32 (<code>/tag/{slug}</code>, includes non-Latin slugs), publications 14, catalogs 1 and lists 1 (<code>/@user/list/{12-hex}</code>), removed-posts 4, removed-users 1, topics 1 (2018 file), staticpaths 5. These are single-day samples, not totals.</td></tr>
+            <tr><td data-label="#">7</td><td data-label="Date">2026-12-01</td><td data-label="Probe">Posts children size vs year</td><td data-label="Observation">Per-year means rise from 47 URLs/day (2006) to 10,012 (2017), dip to 5,147 (2019), then reach 14,381 (2025). The cause of the 2018–2019 drop was not checked (Open Questions).</td></tr>
+            <tr><td data-label="#">8</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl https://medium.com/feed/tag/ai</code></td><td data-label="Observation">200, <code>text/xml</code>, <code>cache-control: private, must-revalidate, max-age=900</code>, 10 items, no <code>content:encoded</code>; each body is a 1-line snippet plus "Continue reading". The guid is <code>https://medium.com/p/{12-hex}</code>; items carry <code>pubDate</code>, <code>atom:updated</code>, up to five <code>category</code> tags and <code>dc:creator</code>. The channel advertises a WebSub hub at <code>medium.superfeedr.com</code>. Item links carry a <code>?source=rss</code> parameter.</td></tr>
+            <tr><td data-label="#">9</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl https://medium.com/feed/@manasisuresh47</code> and <code>/feed/daily-post-of-ai</code></td><td data-label="Observation">Both 200 with 10 items and <code>content:encoded</code> on every item: 713–4,168 characters for the user feed, 9,670–18,566 for the publication feed. Content is plain HTML (<code>h3 p img figure em strong a hr</code>) with images pointing at <code>cdn-images-1.medium.com</code>. No "Continue reading" stub in either. Whether member-only stories are truncated here was not tested.</td></tr>
+            <tr><td data-label="#">10</td><td data-label="Date">2026-12-01</td><td data-label="Probe"><code>curl -sIL</code> on <code>cdn-images-1.medium.com/max/1024/…</code> and <code>miro.medium.com/v2/resize:fit:1024/…</code></td><td data-label="Observation">The legacy host 301s to <code>miro.medium.com/v2/resize:fit:1024/{id}</code>. That responds 200 <code>image/png</code>, 736,492 bytes, <code>cache-control: public, max-age=31536000</code>, an ETag, <code>access-control-allow-origin: *</code>. No challenge on the image host.</td></tr>
+            <tr><td data-label="#">11</td><td data-label="Date">2026-12-01</td><td data-label="Probe">Wayback CDX and <code>web/2id_/</code> for the 2026-11-29 sample post</td><td data-label="Observation">CDX returned <code>[]</code> and the <code>id_</code> fetch returned 404: a two-day-old post is not archived. An <code>@*</code> prefix query for November 2026 returned an empty body, which is not evidence either way.</td></tr>
+            <tr><td data-label="#">12</td><td data-label="Date">2026-12-01</td><td data-label="Probe">Headers on <code>/feed/…</code> and <code>/sitemap/…</code></td><td data-label="Observation">Same Cloudflare edge, but no challenge for feeds, sitemaps or the image host with the same client. The challenge is path-scoped, not IP-scoped.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">Paths marked open worked for a plain client on 2026-12-01. "Walled" means the HTML sits behind a Cloudflare challenge (row 2).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; count</th><th>Best path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Post text</td><td data-label="Objects &amp; count">~39.5M listed URLs (row 5)</td><td data-label="Best path">URL discovery from daily sitemaps; full text from <code>/feed/@author</code> and <code>/feed/{publication}</code> for the latest 10 items (row 9). Article HTML is walled.</td><td data-label="Auth &amp; quota">No auth on feeds or sitemaps. Feed depth is 10 items, so back catalog needs another source (open).</td><td data-label="License / display">Eight AI crawlers named in robots.txt are disallowed (row 1). Content license not read: <code>license.xml</code> returned the challenge (row 2).</td><td data-label="Freshness">Tag feed lag under 11 minutes (Metrics). Daily sitemap child per date.</td></tr>
+            <tr><td data-label="Modality">Post metadata</td><td data-label="Objects &amp; count">Same URLs; tag, author, time</td><td data-label="Best path">Tag feeds (<code>/feed/tag/{slug}</code>) give title, creator, up to five categories, snippet, <code>pubDate</code> (row 8)</td><td data-label="Auth &amp; quota">Open; 15 min <code>max-age</code></td><td data-label="License / display">Snippet only in tag feeds</td><td data-label="Freshness">Minutes</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects &amp; count">Embedded in posts; no total</td><td data-label="Best path"><code>miro.medium.com/v2/resize:fit:{w}/{id}</code>, ID taken from feed HTML (rows 9, 10)</td><td data-label="Auth &amp; quota">Open, CORS <code>*</code>, 1-year cache</td><td data-label="License / display">Author-owned; bulk mirroring needs a rights review (default assumption)</td><td data-label="Freshness">Immutable by ID <span class="evidence inferred">inferred</span>. Basis: one-year <code>max-age</code> and an ETag on the sampled object (row 10).</td></tr>
+            <tr><td data-label="Modality">Video / audio</td><td data-label="Objects &amp; count">Not measured</td><td data-label="Best path">None probed</td><td data-label="Auth &amp; quota">-</td><td data-label="License / display">-</td><td data-label="Freshness">Open (see Open Questions)</td></tr>
+            <tr><td data-label="Modality">Comments / responses</td><td data-label="Objects &amp; count">Not measured</td><td data-label="Best path">robots.txt allows <code>/_/api/posts/*/responses</code>, but the call returned the challenge (row 2)</td><td data-label="Auth &amp; quota">Walled for plain curl</td><td data-label="License / display">-</td><td data-label="Freshness">Open</td></tr>
+            <tr><td data-label="Modality">Authors, publications, tags, lists</td><td data-label="Objects &amp; count">Daily children: users 5,232, publications 4,153, tags 4,317, lists 1,995, catalogs 1,996, topics 75 (row 3)</td><td data-label="Best path">Sitemap children by family (row 6); entity pages walled</td><td data-label="Auth &amp; quota">Open for URLs only</td><td data-label="License / display">-</td><td data-label="Freshness">Latest child of each family dated 2026-11-29 or 11-30</td></tr>
+            <tr><td data-label="Modality">Deletions</td><td data-label="Objects &amp; count">350 removed-posts and 7 removed-users children</td><td data-label="Best path"><code>/sitemap/removed-posts/…</code>, <code>/sitemap/removed-users/…</code> (rows 3, 6)</td><td data-label="Auth &amp; quota">Open</td><td data-label="License / display">Ready-made tombstone list for the index</td><td data-label="Freshness">Latest removed-posts child 2026-11-27 (4 URLs)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The 12-hex suffix on every post slug is the post ID and appears as <code>/p/{id}</code> in feed guids (rows 8, 9). Key on it, not on the host or slug. Publication posts and <code>/@author/</code> posts share this form, so one post may appear under more than one path <span class="evidence inferred">inferred</span>. Basis: the sitemap mixes both path forms (88% author, 12% publication, Metrics) and the guid is path-free.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>One post. Feed items give the unit with title, creator, categories and body in one record (row 9). Tag feeds give the metadata record only (row 8).</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Post ID joins feed item, sitemap URL and tombstone entry. Image IDs (<code>1*…</code>) come from the feed HTML and fetch through <code>miro.medium.com</code> (row 10). No transcript or caption join is measured.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>The feed <code>content:encoded</code> body is the only full text reached in this probe. Whether it matches the page for member-only stories is open.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>The sitemap partitions by date, and lastmod equals the file date for 78–100% of entries in the sampled files (row 4), so a daily-file diff is a viable change feed. Older children carry later lastmods (for example 2016-12-01 inside a 2016-03-12 file), which means edits are visible in old files.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>The priority field takes four values in the sample (row 4), and the 2026-11-29 child puts 68% at 0.2. What it measures is not documented here (open).</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>robots.txt disallows <code>/search?q=</code> in every form and <code>/trending</code>, so on-site search results are not an indexing source (row 1).</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Not measured. The tag taxonomy (4,317 tag children, non-Latin slugs present, row 6) suggests multilingual long-tail topics <span class="evidence inferred">inferred</span>. Basis: non-Latin tag slugs in the 2026-11-29 tags child.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> one post keyed by its 12-hex ID.</li>
+        <li><strong>Primary keys &amp; joins:</strong> post ID to sitemap URL, feed guid and removed-posts URL; author handle and publication slug to feed URLs; image ID to <code>miro.medium.com</code>.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) daily sitemap children for discovery and the full URL list, no auth, ceiling ~39.5M URLs but IDs only; 2) author and publication feeds for full text of the latest 10 posts, driven by handles harvested from sitemap URLs; 3) tag feeds for hourly metadata and discovery of new posts within minutes; 4) removed-posts children for deletions; 5) article HTML only if the challenge policy is cleared with the site, since the robots.txt grants and the challenge disagree (row 2).</li>
+        <li><strong>Recrawl cadence:</strong> tag feeds every 15 minutes (their <code>max-age</code>); daily sitemap child for today and yesterday; removed-posts child daily; author feeds by activity.</li>
+        <li><strong>Derivatives to generate:</strong> text embeddings from feed bodies; image embeddings and captions from <code>miro.medium.com</code> only after a rights decision.</li>
+        <li><strong>Demo to build:</strong> a freshness demo: poll five tag feeds, resolve each new post ID to its author feed, show title and full body within one hour of publication, and mask IDs that later appear in removed-posts.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Feed depth is 10 items, so full text for anything older than the latest ten posts per author has no open path found in this probe.</li>
+        <li>The Cloudflare challenge covers the robots.txt-allowed <code>/_/api/</code> paths (row 2); a plain client cannot use what the policy permits.</li>
+        <li>Eight named AI crawlers are disallowed. An index used for generative products should treat the feed content as subject to that stance until the license file is read (Open Questions).</li>
+        <li>Large publications can leave the domain. Towards Data Science announced its independence on 2025-02-03 (<a href="https://towardsdatascience.com/towards-data-science-is-launching-as-an-independent-publication/">TDS announcement</a>, via search result; page not fetched), a precedent for publication traffic moving off <code>medium.com</code>.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Medium_(website)">Wikipedia: Medium (website)</a>, fetched 2026-12-01, for founding, owner, price, 2017 audience and 2025 staff count.</li>
+        <li><a href="https://help.medium.com/hc/en-us/articles/115011927148">Medium Partner Program Terms</a>, seen in a search result (effective 2024-08-01); not fetched.</li>
+        <li><a href="https://towardsdatascience.com/towards-data-science-is-launching-as-an-independent-publication/">Towards Data Science independence post</a>, seen in a search result; the search summary also noted a 2024-versus-2025 date discrepancy between TDS pages.</li>
+        <li>Probe Log rows 1–12 for every Site Wise measurement.</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>All inferences are tagged inline with their basis in the sections above.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>What does <code>license.xml</code> say? Fetch it with a client the edge accepts, or find a Wayback copy of <code>medium.com/license.xml</code>, and read the terms.</li>
+        <li>Do member-only posts appear in full in <code>content:encoded</code>? Compare a feed item for a known member-only story with its paywalled page.</li>
+        <li>What does the sitemap omit? Compare its daily count (about 11K) against the true daily publish volume, for example by sampling post IDs from tag feeds for a day and testing their presence in that day's child.</li>
+        <li>What does the sitemap <code>priority</code> value encode? Fetch 200 URLs per tier from a feed or archive and compare engagement, length and language.</li>
+        <li>Is there a way to page past the latest 10 feed items? Test <code>?before=</code> style parameters on one feed, then check the response for a continuation marker.</li>
+        <li>How are custom-domain publications listed? Pick ten publications known to use their own domain and search the posts children for their slugs.</li>
+        <li>Is there video or audio hosted by Medium? Sample 200 feed bodies and count non-image media tags and embed hosts.</li>
+        <li>How current is the audience figure? Find a company post from 2025–2026 stating members or readers; the 2017 figure is the only one located.</li>
+        <li>Why do sampled daily counts fall from 2018 to 2019 and rise in 2023? Compare with a Wayback CDX count of <code>medium.com</code> captures per year.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
