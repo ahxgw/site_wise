@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tistory.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../docs/index.html">Site Wise</a>
+      <span>2026-12-04</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>tistory.com</h1>
+      <p class="lede">tistory.com is a Korean blog platform where each blog is a subdomain; open sitemaps, RSS and JSON-LD reach only the newest posts.</p>
+      <div class="tag-row">
+        <span class="tag">Blogging platform</span>
+        <span class="tag">User-generated text</span>
+        <span class="tag">Subdomain-per-blog</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../docs/methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Tistory is a hosted blogging service (Tattertools lineage) used heavily for Korean-language how-tos, restaurant and travel reviews, product guides and developer notes. The apex <code>www.tistory.com</code> is only a small Next.js portal that lists a "best" feed; the content itself lives on one subdomain per blog (<code>{blogName}.tistory.com</code>), and a blog owner can map a custom domain. For an index builder the unit is therefore the blog post, keyed by a per-blog integer, and the real crawl frontier is a list of blog subdomains, not one host. Discovery is easy per blog (sitemap, RSS, JSON-LD, tags) and hard globally: there is no global sitemap, no robots.txt on the portal, and the official write/read Open API was reportedly retired in early 2024.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>tistory.com (301 to www); content on *.tistory.com</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://www.tistory.com/</dd></div>
+        <div><dt>Category</dt><dd>Blog hosting / long-form user text</dd></div>
+        <div><dt>Grouped hosts</dt><dd>www.tistory.com (portal + <code>/api/v1</code>); {blog}.tistory.com (posts, RSS, sitemap); img1.daumcdn.net, tistory1.daumcdn.net, t1.daumcdn.net, blog.kakaocdn.net (images)</dd></div>
+        <div><dt>Owner</dt><dd>AXZ Corp. per Wikipedia infobox. <a href="https://en.wikipedia.org/wiki/Tistory">Wikipedia</a> <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Founded / launched</dt><dd>May 2006; moved to Daum in July 2007. <a href="https://en.wikipedia.org/wiki/Tistory">Wikipedia</a> <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Business model</dt><dd>Free hosting; blog owners monetise with their own ad scripts. <span class="evidence inferred">inferred</span> <em>Basis:</em> post HTML of the sampled blogs carries third-party ad iframes (7 iframe/video matches on one sample) and the portal shows no paid tier.</dd></div>
+        <div><dt>Scale anchor</dt><dd>Highest blogId seen on the portal 2026-12-04 is 5.97M (see Verified Metrics); no official user count found.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>Blog ID ceiling</dt>
+          <dd>Highest blogId in the 5-blog portal "best" feed: 5,970,482 — as of 2026-12-04; ceiling on blogs ever created, calculated by Site Wise from the ID sequence, not an active-blog count. See Probe Log row 3. <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap depth per blog</dt>
+          <dd>6,000 URLs = about 3,000 posts plus mobile twins — as of 2026-12-04, two blogs (2,979 and 2,957 desktop post URLs). Calculated by Site Wise. Probe Log rows 5-6. <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Structured data coverage</dt>
+          <dd>5 of 5 sampled posts carry a JSON-LD BlogPosting with <code>datePublished</code> and <code>dateModified</code> — as of 2026-12-04. Sample of 5, not catalog coverage. Probe Log row 7. <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Custom-domain canonical share</dt>
+          <dd>1 of 5 sampled posts canonicalises off tistory.com (kokone.co.kr) — as of 2026-12-04; sample of 5. Probe Log row 7. <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>RSS window</dt>
+          <dd>10, 25 and 50 items on three blogs — as of 2026-12-04; <code>?page=</code> ignored. Probe Log row 8. <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Open API retirement</dt>
+          <dd>Secondary source says Open API features ended in stages from late Dec 2023 to late Feb 2024 (attachments, posts, comments). <a href="https://brunch.co.kr/@ainote/287">Brunch article</a> <span class="evidence verified">verified</span> as a report of the notice; the official notice was not found.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes run 2026-12-04 (UTC morning). DNS skipped (sandbox <code>dig</code> returns implausible IPs); CDN claims come from response headers. Sampled blogs: cocohouse, yoo1203, clee7267, kym5219-1, michan1027, all taken from the portal best feed.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-04</td><td><code>curl -sI https://tistory.com/</code>, <code>https://www.tistory.com/</code></td><td>Apex 301 to www; www 200 HTML, <code>server: hide</code>, Next.js app (<code>/_next/static</code>, RSC vary header), HSTS, no CDN-identifying header. Page loads Kakao Tiara analytics and Kakao JS SDK.</td></tr>
+            <tr><td>2026-12-04</td><td><code>curl https://www.tistory.com/robots.txt</code>, <code>/sitemap.xml</code></td><td>Both 404 (Next.js "page does not exist" HTML, <code>noindex</code>). The portal publishes no robots.txt and no sitemap.</td></tr>
+            <tr><td>2026-12-04</td><td><code>curl https://www.tistory.com/api/v1/home/best</code>, <code>/init</code></td><td><code>/home/best</code> returns 200 JSON, 13KB, no auth: 5 posts with rank, blogId, blogName, post id, title, like and comment counts, category label and id, published date (+09:00), thumbnail URLs at three sizes. Posts were 2026-11-28 to 2026-12-02. blogIds 1.94M-5.97M. <code>/init</code> returns <code>{"data":null,"code":"OK"}</code>; <code>/home/recommend</code> and <code>/home/feed</code> are 404.</td></tr>
+            <tr><td>2026-12-04</td><td><code>curl https://cocohouse.tistory.com/robots.txt</code>, <code>https://kym5219-1.tistory.com/robots.txt</code></td><td>Identical on both: <code>User-agent: *</code> disallows /guestbook, /manage, /owner, /admin, /search (and /m/ twins); <code>bingbot</code> <code>Crawl-delay: 20</code>. No <code>Sitemap:</code> line and no named AI-crawler rules. GPTBot UA on a blog home returned 200.</td></tr>
+            <tr><td>2026-12-04</td><td><code>curl https://cocohouse.tistory.com/sitemap.xml</code></td><td>200, 1.8MB, 6,000 <code>&lt;loc&gt;</code>: 2,982 desktop post/page URLs, 2,998 <code>/m/</code> mobile twins, 16 category URLs, 4 other. Newest post ID is 3527 but the sitemap holds 2,979 desktop posts, so about 550 older or removed posts are absent. Sitemap works despite no robots pointer.</td></tr>
+            <tr><td>2026-12-04</td><td><code>curl https://kym5219-1.tistory.com/sitemap.xml</code></td><td>200, 661KB, again exactly 6,000 <code>&lt;loc&gt;</code> (2,957 numeric post URLs, 2,998 mobile twins, 41 category). Post IDs run 13045-16032 while the blog's newest is 16032 and IDs begin far lower, so the sitemap is a newest-first window of about 3,000 posts. Two blogs at the same 6,000 total indicate a platform cap (Basis: identical totals on blogs with 3.5K and 16K IDs).</td></tr>
+            <tr><td>2026-12-04</td><td>Fetch 5 post pages from the portal feed; extract JSON-LD, canonical, OG</td><td>All 200, 90-153KB each. 5/5 have JSON-LD <code>BlogPosting</code> (headline, description, author, image, datePublished, dateModified, publisher), <code>og:image</code>, and an <code>article:txid</code> of form <code>{blogId}_{postId}</code>. 4/5 canonical on tistory.com; cocohouse canonical, <code>og:url</code> and JSON-LD <code>url</code> point to kokone.co.kr while cocohouse.tistory.com/3527 still answers 200 (a duplicate, not a redirect). Slug permalinks (<code>/entry/slug</code>) and numeric permalinks (<code>/409</code>) both occur. 10-46 inline <code>&lt;img&gt;</code> per post.</td></tr>
+            <tr><td>2026-12-04</td><td><code>curl {blog}/rss</code> on 3 blogs; <code>?page=1,2,3,40</code></td><td>200 <code>text/xml</code>, <code>generator: TISTORY</code>. Items: 25 (cocohouse, 979KB), 10 (kym5219-1, 281KB), 50 (yoo1203, 976KB). Each item holds the full post body in <code>&lt;description&gt;</code> (about 38KB for one item) plus categories, guid, comments link, pubDate. <code>?page=</code> returned byte-identical 976KB for pages 1, 2, 3 and 40. <code>/feed</code> also 200; <code>/atom</code>, <code>/llms.txt</code>, <code>/sitemap_index.xml</code> 404.</td></tr>
+            <tr><td>2026-12-04</td><td>GET image URLs from the feed JSON</td><td>img1.daumcdn.net thumb proxy: 200 <code>image/jpeg</code>, 118KB, <code>access-control-allow-origin: *</code>. Signed blog.kakaocdn.net original (query has credential, expires=1798729199 = 2026-12-31 14:59:59 UTC, signature): 200 image, <code>cache-control: max-age=315360000</code>. Same URL with the query stripped: 150-byte HTML (denied). Blog avatar on tistory1.daumcdn.net: 200, last-modified 2023-01-30.</td></tr>
+            <tr><td>2026-12-04</td><td><code>GET {blog}/comment/add/343</code>; <code>/tag</code>, <code>/category</code>, <code>/archive</code></td><td>Comment endpoint answers 405 to GET (write endpoint; read path not found). Tag, category and archive pages 200 HTML and are not disallowed.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td>Text (posts)</td><td>Per-blog posts; ID ceiling 5.97M blogs. Post total <em>open</em>.</td><td>1) Per-blog sitemap (newest 3,000 posts). 2) Per-blog RSS with full body (newest 10-50). 3) Post HTML + JSON-LD.</td><td>None; no rate limit hit in about 25 requests. Bing is asked for a 20s crawl-delay.</td><td>Authors own the text; snippet and link out. Per-blog license <em>open</em>.</td><td>RSS pubDate and JSON-LD dateModified; sitemap <code>lastmod</code> on 5,966 of 6,000 entries.</td></tr>
+            <tr><td>Older posts (beyond newest 3,000)</td><td>Blogs with more than 3K posts (e.g. kym5219-1, IDs to 16032) hide the rest from the sitemap.</td><td>Numeric ID walk <code>/{id}</code> where permalinks are numeric; category and tag pages; archive page.</td><td>None observed; ID walk rate tolerance <em>open</em>.</td><td>As above.</td><td>Static once published, editable.</td></tr>
+            <tr><td>Images</td><td>10-46 inline images per sampled post; total <em>open</em>.</td><td>URLs from post HTML and JSON-LD <code>image</code>; thumbnail proxy at img1.daumcdn.net.</td><td>Signed kakaocdn URLs expire (sample 2026-12-31); thumb proxy open.</td><td>Uploader's copyright; thumbnails for cards only.</td><td>Immutable files; signatures rotate.</td></tr>
+            <tr><td>Video</td><td>Embedded iframes only; hosted video not observed.</td><td>Parse embeds from post HTML.</td><td>-</td><td>Third-party players; link out.</td><td>Follows post edits.</td></tr>
+            <tr><td>Audio</td><td>No first-class audio modality found.</td><td>None worth building.</td><td>-</td><td>-</td><td>-</td></tr>
+            <tr><td>Comments</td><td>Counts exposed (e.g. 29, 31, 73 on feed posts); bodies <em>open</em>.</td><td>Post HTML may render comments; no public read endpoint found. Open API comment access reportedly ended 2024.</td><td>-</td><td>User text; treat as separate consent tier.</td><td>-</td></tr>
+            <tr><td>Structured entities</td><td>Blog, post, category, tag, author, like count.</td><td>Portal <code>/api/v1/home/best</code> (5 items); JSON-LD; <code>article:txid</code>; category pages.</td><td>None for the feed; portal covers only a curated slice.</td><td>Counters and IDs safe layer.</td><td>Feed re-ranks daily (posts 2-6 days old).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Stable key is <code>article:txid</code> = <code>{blogId}_{postId}</code>; postId alone is only unique within a blog. Permalinks come in slug and numeric forms, each with a <code>/m/</code> twin. Custom-domain blogs serve the same post on both hosts, so dedupe on txid, not URL, and honour the canonical.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>The post. Blog-level fields (title, description, category tree) attach as parents; the portal feed adds like and comment counts.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Post to image via JSON-LD <code>image</code> and inline img URLs; post to category via RSS <code>category</code> and sitemap category URLs; post to blog via subdomain or txid.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>RSS <code>description</code> carries the full body; JSON-LD <code>description</code> and OG are short summaries. Titles are SEO-styled (years, "총정리"), so index body over title.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>RSS <code>ttl</code> is 100 minutes (cocohouse). Edits surface as <code>dateModified</code>. Old posts are rarely deleted from view but may drop out of the 3K sitemap window.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Blog platforms in this niche are monetisation-driven. <span class="evidence inferred">inferred</span> <em>Basis:</em> the feed's top posts are product and restaurant listicles with 29-73 comments and near-identical title templates; no spam labels are exposed.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Per-blog <code>/search</code> is disallowed in robots.txt, so crawlers are steered to sitemap, tag and category pages; the portal has no search API in the probes.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Long-tail Korean informational queries (prices, menus, how-to). Retrieval intent: answer a specific local or product question from one author's post.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> post, with blog, category, tags, images and counters attached.</li>
+        <li><strong>Primary keys &amp; joins:</strong> txid <code>{blogId}_{postId}</code>, canonical URL, blog subdomain, image URL.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) Per-blog sitemap for the newest 3,000 posts (no auth; ceiling 3K per blog). 2) Per-blog RSS for full text of the newest 10-50, polled for increments. 3) Portal <code>/home/best</code> and tag pages to discover blog subdomains (no global list exists). 4) Numeric ID walk for deep archives of numeric-permalink blogs.</li>
+        <li><strong>Recrawl cadence:</strong> RSS hourly for active blogs; sitemap daily; archives monthly; portal feed daily.</li>
+        <li><strong>Derivatives to generate:</strong> body embeddings (Korean tokenizer), image captions/OCR on inline images (signed URL refresh before fetch), category normalisation.</li>
+        <li><strong>Demo to build:</strong> a blog-seed crawler: portal feed to blog subdomains to sitemap and RSS, deduped by txid, measuring how many posts per blog the 3K window misses.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The Open API reportedly shut down in 2024, so only crawl surfaces remain; a change to robots or the sitemap cap would cut coverage with no fallback.</li>
+        <li>Signed image URLs expire (sample 2026-12-31), so image indexes must store the post and re-resolve rather than cache the URL.</li>
+        <li>Custom-domain mapping lets a post leave the tistory.com namespace; a seed list of subdomains misses it unless canonical links are followed.</li>
+        <li>Blog-level privacy: posts may be hidden or removed by owners without a feed signal; tombstone detection needs periodic recheck.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Tistory">Wikipedia: Tistory</a></li>
+        <li><a href="https://brunch.co.kr/@ainote/287">Brunch: blog auto-publishing and Tistory (Open API ended)</a></li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The per-blog sitemap is a platform-wide cap of 3,000 posts. <span class="evidence inferred">inferred</span> <em>Basis:</em> two blogs with 3.5K and 16K post IDs both returned exactly 6,000 URLs, with 2,998 mobile twins on each.</li>
+        <li>Tistory runs on Kakao infrastructure. <span class="evidence inferred">inferred</span> <em>Basis:</em> images served from kakaocdn.net and daumcdn.net, plus Kakao Tiara and JS SDK scripts on the portal.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>Active blog and post counts: no official figure found; the Kakao IR reports or an ID-density sample (random blogId probes of {id} subdomains) would estimate them.</li>
+        <li>Official Open API termination notice and any replacement: check the Tistory notice board or Kakao developer notices.</li>
+        <li>Whether the 3,000-post sitemap cap is global: sample 20 more blogs with over 5K posts.</li>
+        <li>Rate tolerance for large crawls and numeric ID walks: staged request ramp per blog, watching for 429 or blocks.</li>
+        <li>Comment bodies and a legitimate read path: inspect rendered post HTML and Tistory terms.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
