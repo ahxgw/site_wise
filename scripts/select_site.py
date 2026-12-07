@@ -15,6 +15,11 @@ TOP_SITE_PATH = ROOT / "top_site.jsonl"
 TEMPLATE_PATH = ROOT / "reports" / "template.html"
 REPORTS_DIR = ROOT / "reports"
 AGGREGATED_HOSTS = {
+    "blog.naver.com": {
+        "match_hosts": ("m.blog.naver.com",),
+        "match_suffixes": (),
+        "note": "Mobile Naver Blog host (m.blog.naver.com) serves the same /{blogId}/{logNo} posts and is analyzed together as Naver Blog.",
+    },
     "clevelandclinic.org": {
         "match_hosts": ("my.clevelandclinic.org",),
         "match_suffixes": (),
