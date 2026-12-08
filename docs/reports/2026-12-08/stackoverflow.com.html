@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>stackoverflow.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-08</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>stackoverflow.com</h1>
+      <p class="lede">stackoverflow.com holds 24M CC BY-SA questions; new posts are down 99.6% since 2014, HTML is challenged, and the keyless API is the open path.</p>
+      <div class="tag-row">
+        <span class="tag">Q&amp;A</span>
+        <span class="tag">Programming</span>
+        <span class="tag">CC BY-SA 4.0</span>
+        <span class="tag">Cloudflare challenge</span>
+        <span class="tag">Open API</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Stack Overflow is the largest programming question-and-answer site, the flagship of the Stack Exchange network. Its content is user-written and licensed CC BY-SA, which is why it became a standard training and retrieval corpus. Prosus bought the company in 2021 for about US$1.8B (<a href="https://techcrunch.com/2021/06/02/stack-overflow-acquired-by-prosus-for-a-reported-1-8-billion">TechCrunch</a>).</p>
+      <p>For an index builder the interesting fact is a split. The archive is a finished, well-keyed corpus with a free per-object API and a bulk dump. The live flow has collapsed: the API shows about 800 new questions in the last full month, against 188K in January 2014. The HTML front door answers plain clients with a Cloudflare challenge, and robots.txt now depends on who asks.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>stackoverflow.com (/ redirects 302 to /questions)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://stackoverflow.com/questions/{id}/{slug}; /users/{id}/{slug}; /questions/tagged/{tag}</dd></div>
+        <div><dt>Category</dt><dd>Community Q&amp;A, developer reference</dd></div>
+        <div><dt>Grouped hosts</dt><dd>i.sstatic.net (images and avatars, Probe Log row 9); api.stackexchange.com (API, Probe Log row 6)</dd></div>
+        <div><dt>Owner</dt><dd>Stack Overflow, owned by Prosus since 2021 (<a href="https://stackoverflow.co/company/press/archive/prosus-acquisition/">press release</a>)</dd></div>
+        <div><dt>Business model</dt><dd>Not disclosed in any source read. Products named in sources: Teams and data licensing (<a href="https://techcrunch.com/2024/05/06/stack-overflow-signs-deal-with-openai-to-supply-data-to-its-models/amp/">OpenAI deal, 2024-05</a>).</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div><dt>Questions</dt><dd>24,134,484 visible via the questions endpoint; 24,245,548 in <code>/info</code> — as of 2026-12-08 (Probe Log row 6). The 111K gap is unexplained (see Open Questions). <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Answers</dt><dd>36,101,257 — as of 2026-12-08, <code>/info</code> (Probe Log row 6). Ratio of 1.5 answers per question calculated by Site Wise. <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Users, votes, comments, badges</dt><dd>31.8M users, 216.3M votes, 118.6M comments, 55.3M badges — as of 2026-12-08, <code>/info</code> (Probe Log row 6). <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Accepted answers</dt><dd>12,397,072 accepted, 7,210,884 unanswered — as of 2026-12-08 (Probe Log row 6). Shares of 51% accepted and 30% unanswered are calculated by Site Wise against the <code>/info</code> question total. <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Tags</dt><dd>65,767 — as of 2026-12-08, <code>/tags</code> with <code>filter=total</code> (Probe Log row 6). <span class="evidence verified">verified</span></dd></div>
+        <div><dt>New questions per month</dt><dd>188,503 in 2014-01; 6,409 in 2025-07; 4,102 in 2025-12; 1,684 in 2026-06; 812 for 2026-11-01 to 2026-12-01 — API counts by <code>fromdate</code>/<code>todate</code>, run 2026-12-08 (Probe Log row 7). Decline of 99.6% from 2014-01 to 2026-11 calculated by Site Wise. Counts exclude deleted questions. <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Sitemap index size</dt><dd>1,602 child sitemaps: 1,598 <code>sitemap-questions-N</code> plus jobs, collectives, collectives-articles and discussions — Wayback capture of 2026-02-10 (Probe Log row 3). <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Data dump, official last archive.org release</dt><dd>Eight Stack Overflow files totalling 71.7GB (calculated by Site Wise): Posts 23.0GB, PostHistory 37.7GB, Comments 7.0GB, Votes 2.2GB; file mtimes 2024-04-07 — archive.org metadata read 2026-12-08 (Probe Log row 8). <span class="evidence verified">verified</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes ran on 2026-12-08 (UTC 00:18 onward) from one residential IP. Plain curl defaults unless noted. The first request used a Chrome-style UA to see whether a browser string changes the outcome; it did not, and no further UA variations were run.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe"><code>curl -sIL https://stackoverflow.com/</code> (Chrome-style UA), then default UA on /questions/11227809</td><td data-label="Observation">/ gives 302 to /questions, then <code>403 text/html</code> with <code>cf-mitigated: challenge</code>, <code>server: cloudflare</code>, a 5.3KB challenge page loading challenges.cloudflare.com. Default-UA curl on a question page also returns 403 (5,147 bytes). Cloudflare is the CDN per these headers; DNS not used. A failed page fetch here is the finding.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe"><code>curl -si https://stackoverflow.com/robots.txt</code> (default UA)</td><td data-label="Observation"><strong>HTTP 418</strong>, 113 bytes, <code>text/plain</code>, <code>no-store</code>: <code>License: https://stackoverflow.com/license.xml</code>, <code>User-agent: *</code>, <code>Content-signal: search=no, ai-train=no</code>, <code>Disallow: /</code>. No Sitemap line.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe">Wayback <code>id_</code> of robots.txt (2026-11-24, status 200) and sitemap index (2026-02-10)</td><td data-label="Observation">Archived robots.txt carries <code>Content-Signal: search=yes</code>, about 100 Disallow lines in the <code>*</code> block (search, feeds, /users/ activity paths, /questions/ask, /review, /api, tag-combination URLs, <code>/misc/questionsdump</code>, <code>/misc/answersdump</code>), then a second block for Googlebot, Google-Extended, amazonbot, GPTBot and ChatGPT-User with a shorter list, and <code>Sitemap: https://stackoverflow.com/sitemap.xml</code>. Sitemap index decodes to 1,602 children (Verified Metrics). CDX lists both 418 and 200 captures for robots.txt through 2025 and 2026, so the split is old.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe"><code>curl https://stackoverflow.com/sitemap.xml</code>, <code>/llms.txt</code>, <code>/license.xml</code></td><td data-label="Observation">sitemap.xml: 404 <code>text/plain</code>, 15 bytes ("Page Not Found"). llms.txt: 404, 62KB HTML. license.xml: 200 <code>application/rsl+xml</code>, 169 bytes: an RSL file granting <code>/</code> under CC BY-SA 4.0 legalcode.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe">Wayback fetch of <code>sitemap-questions-0.xml</code> (2026 capture)</td><td data-label="Observation">302 with empty body; child part size could not be measured. Wayback CDX and archive.org then went "Temporarily Offline" for later probes, so no page-level JSON-LD sample was taken.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe"><code>curl https://api.stackexchange.com/2.3/info?site=stackoverflow</code> and <code>filter=total</code> calls</td><td data-label="Observation">200 JSON, no key, <code>quota_max: 300</code>, <code>api_revision: 2026.11.17.47760</code>. Object totals in Verified Metrics. Same hosting stack: <code>server: cloudflare</code>. <code>/info</code> also reports <code>questions_per_minute: 2.51</code>, which implies about 3.6K per day (calculated), inconsistent with row 7.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe">API <code>/questions?fromdate=&amp;todate=&amp;filter=total</code> for five date windows</td><td data-label="Observation">188,503 → 6,409 → 4,102 → 1,684 → 812 (Verified Metrics). A bogus <code>filter=!!!</code> returns 400 "Invalid filter specified" and does not list the schema.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe"><code>curl https://api.stackexchange.com/2.3/questions/11227809?filter=withbody</code> and archive.org metadata for item <code>stackexchange</code></td><td data-label="Observation">Question JSON has tags, owner (reputation, profile_image), view_count 2,063,740, score 27,548, answer_count 25, <code>accepted_answer_id</code>, creation/edit/activity timestamps, <code>protected_date</code> and <code>content_license: "CC BY-SA 4.0"</code>; body only with the <code>withbody</code> filter. The archive.org item still lists the 2024-04 dump files.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe"><code>curl -I https://i.sstatic.net/FkjBe.png</code></td><td data-label="Observation">200 <code>image/png</code>, 61KB, <code>cache-control: public, max-age=31536000</code>, <code>access-control-allow-origin: *</code>, Cloudflare. Open image CDN even though the HTML is challenged.</td></tr>
+            <tr><td data-label="Date">2026-12-08</td><td data-label="Probe">Common Crawl CDX for <code>stackoverflow.com/questions/*</code>, CC-MAIN-2026-47 and 2025-26</td><td data-label="Observation">Both returned 504 from the index server; no census obtained. Recorded as a failed probe.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects</th><th>Best path</th><th>Auth</th><th>License</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text (questions, answers, comments)</td><td data-label="Objects">24.1M questions, 36.1M answers, 118.6M comments</td><td data-label="Best path">API <code>/questions</code>, <code>/answers</code> with <code>filter=withbody</code> for increments; the dump for bulk (below)</td><td data-label="Auth">No key; 300 requests per day per IP shown in <code>quota_max</code></td><td data-label="License">CC BY-SA 4.0 per object (<code>content_license</code> field); needs attribution and share-alike</td><td data-label="Freshness">Minutes (API); dump lags months</td></tr>
+            <tr><td data-label="Modality">Bulk archive</td><td data-label="Objects">Posts, PostHistory, Comments, Votes, Users, Badges, PostLinks, Tags XML, 71.7GB at the 2024 official release</td><td data-label="Best path">Official dump behind login with a no-AI-training use clause (<a href="https://www.devclass.com/development/2024/07/30/stack-exchange-restricts-access-to-dump-of-user-contributed-data-critics-complain-this-contradicts-license/1625192">devclass</a>); community re-uploads for 2025-12-31 on <a href="https://archive.org/details/stackexchange_20251231">archive.org</a> and 2026-03-31 on <a href="https://huggingface.co/datasets/flymin/stackexchange_20260331">Hugging Face</a></td><td data-label="Auth">Login for the official copy; none for mirrors</td><td data-label="License">CC BY-SA text, but the official terms add a use restriction; mirror legality is open</td><td data-label="Freshness">Quarterly cadence by mirror dates</td></tr>
+            <tr><td data-label="Modality">Rendered pages</td><td data-label="Objects">Question pages, tag pages, user pages</td><td data-label="Best path">Not for plain clients. Googlebot has a named robots block; the live robots.txt for default clients is <code>Disallow: /</code></td><td data-label="Auth">Cloudflare challenge on all HTML tried</td><td data-label="License">Content CC BY-SA; the 418 response sets <code>search=no, ai-train=no</code> signals</td><td data-label="Freshness">Unknown</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects">Avatars and uploaded screenshots on i.sstatic.net; counts open</td><td data-label="Best path">Direct CDN fetch of URLs found in API fields (<code>profile_image</code>)</td><td data-label="Auth">None</td><td data-label="License">Uploader copyright; screenshots may carry code under CC BY-SA, avatars are not licensed that way (<em>inferred</em>, Basis: <code>content_license</code> appears on posts, not on <code>profile_image</code>)</td><td data-label="Freshness">Immutable for a year per cache header</td></tr>
+            <tr><td data-label="Modality">Video / audio</td><td data-label="Objects">None observed</td><td data-label="Best path">n/a</td><td data-label="Auth">n/a</td><td data-label="License">n/a</td><td data-label="Freshness">n/a</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects">Users (31.8M), tags (65.8K), badges, accepted-answer links, PostLinks</td><td data-label="Best path">API <code>/users</code>, <code>/tags</code>; <code>PostLinks</code> and <code>Votes</code> in the dump</td><td data-label="Auth">No key</td><td data-label="License">Personal data in user records; reputation and display names</td><td data-label="Freshness">Live</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The numeric <code>question_id</code> is the key; the slug is decoration. Answers have their own IDs and an <code>accepted_answer_id</code> on the question; <code>PostLinks</code> in the dump gives duplicate and related edges. Closed questions carry <code>closed_date</code> (seen on a fresh sample), so closure state is a filter, not a deletion.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>One question with its answers as one document, scored with votes and acceptance. Comments are low-value fragments best joined by post ID.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Post IDs join authors (<code>owner.user_id</code>, <code>account_id</code> across the network), tags and images by URL in the post body. Code blocks are the distinctive modality inside text; no separate code corpus exists on the site.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>API <code>body</code> (HTML) with <code>content_license</code> over the rendered page. Edits are tracked (<code>last_edit_date</code>), and PostHistory in the dump has every revision, the biggest file at 37.7GB.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Use <code>last_activity_date</code> sorting on the API. With roughly 800 new questions a month (Verified Metrics), a daily pass of new questions is tiny; the work is edits and votes on the old archive, which is a rolling rescan by activity date, not by creation.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>The old archive is high quality by votes and acceptance (51% accepted). Newer content is thin and the supply collapse means that stale accepted answers will age; version-tag the answer date against library versions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> question plus ranked answers, one document per <code>question_id</code>.</li>
+        <li><strong>Primary keys &amp; joins:</strong> question ID, answer ID, user ID/account ID, tag name, PostLinks edges.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) the 2025-12-31 or 2026-03-31 community dump for the base corpus, after a rights review of the official no-AI clause; 2) API <code>filter=withbody</code> sorted by <code>activity</code> for increments under the 300-per-day anonymous quota; 3) Wayback <code>id_</code> pages for rendered-page checks; 4) live HTML crawl: closed (challenge, Probe Log row 1).</li>
+        <li><strong>Recrawl cadence:</strong> API activity feed daily; robots.txt weekly because its content varies by client; dump per quarter.</li>
+        <li><strong>Derivatives to generate:</strong> question-answer pair embeddings, code-block extraction with language from tags, duplicate clusters from PostLinks.</li>
+        <li><strong>Demo to build:</strong> a corpus-age explorer plotting answer year against library release date, built from the monthly counts in row 7 and dump timestamps.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Terms drift. The official dump moved behind a no-AI-training clause in 2024 while content stays CC BY-SA; a retrieval-only index must keep attribution and not rely on mirrors' legal status.</li>
+        <li>The robots.txt differs by client (Probe Log rows 2 and 3), so a crawler that fetched the 418 copy would believe the whole site is disallowed, and one that fetched the archived copy would not.</li>
+        <li>Static corpus: with about 800 new questions a month, an index built from this site alone ages with the languages and frameworks it covers.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://techcrunch.com/2021/06/02/stack-overflow-acquired-by-prosus-for-a-reported-1-8-billion">TechCrunch: Prosus acquisition</a>, <a href="https://stackoverflow.co/company/press/archive/prosus-acquisition/">Stack Overflow press release</a> <span class="evidence verified">verified</span></li>
+        <li><a href="https://www.devclass.com/development/2024/07/30/stack-exchange-restricts-access-to-dump-of-user-contributed-data-critics-complain-this-contradicts-license/1625192">DevClass: dump access restricted</a> (read via search excerpt) <span class="evidence verified">verified</span></li>
+        <li><a href="https://archive.org/details/stackexchange_20251231">archive.org community dump 2025-12-31</a>, <a href="https://huggingface.co/datasets/flymin/stackexchange_20260331">Hugging Face dump 2026-03-31</a> (existence per search results) <span class="evidence verified">verified</span></li>
+        <li><a href="https://api.stackexchange.com/2.3/info?site=stackoverflow">Stack Exchange API</a>, <a href="https://stackoverflow.com/license.xml">license.xml</a> (probes above) <span class="evidence verified">verified</span></li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>robots.txt content depends on client identity. <span class="evidence inferred">inferred</span> <em>Basis:</em> default curl got 418 with <code>Disallow: /</code> (Probe Log row 2) while Wayback holds 200 copies with a full rule set and a Googlebot block (row 3), and the CDX shows both statuses in the same weeks.</li>
+        <li>The collapse in new questions is a demand shift, not only moderation. <span class="evidence inferred">inferred</span> <em>Basis:</em> monthly API counts fall steadily across five windows (row 7) with no single step; the API exposes no moderation-removal counts to separate the causes.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>Why do <code>/info</code> and the questions endpoint differ by 111K, and why does <code>questions_per_minute: 2.51</code> disagree with 812 per month? Close by diffing a full ID walk against <code>/info</code> and sampling <code>/questions?sort=creation</code> for one day.</li>
+        <li>How many URLs does each sitemap-questions part hold, and does the tree cover all 24M questions? Close by fetching part 0 and the last part with a verified crawler identity.</li>
+        <li>Does Googlebot or any verified crawler see the HTML without the challenge? Close with a reverse-DNS-verified crawler test, if one is permitted.</li>
+        <li>Are 2025-06 onwards dumps watermarked, and does the 2025-12-31 community copy match official content? Close by diffing a sample of post bodies between the official download and the mirror.</li>
+        <li>What does API quota look like with a key, and what do paid data products cover? Close with the official API terms and a registered app key.</li>
+        <li>How many images exist on i.sstatic.net? Close by extracting image URLs from the Posts dump.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
