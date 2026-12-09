@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>si.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../docs/index.html">Site Wise</a>
+      <span>2026-12-09</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>si.com</h1>
+      <p class="lede">si.com is Minute Media's licensed Sports Illustrated site: open HTML, a 5,658-child sitemap tree, RSS and a 1,000-URL news sitemap; about 2M articles, estimated.</p>
+      <div class="tag-row">
+        <span class="tag">Sports news</span>
+        <span class="tag">Open HTML</span>
+        <span class="tag">Team-network sitemaps</span>
+        <span class="tag">Affiliate betting content</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../docs/methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Sports Illustrated is a sports magazine brand from 1954. The brand is owned by Authentic Brands Group, which took the publishing rights from The Arena Group in January 2024 and licensed them to Minute Media in March 2024 for 10 years with an option to extend (<a href="https://npr.org/2024/03/19/1239387627/sports-illustrated-will-continue-its-print-edition-under-a-new-publisher">NPR</a>; <a href="https://www.hollywoodreporter.com/business/digital/sports-illustrated-new-publisher-minute-media-1235854662/">Hollywood Reporter</a>; both read as search excerpts) <span class="evidence verified">verified</span>.</p>
+      <p>For an index builder the site is unusually open. Plain curl gets full HTML, a complete RSS feed, a Google-News-style sitemap and an llms.txt, with no challenge page. The corpus is large and fragmented: one root section plus 236 team, college and league sections, each with its own quarterly article sitemaps, and a growing share of betting-promotion pages.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>www.si.com (si.com answers 301 to www, Probe Log row 1)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://www.si.com/{section}/{team}/onsi/{slug}-{id}; older articles often have no trailing ID (Retrieval Notes)</dd></div>
+        <div><dt>Category</dt><dd>Sports news, team fan-site network, betting affiliate</dd></div>
+        <div><dt>Grouped hosts</dt><dd>images2.minutemediacdn.com (images, Probe Log row 9); assets.minutemediacdn.com (JS bundle)</dd></div>
+        <div><dt>Owner</dt><dd>Brand: Authentic Brands Group. Operator: Minute Media, named in ads.txt <code>MANAGERDOMAIN=minutemedia.com</code> (Probe Log row 6).</dd></div>
+        <div><dt>Business model</dt><dd>Ads plus betting-affiliate links (a <code>/betting/visit/</code> path is disallowed in robots.txt, Probe Log row 2). Revenue split not disclosed in any source read.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>Sitemap index children</dt>
+          <dd>5,658: 5,180 quarterly article sitemaps (1970 to 2026-Q4), 237 feed, 237 news, 4 game sitemaps (calculated by Site Wise from the index) — as of 2026-12-09 (Probe Log row 3). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Root-section article URLs</dt>
+          <dd>721,909 across 97 quarterly files, 2002-Q4 to 2026-Q4 (summed by Site Wise); every 2015 quarter returns exactly 20,000, so those files are probably truncated — as of 2026-12-09 (Probe Log row 4). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Whole-site article URLs</dt>
+          <dd>About 2.1M: 722K root (above) plus about 1.4M from the other 5,083 quarterly files, extrapolated from a 57-file stratified sample (mean 35, 167 and 361 URLs per file for 2018 and earlier, 2019-2022, 2023 on). Calculated by Site Wise; the sample is heavy-tailed, so treat it as a ±40% figure, and cross-section duplicates are not removed — as of 2026-12-09 (Probe Log row 4). <span class="evidence verified">verified</span> inputs</dd>
+        </div>
+        <div>
+          <dt>Recent publishing rate</dt>
+          <dd>847 news-sitemap URLs carry a 2026-12-08 publication date and 108 carry 2026-12-07 — as of 2026-12-09 (Probe Log row 5). <span class="evidence verified">verified</span> The 1,000-URL cap means this is a floor for a news day; the feed shows 84 items over 1h41m (about 50 per hour, calculated).</dd>
+        </div>
+        <div>
+          <dt>Betting share of newest URLs</dt>
+          <dd>51 of 1,000 news-sitemap URLs (5.1%, calculated) sit under /betting or /betting-promo — as of 2026-12-09 (Probe Log row 5). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sports game pages</dt>
+          <dd>242 URLs in nfl-games-sitemap.xml, scoreboard pages for the 2026 season, plus MLB, NBA and NCAAF game sitemaps — as of 2026-12-09 (Probe Log row 3). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Article page weight</dt>
+          <dd>335KB to 496KB of HTML per article, 14 of 14 sampled returned 200 — as of 2026-12-09 (Probe Log row 7). <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes ran on 2026-12-09 from one residential IP with the user-agent <code>Mozilla/5.0 (compatible; SiteWise research)</code>. No other user-agents were tried and requests to sitemap children were paced at about one per second.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-09</td><td><code>curl -sIL https://si.com/</code> and <code>/</code> on www; <code>dig +short</code></td><td>si.com answers 301 to https://www.si.com/ from <code>server: redirector-service</code>. www returns 200 text/html from CloudFront (POP SFO5), <code>cache-control: max-age=60</code>, <code>x-from-mm: true</code>, and sets cookies <code>cityCode</code>, <code>stateCode</code>, <code>countryCode</code> and <code>mm-session-id</code> on a cookie-less request. DNS gives a CloudFront CNAME (d20sxyc05xgu1o.cloudfront.net) and AWS addresses; see the sandbox DNS caveat, so the CDN claim rests on the headers only.</td></tr>
+            <tr><td>2026-12-09</td><td><code>curl -sL https://www.si.com/robots.txt</code></td><td>200, 1,423 bytes, <code>cache-control: max-age=900</code>. One group, <code>User-agent: *</code>, <code>Allow: /</code>. Disallows are tracking and parameter patterns (<code>*?embed*</code>, <code>*?fbclid=*</code>, <code>*?ref=*</code>, <code>*/api/*</code>), <code>*/betting/visit/</code> and <code>/onsi/superlatives</code>. No named AI-crawler blocks and no Content-Signal line. Three Sitemap lines: news-sitemap.xml, sitemap.xml, feed-sitemap.xml.</td></tr>
+            <tr><td>2026-12-09</td><td><code>curl https://www.si.com/sitemap.xml</code> and children</td><td>200, 589KB sitemap index with 5,658 loc entries (Verified Metrics). The names are <code>/articles-sitemap.xml?quarter_year=qNyYYYY</code> per section, <code>/{section}/feed-sitemap.xml</code> and <code>/{section}/news-sitemap.xml</code>, one per section (237 each), and four <code>{league}-games-sitemap.xml</code>. Quarter files exist back to 1970 with 1 child per quarter until 2002, which is a template artifact, not content. Section count (237) came from the feed/news pair, not a section list.</td></tr>
+            <tr><td>2026-12-09</td><td>Census: all 97 root <code>articles-sitemap.xml?quarter_year=</code> files; 57 random non-root children (7 from 2018 and earlier, 25 from 2019-2022, 25 from 2023 on)</td><td>Root totals 721,909 URLs (Verified Metrics). Per-file counts by year: 2005 about 400, 2010 about 11K, 2015 20,000 per quarter (cap), 2019 about 50K, 2020 about 24K, 2022 about 31K, 2024 about 25K, 2025 about 45K, 2026 through Q4 about 33K, calculated by Site Wise. Non-root sample means in Verified Metrics. Ten of 57 sampled children returned an empty 200 even after one retry, and I treated those as real zeros, which may understate the estimate.</td></tr>
+            <tr><td>2026-12-09</td><td><code>curl https://www.si.com/news-sitemap.xml</code></td><td>200, 1.0MB, exactly 1,000 URLs, each with <code>news:title</code>, <code>news:keywords</code>, <code>news:publication_date</code>, <code>lastmod</code> and one <code>image:image</code> (title = caption); 0 video entries. lastmod range 2026-12-03 to 2026-12-09, publication dates reach back to 2024-06-19. Only 250 of 1,000 URLs end in a 12-character ID. Top first segments: college 306, nfl 211, nba 112, mlb 80, fannation 48, onsi 44, soccer 39, betting 38, mx 34. 448 URLs contain <code>/onsi/</code>.</td></tr>
+            <tr><td>2026-12-09</td><td><code>curl https://www.si.com/feed</code>, <code>/rss</code>, <code>/llms.txt</code>, <code>/ads.txt</code>, <code>/oembed?url=</code></td><td><code>/feed</code> 200 application/xml, 88KB, 84 items with title, link (utm_source=RSS), author, guid (the 12-char ID), description (one sentence, no body), pubDate, language and <code>media:thumbnail</code> with caption and credit. <code>/rss</code> 404 (266KB HTML), <code>/oembed</code> 404. <code>/llms.txt</code> 200, 12KB: brand blurb, 11 section links and 32 latest-article links. ads.txt 12,454 bytes, 6 lines mention minutemedia or voltax.</td></tr>
+            <tr><td>2026-12-09</td><td>Structured-data sample: 14 random feed articles, <code>curl</code> then parse JSON-LD, OG and body</td><td>14/14 returned 200. Every page has one main <code>NewsArticle</code> with headline, description, author, datePublished, dateModified, image, publisher and articleSection, plus a <code>BreadcrumbList</code>; 11 pages add 4 or 8 more <code>NewsArticle</code> stubs (headline, author, description only, no date) for related stories. 8 og: tags and a canonical link on every page. Paragraph text in the HTML runs 1,598 to 4,775 words (median about 2,100, calculated; includes related-story and boilerplate paragraphs). No <code>isAccessibleForFree</code> or paywall markup. Article responses carry <code>cache-control: max-age=43200</code> and <code>x-from-mm: true</code>. The canonical link carries a <code>q:head</code> attribute, so the page is a Qwik server render (inferred, see Source Notes).</td></tr>
+            <tr><td>2026-12-09</td><td><code>curl</code> on a game page: <code>/nfl/scoreboard/lions-vs-bengals-8-13-2026-336</code></td><td>200, 610KB. JSON-LD holds one <code>SportsEvent</code>, two <code>SportsTeam</code>, a <code>Place</code> with <code>PostalAddress</code> and a <code>BreadcrumbList</code>. The trailing number (336) is a per-league game index, not an article ID.</td></tr>
+            <tr><td>2026-12-09</td><td><code>curl -I</code> on a feed thumbnail at images2.minutemediacdn.com</td><td>200 image/jpeg, 305KB, <code>access-control-allow-origin: *</code>, <code>cache-control: private, max-age=31560000</code>, Varnish cache with 14 hits. The URL carries Cloudinary-style transforms (<code>c_fill,w_2880,ar_16:9,f_auto,q_auto</code>) and a path with the original asset ID, so resizing is a URL edit.</td></tr>
+            <tr><td>2026-12-09</td><td>Not probed</td><td>Common Crawl and Wayback coverage were not queried, and no logged-in surface or comment widget was tested. Both are listed as open.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td>Text (articles)</td><td>About 2.1M article URLs, calculated, ±40% (Verified Metrics)</td><td>Sitemap tree plus article HTML with JSON-LD; the feed and news sitemap for increments</td><td>None; 14 of 14 sampled fetches returned 200. No rate limit was hit at about 1 request per second over roughly 250 requests.</td><td>Copyright Minute Media and contributors; no license text read. robots.txt allows all paths except parameters.</td><td>Minutes; the news sitemap lastmod is 2026-12-09T00:21:49Z at the 00:21 probe</td></tr>
+            <tr><td>Images</td><td>One lead image per article in the news sitemap (1,000 of 1,000); body-image counts not measured</td><td>image:loc in the sitemap and media:thumbnail in the feed; direct CDN fetch</td><td>None; <code>access-control-allow-origin: *</code></td><td>Captions credit agencies (for example "IMAGN IMAGES via Reuters Connect" in the sampled feed item), so reuse is a licence-by-source question, not a site-wide right (inferred, see Source Notes)</td><td>Immutable (one-year cache header)</td></tr>
+            <tr><td>Video</td><td>None seen: 0 video entries in the news sitemap, no <code>VideoObject</code> in 14 pages</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td></tr>
+            <tr><td>Audio</td><td>None observed</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td></tr>
+            <tr><td>Comments / reviews</td><td>None in JSON-LD; widget presence not tested (open)</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td></tr>
+            <tr><td>Structured entities</td><td>Game pages (242 for the 2026 NFL sitemap, plus MLB, NBA, NCAAF); authors and teams as JSON-LD fields</td><td>Game sitemaps then <code>SportsEvent</code> JSON-LD</td><td>None</td><td>Facts about games are not copyrightable in the main; page layout is</td><td>Game-day (scores update; cadence unmeasured)</td></tr>
+            <tr><td>Feeds</td><td>/feed 84 items; per-section feed and news sitemaps (237 each)</td><td>Poll /feed every few minutes; poll section news sitemaps for the team network</td><td>None</td><td>Descriptions are one sentence; full text requires the article fetch</td><td>Feed oldest item 1h41m back at the probe</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Only 250 of 1,000 newest news-sitemap URLs end in the 12-character ID that the feed uses as guid, so the ID cannot be the sole key; use the canonical URL, then the ID where present. The same story can sit under several section paths (root, team, <code>/onsi/</code>), and the cross-sitemap overlap is unmeasured (Open Questions).</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>The article. Each page carries a main NewsArticle and, on 11 of 14 sampled pages, 4 to 8 date-less related-story stubs; take only the entry with datePublished or those stubs will be indexed as articles.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Article URL joins the lead image through the sitemap's image:loc and the feed's media:thumbnail. The image path holds an asset ID, which is stable per upload. Author joins by name string only (no author ID seen).</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>JSON-LD headline and datePublished over the og: tags; the body text sits in the HTML paragraphs. News-sitemap publication_date is not reliable for age: it reaches back to 2024-06-19 while lastmod is within six days, so lastmod there tracks updates (inferred, see Source Notes).</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Home cache is 60 s and article cache is 12 h (Probe Log rows 1 and 7). Section news sitemaps are the incremental path; the quarterly files are a backfill.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>5.1% of the newest URLs are betting or betting-promo pages with affiliate intent (Verified Metrics). The sitemap names a <code>fannation</code> and a <code>mx</code> (Spanish) section; quality tiers within the team network are not measured.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>robots.txt disallows <code>/*?*s=*</code>, the search parameter, so on-site search results are not crawlable; external <code>site:</code> queries are the discovery route for retrieval of older pages.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> one article, keyed by canonical URL, with the guid as secondary key.</li>
+        <li><strong>Primary keys &amp; joins:</strong> canonical URL; 12-char ID where present; image asset ID from the CDN path; author name; section path.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) section news sitemaps plus /feed for new items (no auth, ceiling 1,000 URLs per news sitemap); 2) quarterly article sitemaps for backfill (no auth, about 5,180 files, 2.1M URLs; root files capped at 20,000 may miss URLs); 3) game sitemaps for SportsEvent entities; 4) llms.txt for a hand-picked list, not a census.</li>
+        <li><strong>Recrawl cadence:</strong> news and feed every 5 minutes during game days; the current quarter file daily; closed quarters monthly; robots.txt daily because it carries a 900 s cache header.</li>
+        <li><strong>Derivatives to generate:</strong> embeddings of the article body; entity links from articleSection and team path; no ASR or OCR needed.</li>
+        <li><strong>Demo to build:</strong> a coverage-gap viewer: per-section URL count from the sitemap census against the section's share of the news sitemap, to show which teams are over-published.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>License term: the Minute Media licence runs 10 years from 2024 with an option to extend (Context), so the domain stays stable but the operator's crawler policy can change. The current robots.txt names no AI crawler.</li>
+        <li>Sitemap completeness: the 20,000-URL value on four consecutive 2015 quarters shows a cap, so a census that trusts the root files undercounts.</li>
+        <li>Duplicate paths: if the same article appears under root and team sitemaps, a per-sitemap census double-counts.</li>
+        <li>Affiliate drift: betting-promo pages are time-bound offers and expire; keep them out of any evergreen index.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://npr.org/2024/03/19/1239387627/sports-illustrated-will-continue-its-print-edition-under-a-new-publisher">NPR, 2024-03-19: Sports Illustrated print edition continues under a new publisher</a> (read as a search excerpt) <span class="evidence verified">verified</span></li>
+        <li><a href="https://www.hollywoodreporter.com/business/digital/sports-illustrated-new-publisher-minute-media-1235854662/">Hollywood Reporter: new SI publisher Minute Media</a> (read as a search excerpt) <span class="evidence verified">verified</span></li>
+        <li>Probe Log rows 1 to 9, all taken 2026-12-09 <span class="evidence verified">verified</span></li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The site is a Qwik server render. <span class="evidence inferred">inferred</span> <em>Basis:</em> the canonical link carries a <code>q:head</code> attribute and the script path is <code>/vl-prod/build/q-RFD0BxB0.js</code> (Probe Log row 7).</li>
+        <li>News-sitemap lastmod tracks edits, not creation. <span class="evidence inferred">inferred</span> <em>Basis:</em> in the same file lastmod spans 2026-12-03 to 2026-12-09 while publication_date reaches 2024-06-19 (Probe Log row 5).</li>
+        <li>Image reuse depends on the original agency. <span class="evidence inferred">inferred</span> <em>Basis:</em> the media:thumbnail caption in the first feed item reads "IMAGN IMAGES via Reuters Connect" (Probe Log row 6).</li>
+        <li>The 20,000 values in 2015 are a cap. <span class="evidence inferred">inferred</span> <em>Basis:</em> four consecutive quarters return exactly 20,000 URLs while neighbours (2018, 2019) return irregular counts (Probe Log row 4).</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>How much do the root and team sitemaps overlap? Close by hashing all URLs from the 97 root files plus 20 team sections and counting duplicates.</li>
+        <li>What is the real article count behind the 20,000-capped 2015 files? Close by fetching the same quarter's section files and comparing, or by querying Common Crawl by prefix.</li>
+        <li>What is si.com's own monthly traffic? No source read gives it; the closest available figure is a Minute Media company-wide reach claim of 200M monthly users (read via a search excerpt, undated, not SI-specific). Close with a Comscore or SEC-style filing from Authentic Brands.</li>
+        <li>Do crawler-specific rules exist beyond robots.txt (edge UA rules)? Close by a reverse-DNS-verified crawler test, if one is permitted.</li>
+        <li>Is there a comment or reader-contribution surface? Close by rendering an article page in a browser and listing widget requests.</li>
+        <li>Which license text governs reuse of article text? Close by reading the site terms page and any Minute Media data-licensing page.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
