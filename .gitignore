@@ -220,3 +220,5 @@ __marimo__/
 .DS_Store
 local_demos/
 top_site.jsonl
+domain_authority_traffic_*.jsonl
+top_site*.jsonl
