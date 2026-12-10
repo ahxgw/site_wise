@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fifa.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-10</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>fifa.com</h1>
+      <p class="lede">fifa.com is FIFA's client-rendered site; content sits in keyless JSON APIs and 10-language sitemaps (52K English URLs), plus a 590-competition match-data API.</p>
+      <div class="tag-row">
+        <span class="tag">Sports governing body</span>
+        <span class="tag">Client-rendered shell</span>
+        <span class="tag">Open JSON APIs</span>
+        <span class="tag">10 languages</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>fifa.com is the public site of FIFA, the governing body of association football, branded FIFA+ for its video and editorial product. Its terms of service are issued by FIFA for the "FIFA Digital Platforms" (<a href="https://inside.fifa.com/terms-of-service">FIFA terms of service</a>, read in full by curl on 2026-12-10) <span class="evidence verified">verified</span>. Money comes mostly from tournaments, not the site: FIFA reported $2.661B revenue for 2025 (trade coverage of the annual report, below) <span class="evidence verified">verified</span>.</p>
+      <p>For an index builder the interesting fact is the split. The HTML a plain fetch gets is a 4.5KB empty shell (Probe Log row 7), so a page-by-page HTML crawl sees nothing. The same content is served as JSON from a separate host, <code>cxm-api.fifa.com</code>, which also hosts the sitemaps named in robots.txt, and match data sits on <code>api.fifa.com</code> (Probe Log rows 8 and 9). Both answered anonymous requests with no key.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>www.fifa.com (fifa.com answers 301 to www, Probe Log row 1)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://www.fifa.com/{lang}/{path}; articles at <code>/en/articles/{slug}</code> or under <code>/tournaments/.../articles/{slug}</code>; videos at <code>/{lang}/watch/{id}</code></dd></div>
+        <div><dt>Category</dt><dd>Sport governing body, news and video, match data</dd></div>
+        <div><dt>Grouped hosts</dt><dd>cxm-api.fifa.com (content and sitemaps), api.fifa.com (match data), digitalhub.fifa.com (images), fdh-api.fifa.com and play.fifa.com (named in the JS bundle only, not probed)</dd></div>
+        <div><dt>Owner</dt><dd>FIFA (terms of service above)</dd></div>
+        <div><dt>Business model</dt><dd>Site is a distribution surface for tournament rights, with a consent and ad-tech stack (Probe Log row 1, CSP). Site-level revenue is not disclosed in any source read.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>Sitemap tree</dt>
+          <dd>robots.txt names two entry points on cxm-api; the index lists 10 language children (en fr de es id pt ar ja ko it), and each is itself an index: English 243 children, the others 160 to 206, 1,871 in total (calculated by Site Wise) — as of 2026-12-10 (Probe Log row 4). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>English URLs, full census</dt>
+          <dd>51,842 across all 243 children, zero empty or failed responses: 32,322 videos (33 files, 1,000 per file), 13,880 articles (139 files, 100 per file), 4,019 season-scoped page URLs (62 files), 1,621 other pages (9 files) (summed by Site Wise) — as of 2026-12-10 (Probe Log row 4). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Article URLs, all languages</dt>
+          <dd>About 91K: 13,880 English plus about 77K from the nine other languages, extrapolated from file counts and the size of each last file (parts are fixed at 100). Calculated by Site Wise; per-language range 6.6K (it) to 10.8K (es) — as of 2026-12-10 (Probe Log row 5). <span class="evidence verified">verified</span> inputs</dd>
+        </div>
+        <div>
+          <dt>Video URLs, all languages</dt>
+          <dd>About 267K URLs, but they are mostly language variants of the same IDs: 837 of 874 French IDs in part 0 also appear in English part 0 (96%), and 173 of 603 in part 5 (29%). Unique videos is therefore between 32K (English floor) and 267K — as of 2026-12-10 (Probe Log row 5). <span class="evidence verified">verified</span> overlap; unique count in Open Questions.</dd>
+        </div>
+        <div>
+          <dt>Article recency window</dt>
+          <dd>The newest English article file spans 2026-12-04 to 2026-12-09 for 100 URLs (about 18 a day, calculated). The oldest file (part 138) has lastmod 2022-02-01 to 2022-04-11, so the article sitemaps cover about 4.8 years by lastmod — as of 2026-12-10 (Probe Log row 4). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>News sitemap</dt>
+          <dd>118 URLs with publication dates from 2026-12-08T05:00Z to 2026-12-09T22:50Z, about 2.8 an hour (calculated) — as of 2026-12-10 (Probe Log row 6). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Competitions in match API</dt>
+          <dd>590 in one response (<code>count=5000</code>); the World Cup has 23 seasons from 1930 to 2026 and the 2022 season returns 64 matches — as of 2026-12-10 (Probe Log row 9). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Video sitemap sample</dt>
+          <dd>First English file: 1,000 videos, 37.7 hours of declared duration (mean 136 seconds, calculated; one upcoming draw is declared as 1 second), 973 with a description, 914 with a publication date — as of 2026-12-10 (Probe Log row 10). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Article body size</dt>
+          <dd>One sampled article: 417 words of rich text in a 15.8KB JSON section, against a 4.5KB HTML shell for the same URL — as of 2026-12-10 (Probe Log rows 7 and 8). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>FIFA revenue 2025</dt>
+          <dd>$2.661B, with $1.044B from TV rights, $965M from marketing and $411M from hospitality and tickets, as reported by <a href="https://www.insideworldfootball.com/2026/03/23/fifa-reports-2-6bn-revenue-2025-projects-14bn-2027-30-cycle/">Inside World Football</a> (2026-03-23, read as a search excerpt; the primary annual-report page is a client-rendered shell, so I could not read it directly) <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes ran on 2026-12-10 from one residential IP with the user-agent <code>Mozilla/5.0 (compatible; SiteWise research)</code>. No other user-agent was tried. Sitemap children were fetched at about one request per second. The JS bundle holds embedded service keys; I did not use them and none are recorded here.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>curl -sI</code> on fifa.com and www.fifa.com; <code>dig +short www.fifa.com</code></td><td data-label="Observation">Apex: 301 to https://www.fifa.com/, <code>cache-control: no-store</code>. www: 200 text/html, <code>cache-control: public, max-age=60</code>, an <code>x-azure-ref</code> header, and Akamai headers (<code>akamai-grn</code>) with <code>_abck</code> and <code>bm_sz</code> cookies set on a cookie-less request. DNS gives <code>www.fifa.com.edgekey.net</code> then <code>akamaiedge.net</code>. The CSP allows several dozen ad, analytics and social hosts.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>curl -sL https://www.fifa.com/robots.txt</code></td><td data-label="Observation">200, 216 bytes. Single group <code>User-agent: *</code> with three Disallows: <code>/*archive?filters=</code>, <code>/*searchOverlay=</code> and <code>/*/search?</code>. Two Sitemap lines, both on cxm-api.fifa.com: <code>/fifaplusweb/api/sitemaps</code> and <code>/sitemaps/news/0</code>. No AI-crawler blocks.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>curl -sL https://www.fifa.com/llms.txt</code></td><td data-label="Observation">200 text/html, which is the app shell (body starts with <code>&lt;!doctype html&gt;</code>), not a text file. Treated as absent.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe">Index and census: <code>cxm-api.fifa.com/fifaplusweb/api/sitemaps</code>, then every one of the 243 English children</td><td data-label="Observation">Index 200, 1,041 bytes, 10 language children. English child names: <code>/sitemaps/en/{pages|articles|videos}/{n}</code> and 62 <code>/sitemaps/en/pages?seasonId=...</code>. Each file has <code>lastmod</code> and <code>xhtml:link</code> hreflang alternates. Totals are in Verified Metrics. Files are sorted newest first (part 0 lastmod 2026-12-04 to 12-09; part 138 lastmod 2022-02-01 to 04-11). Pace about 1 request per second, no 403 or 429.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe">Nine other languages: counted children by type, fetched the last articles file and the last videos file of each; fetched French videos 0 and 5 to compare IDs with English</td><td data-label="Observation">Per-language article estimates 6.6K to 10.8K and video-URL estimates 24K to 28K (Verified Metrics). The French and English video files share IDs with localized titles (837 of 874 in part 0; 173 of 603 in part 5). Pages files: 6 or 7 per language plus 62 season files each; their URL counts were not measured outside English.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>curl https://cxm-api.fifa.com/fifaplusweb/api/sitemaps/news/0</code></td><td data-label="Observation">200, 55.6KB, 118 URLs in Google-News format with <code>news:title</code>, <code>news:language</code> (en) and <code>publication_date</code>. A HEAD on <code>/news/1</code> returned 405, so only part 0 was read.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe">Article page: <code>curl -sL</code> on the Palmeiras v Toluca report URL, then a parse for title, canonical, JSON-LD, Open Graph and hreflang</td><td data-label="Observation">200 text/html, 4,551 bytes, 1.25 seconds. No <code>&lt;title&gt;</code>, no canonical, 0 JSON-LD blocks, 0 Open Graph tags, 0 hreflang tags, 6 characters of visible body text. Scripts: a consent loader, a PingOne script, <code>/static/js/main.a13fe7a9.js</code> (307KB) and a long Akamai sensor path. The JS names the hosts in Grouped hosts and an API root <code>cxm-api.fifa.com/fifaplusweb/api</code>.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>GET cxm-api.../fifaplusweb/api/pages/en/tournaments/.../articles/palmeiras-toluca-highlights-report</code> and the <code>entryEndpoint</code> it returns</td><td data-label="Observation">Page JSON 200, 3.9KB: <code>pageId</code>, <code>template</code>, 16 <code>tags</code> (each with a numeric id and a source such as <code>FDCP</code>), <code>relativeUrlsSEO</code> with 9 locales (id absent for this article although the index lists 10 languages), <code>meta</code> (title, description, image) and a pointer to <code>/sections/article/{id}?locale=en</code>. Section JSON 200, 15.8KB: <code>articleTitle</code>, <code>articlePublishedDate</code>, <code>heroVideoEntryId</code>, structured <code>richtext</code>, <code>previewImage</code>. The video section path I guessed (<code>/sections/video/{id}</code>) returned 404.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>GET api.fifa.com/api/v3/competitions/all</code>, <code>/seasons?idCompetition=17</code>, <code>/calendar/matches?idCompetition=17&amp;idSeason=255711</code></td><td data-label="Observation">All 200 with no key. <code>count=500</code> returns 500 with a <code>ContinuationToken</code> of 500, but the documented-looking token parameters I tried returned the same page, so paging by token did not work for me; <code>count=5000</code> returns all 590 with no token. Seasons for the World Cup: 23 (1930 to 2026). Matches for 2022: 64, each with <code>IdMatch</code>, stage, group, attendance, weather and localized names.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe">First English videos file: <code>.../sitemaps/en/videos/0</code></td><td data-label="Observation">200, 1.9MB, 1,000 entries. Each has <code>video:title</code>, <code>video:thumbnail_loc</code> (a <code>digitalhub.fifa.com/media/?mediaId=</code> URL) and <code>video:player_loc</code> (an iframe <code>/webview/video-player/{id}</code>), plus <code>video:duration</code> in seconds. No <code>video:content_loc</code>, so no direct media file is exposed in the sitemap.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe"><code>curl -sI</code> on a digitalhub.fifa.com <code>/transform/{uuid}/...</code> image URL taken from the page JSON</td><td data-label="Observation">200 image/jpeg, 866KB, <code>cache-control: public, max-age=900, s-maxage=15552000</code>, served via CloudFront from an nginx origin.</td></tr>
+            <tr><td data-label="Date">2026-12-10</td><td data-label="Probe">Read the full <a href="https://inside.fifa.com/terms-of-service">terms of service</a> (27.6K characters of text) and grep for robots, spiders, scraping, crawling</td><td data-label="Observation">One match: clause 6.6 bars "robots, spiders or other automated programmes or manual processes" used "to manipulate or circumvent their intended functionality", with ticket availability as the example. No clause on indexing, scraping or text and data mining by name.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text (articles)</td><td data-label="Objects &amp; est. count">About 91K URLs across 10 languages, 13,880 in English (Verified Metrics)</td><td data-label="Best legitimate path">Sitemap child, then page JSON, then section JSON for the body (Probe Log rows 4, 8). The HTML does not carry the text.</td><td data-label="Auth &amp; quota">None for the requests made; about 250 requests at 1 per second, no limit seen. Threshold open.</td><td data-label="License / display">FIFA reserves all rights in the terms. A FIFA grassroots page, seen only as a search excerpt, allows editorial non-commercial reuse of article text with credit; I did not read it in full, so treat as unconfirmed.</td><td data-label="Freshness">About 18 new English articles a day (Verified Metrics); news sitemap about 2.8 URLs an hour</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects &amp; est. count">One <code>meta.image</code> and <code>previewImage</code> per article; total not measured</td><td data-label="Best legitimate path">digitalhub URLs from page JSON and video thumbnails</td><td data-label="Auth &amp; quota">None; 180-day shared-cache header</td><td data-label="License / display">Credits and rights are per image; no site-wide licence read</td><td data-label="Freshness">Immutable by UUID (inferred, see Source Notes)</td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects &amp; est. count">32K English video URLs; up to 267K across languages, unique count open</td><td data-label="Best legitimate path">Video sitemaps give title, description, duration, thumbnail and iframe player; no media file</td><td data-label="Auth &amp; quota">Sitemap open; whether the player needs a token is not tested</td><td data-label="License / display">Embed through <code>player_loc</code> only; no download path seen</td><td data-label="Freshness">Newest English video lastmod 2026-12-09T21:01Z</td></tr>
+            <tr><td data-label="Modality">Audio</td><td data-label="Objects &amp; est. count">None observed</td><td data-label="Best legitimate path">n/a</td><td data-label="Auth &amp; quota">n/a</td><td data-label="License / display">n/a</td><td data-label="Freshness">n/a</td></tr>
+            <tr><td data-label="Modality">Comments / reviews</td><td data-label="Objects &amp; est. count">None observed in any JSON read</td><td data-label="Best legitimate path">n/a</td><td data-label="Auth &amp; quota">n/a</td><td data-label="License / display">n/a</td><td data-label="Freshness">n/a</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects &amp; est. count">590 competitions, 23 World Cup seasons, 64 matches in the 2022 season; teams and players not measured</td><td data-label="Best legitimate path"><code>api.fifa.com/api/v3</code> competitions, seasons, calendar/matches</td><td data-label="Auth &amp; quota">None for the three calls made</td><td data-label="License / display">No data licence read; terms reserve rights</td><td data-label="Freshness">Cadence not measured</td></tr>
+            <tr><td data-label="Modality">Page tags</td><td data-label="Objects &amp; est. count">16 tags on the sample article, each with a season or competition id</td><td data-label="Best legitimate path">Page JSON <code>tags</code></td><td data-label="Auth &amp; quota">None</td><td data-label="License / display">Metadata</td><td data-label="Freshness">Same as the page</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Articles have a stable <code>pageId</code> and one slug per language (the French slug differs from the English one), tied together by <code>relativeUrlsSEO</code> and by sitemap hreflang links. Videos keep one ID across languages (<code>/{lang}/watch/{id}</code>), so dedupe on the ID, not the URL.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>For articles, the section JSON with its rich-text nodes, split by heading, with the page's tags attached. For video, the sitemap entry (title, description, duration) as there is no transcript path here. For matches, one match record joined to its season and competition.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Article to hero video: <code>heroVideoEntryId</code> in the section JSON. Article to image: <code>previewImage.entryId</code>. Article to competition: tag <code>id</code> equals the <code>seasonId</code> used in the page sitemaps (292989 appears in both the sample tags and a sitemap name). Whether tag IDs equal <code>IdSeason</code> in the match API is open.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>The section JSON <code>articleTitle</code> and <code>richtext</code>. The page JSON <code>meta.title</code> had a typo in my sample ("sens" for "sends") while the section title was correct, so prefer the section field.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Sitemaps are sorted newest first, so a crawler can read part 0 and stop at its last seen lastmod. Match-record and article change rates were not measured; the sitemap lastmod is the only change signal read.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Single publisher, so little spam. The risk is duplicates: translated and original variants, and the same video under many language URLs.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>The site's own search is a separate API that needs a function key shipped in the JS bundle (observed in the bundle, key not used here). Robots.txt disallows internal search result URLs, so <code>site:</code> queries and the sitemaps are the open routes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> article section (heading-level chunk) with tags; video entry; match record.</li>
+        <li><strong>Primary keys &amp; joins:</strong> <code>pageId</code> and slug-per-language for articles, video ID, <code>IdMatch</code>, <code>IdSeason</code>, tag id.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) sitemap tree, then page JSON and section JSON, no auth, about 91K articles, one request per article for body plus one for metadata; 2) <code>api.fifa.com/api/v3</code> for competitions, seasons and matches, no auth, ceiling not yet counted; 3) video sitemaps for metadata (about 267K URLs, deduped by ID), no media access; 4) plain HTML is not a route.</li>
+        <li><strong>Recrawl cadence:</strong> poll sitemap part 0 and the news sitemap hourly (a design choice sized to about 2.8 news URLs an hour); match data on match days at a rate set once the Akamai threshold is measured; the back catalogue monthly by lastmod.</li>
+        <li><strong>Derivatives to generate:</strong> embeddings from section text; thumbnail embeddings for video; no ASR or OCR until a media path is found.</li>
+        <li><strong>Demo to build:</strong> a four-hop crawl from one sitemap entry to page JSON, section JSON and hero video metadata, checking how many of the 13,880 English articles resolve all four.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The JSON routes are an application's internal API, not a documented interface; a front-end release can rename them without notice (the video section path I guessed already 404s).</li>
+        <li>Akamai bot cookies are set on the first request (Probe Log row 1); the throttle for sustained crawling of cxm-api and api.fifa.com is unmeasured and could tighten around the 2026 men's World Cup.</li>
+        <li>Clause 6.6 of the terms is narrow today, but the terms say FIFA may change them at any time (search excerpt of the same page); re-read before a production crawl.</li>
+        <li>The search API's function key lives in a public bundle; any move to rotate or hide it would not affect the sitemap route but removes a query shortcut.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://inside.fifa.com/terms-of-service">FIFA terms of service</a>, read in full 2026-12-10 <span class="evidence verified">verified</span></li>
+        <li><a href="https://www.insideworldfootball.com/2026/03/23/fifa-reports-2-6bn-revenue-2025-projects-14bn-2027-30-cycle/">Inside World Football, 2026-03-23: FIFA reports $2.6bn revenue for 2025</a> (read as a search excerpt) <span class="evidence verified">verified</span></li>
+        <li>Probe Log rows 1 to 11, all taken 2026-12-10 <span class="evidence verified">verified</span></li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The front end is a client-rendered single-page app. <span class="evidence inferred">inferred</span> <em>Basis:</em> the article URL returns a 4,551-byte document with no title and 6 characters of body text, plus <code>/static/js/main.a13fe7a9.js</code> (Probe Log row 7).</li>
+        <li>Akamai Bot Manager fronts www. <span class="evidence inferred">inferred</span> <em>Basis:</em> <code>_abck</code> and <code>bm_sz</code> cookies and the <code>akamai-grn</code> header on a first request (Probe Log row 1).</li>
+        <li>Sitemaps are ordered by lastmod, newest first. <span class="evidence inferred">inferred</span> <em>Basis:</em> English articles part 0 spans 2026-12-04 to 12-09 and part 138 spans 2022-02 to 04 (Probe Log row 4).</li>
+        <li>Articles older than about early 2022 are outside the sitemap tree. <span class="evidence inferred">inferred</span> <em>Basis:</em> the last English articles file has lastmod 2022-02-01 at its oldest, and robots.txt disallows <code>/*archive?filters=</code> (Probe Log rows 2 and 4).</li>
+        <li>Image URLs are immutable. <span class="evidence inferred">inferred</span> <em>Basis:</em> the path is keyed by a UUID and the shared-cache TTL is 180 days (Probe Log row 11).</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>How many unique videos exist? Close by fetching all 10 languages' video files (about 267 requests) and counting distinct IDs.</li>
+        <li>How many pages URLs exist outside English? Close by fetching the 6 to 7 pages files and 62 season files for each of the nine languages.</li>
+        <li>Do search-engine crawlers get server-rendered HTML with JSON-LD, or the same empty shell? Close with a Common Crawl record or a Search Console URL inspection for an article URL; I did not try other user-agents.</li>
+        <li>How big is the match corpus? Close by calling <code>calendar/matches</code> for each of the 590 competitions' seasons and summing.</li>
+        <li>Do the sitemap <code>seasonId</code> and tag ids equal <code>IdSeason</code> in api.fifa.com? Close by comparing 20 values between page JSON and the seasons endpoint.</li>
+        <li>Where is the video file and its captions? Close by loading the iframe <code>/webview/video-player/{id}</code> in a browser and reading its network calls.</li>
+        <li>What is fifa.com's own traffic and FIFA+ audience? No source read gives a figure; close with an annual-report digital KPI or a stated estimator.</li>
+        <li>What request rate trips Akamai on cxm-api and api.fifa.com? Close with a paced ramp from 1 to 5 requests per second, aborting on the first 403.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
