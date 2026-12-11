@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>claude.ai Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../docs/index.html">Site Wise</a>
+      <span>2026-12-11</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>claude.ai</h1>
+      <p class="lede">claude.ai is Anthropic's challenge-walled chat app; its public text lives on four sibling hosts with 17K sitemap URLs; chats and artifacts stay private.</p>
+      <div class="tag-row">
+        <span class="tag">AI assistant</span>
+        <span class="tag">Login-gated app</span>
+        <span class="tag">Cloudflare challenge</span>
+        <span class="tag">Public corpus elsewhere</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../docs/methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>claude.ai is the web client for Claude, the assistant made by Anthropic PBC. The page schema names the owner: JSON-LD in the shell lists an Organization "Anthropic" at anthropic.com (Probe Log row 6) <span class="evidence verified">verified</span>. Anthropic sells subscriptions (Free, Pro, Max, Ultra, Team, Enterprise per its <a href="https://support.claude.com/en/articles/16762437-public-links-for-shared-chats">help center</a>) and API usage; this report does not split revenue between them.</p>
+      <p>For an index builder the main fact is that <strong>claude.ai is almost not a corpus</strong>. The home page and every app route answer a Cloudflare challenge to a plain client (Probe Log rows 1 and 3), conversations are private, and the two public object types, shared chats and published artifacts, are kept out of crawlers (Probe Log row 2, Access Matrix). What an index can legitimately hold about Claude sits on sibling hosts: claude.com, support.claude.com, platform.claude.com and anthropic.com, all with open sitemaps (Probe Log rows 7 to 9). Those hosts are covered here because they are the only retrievable surface that describes this product.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>claude.ai (www.claude.ai answers 301 to the apex, Probe Log row 1)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://claude.ai/ ; app routes <code>/new</code>, <code>/chats</code>, <code>/code</code>, <code>/projects</code>; sharing routes <code>/share/</code>, <code>/artifact/</code> named in robots.txt</dd></div>
+        <div><dt>Category</dt><dd>AI assistant, consumer and enterprise</dd></div>
+        <div><dt>Grouped hosts</dt><dd>claude.com (marketing, docs pointers), support.claude.com (help center), platform.claude.com (API docs), www.anthropic.com (news, research), assets-proxy.anthropic.com (JS and CSS), claudeusercontent.com and claudemcpcontent.com subdomains (sandboxed artifact and MCP frames, named in the CSP, Probe Log row 6)</dd></div>
+        <div><dt>Owner</dt><dd>Anthropic PBC (JSON-LD, Probe Log row 6)</dd></div>
+        <div><dt>Business model</dt><dd>Subscriptions and metered API; see Verified Metrics for the third-party run-rate reports</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>Web visits, October 2026</dt>
+          <dd>1.253B visits, a record month, per Similarweb as reported by <a href="https://fourweekmba.com/ai-claude-hits-a-record-1-253b-web-visits-21-of-chatgpts/">FourWeekMBA</a>; visits are sessions, not people. Third-party estimate, not an Anthropic figure — as of Oct 2026. <span class="evidence verified">verified</span> as reported by that estimator</dd>
+        </div>
+        <div>
+          <dt>Revenue run-rate</dt>
+          <dd>Over $30B in early April 2026 (<a href="https://www.pymnts.com/artificial-intelligence-2/2026/anthropic-hits-30-billion-run-rate-as-enterprise-demand-accelerates/">PYMNTS</a>); $65B by end of July 2026 per <a href="https://news.bgov.com/legal-ops-and-tech/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo">Bloomberg Government</a> citing a source, which Anthropic has not confirmed. Run-rate is an extrapolation, not booked revenue — as of 2026-07-31. <span class="evidence verified">verified</span> as reported</dd>
+        </div>
+        <div>
+          <dt>claude.com sitemap</dt>
+          <dd>5,299 URLs, no lastmod: marketplace 2,014 (connectors 1,299, plugins 659, agents-products 53), resources 608, changelog 308, customers 302, code-with-claude 149; locale prefixes ko 380, ja 361, de 351, fr 347, es 198, it 192 (counted by Site Wise) — as of 2026-12-11 (Probe Log row 7). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>claude.com docs sitemap</dt>
+          <dd>309 URLs, all with lastmod, range 2026-09-25 to 2026-12-11 (Probe Log row 7). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>support.claude.com sitemap</dt>
+          <dd>4,981 URLs across 12 locales, 59,737 hreflang links; English is 417 URLs (402 articles, 15 collections); lastmod range 2025-06-03 to 2026-12-10 (counted by Site Wise) — as of 2026-12-11 (Probe Log row 7). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>platform.claude.com sitemap</dt>
+          <dd>5,697 URLs, 5,666 under <code>/docs/</code>: English 1,122, then 413 per each of 11 other locales (counted by Site Wise); cookbook sitemap adds 103 URLs — as of 2026-12-11 (Probe Log row 7). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>anthropic.com sitemap</dt>
+          <dd>618 URLs: news 285, research 237, legal 31 — as of 2026-12-11 (Probe Log row 7). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>llms.txt corpus</dt>
+          <dd>platform.claude.com/llms-full.txt is 70.0MB, llms.txt 129KB; support.claude.com/llms.txt is 784KB — as of 2026-12-11 (Probe Log row 8). <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap total, four open hosts</dt>
+          <dd>About 17K URLs (5,299 + 309 + 4,981 + 5,697 + 103 + 618 = 17,007), most of them locale copies; calculated by Site Wise — as of 2026-12-11. <span class="evidence verified">verified</span> inputs (Probe Log row 7)</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations made on 2026-12-11 from one US-routed client with the default curl user agent; no browser headers were forged. The sandbox reaches the web through a proxy, so DNS answers are not used for CDN claims.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>2026-12-11</td><td><code>curl -sI https://claude.ai/</code> and <code>https://www.claude.ai/</code></td><td>Apex: 403, <code>cf-mitigated: challenge</code>, <code>server: cloudflare</code>, 4.9KB "Just a moment" page, strict CSP that allows only challenges.cloudflare.com. www: 301 to the apex. <code>dig +short</code> returned an IP, but the proxy sits in the path so CDN posture rests on the headers.</td></tr>
+            <tr><td>2</td><td>2026-12-11</td><td><code>curl -sL https://claude.ai/robots.txt</code> (67 lines)</td><td>Reachable without a challenge. Lines 6 to 10: GPTBot, OAI-SearchBot, ChatGPT-User, Google-Extended get <code>Disallow: /</code>. Lines 1 to 4: ia_archiver may fetch only <code>/$</code> and <code>/login</code>. Lines 12 to 27 (AdsBot) and 29 to 46 (adidxbot) disallow <code>/artifact/</code>, <code>/artifacts/</code>, <code>/public/artifacts/</code>, <code>/share/</code>, <code>/docs/</code>, <code>/sheets/</code>, <code>/slides/</code>, <code>/motion/</code>, <code>?artifact=</code> and <code>?frame=</code> forms. Lines 48 to 53: ClaudeBot and CCBot disallow only <code>/api/*</code>, <code>/lti/*</code>, <code>/u/</code>. Lines 55 to 60: Googlebot and Bingbot are allowed exactly one API path, <code>/api/frame/public/profiles/~explore$</code>, plus <code>/api/desktop/</code>. Line 67: <code>Sitemap: https://claude.ai/sitemap.xml</code>.</td></tr>
+            <tr><td>3</td><td>2026-12-11</td><td>Status of 16 paths on claude.ai</td><td><code>/sitemap.xml</code>, <code>/login</code>, <code>/new</code>, <code>/chats</code>, <code>/code</code>, <code>/projects</code>, <code>/pricing</code>, <code>/manifest.json</code>, <code>/api/organizations</code> and <code>/api/bootstrap</code>: all 403 challenge. <code>/download</code>: 301 to claude.com/download. <code>/favicon.ico</code>: 200, <code>cache-control: public, max-age=86400</code>. <code>/.well-known/ai-plugin.json</code>, <code>mcp.json</code>, <code>oauth-protected-resource</code>: 404. The sitemap named in robots.txt is itself walled, so it could not be counted. The <code>/api/</code> paths were fetched once to see the wall and are disallowed by robots.txt for this agent; they were not retried.</td></tr>
+            <tr><td>4</td><td>2026-12-11</td><td><code>curl -s https://claude.ai/llms.txt</code>, <code>/humans.txt</code>, <code>/ads.txt</code>, <code>/security.txt</code></td><td>All four return 200 with the same 459,487-byte HTML app shell: a soft 404 for any unmapped path. So "200 on /llms.txt" is not evidence that the file exists. Shell headers: <code>cache-control: private, no-store</code>, <code>x-robots-tag: none</code>, <code>content-encoding: gzip</code>.</td></tr>
+            <tr><td>5</td><td>2026-12-11</td><td>Grep of the 459KB shell for hosts and metadata</td><td>70 references to assets-proxy.anthropic.com, one script module from it; only 12 distinct hosts in the HTML. Meta: description, og:type, og:site_name, one og:image (1138x640), twitter:card; no canonical, no hreflang. Catalog attributes list 48 locale catalogs and 52,571 UI messages.</td></tr>
+            <tr><td>6</td><td>2026-12-11</td><td>JSON-LD and CSP from the shell</td><td>One JSON-LD graph: WebSite "Claude.ai" and Organization "Anthropic" with three sameAs links; nothing about conversations or products. CSP <code>frame-src</code> lists 25 sources including seven claudeusercontent.com hosts (www, gdrive, repl, pages, maps, support, captcha) and *.claudemcpcontent.com, which is where sandboxed artifact and MCP content renders.</td></tr>
+            <tr><td>7</td><td>2026-12-11</td><td>Fetch and count the sitemaps on claude.com, support, platform, anthropic.com</td><td>Six files, all 200, plain urlsets (no index), no gzip needed. Counts, path families and lastmod ranges are in Verified Metrics. claude.com's main sitemap has no lastmod at all; support has lastmod on every URL and 12 hreflang links per URL group.</td></tr>
+            <tr><td>8</td><td>2026-12-11</td><td>llms.txt on each host; <code>curl -s -o /dev/null -w "%{http_code} %{content_type}"</code></td><td>platform.claude.com: llms.txt 200 text/plain, llms-full.txt 200 70.0MB, and <code>/docs/en/api/overview.md</code> 200 text/markdown, so every docs page has a Markdown twin. support.claude.com/llms.txt: 200, 784KB. claude.com and www.anthropic.com: 404.</td></tr>
+            <tr><td>9</td><td>2026-12-11</td><td>Structured-data sample: 12 random sitemap URLs per host, 1.2s apart</td><td>All 48 returned 200 with og:title and a canonical link. JSON-LD: claude.com 12 of 12 (WebSite, Organization, Brand, sometimes BlogPosting and BreadcrumbList); support 12 of 12 (Article plus BreadcrumbList, plus hreflang and article:modified_time on every page); platform 6 of 12 (BreadcrumbList only; no Article); anthropic.com 12 of 12 (NewsArticle or Article with modified time).</td></tr>
+            <tr><td>10</td><td>2026-12-11</td><td>Read of two help-center articles on sharing</td><td><a href="https://support.claude.com/en/articles/16762437-public-links-for-shared-chats">Public links for shared chats</a>: every shared chat page carries noindex; no directory or sitemap of shared chats is published; links are long random strings; third-party archives may keep copies. <a href="https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts">Explore</a> is a beta page of artifacts people made, shown only for those shared with "Show on Explore".</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td>Conversations (text)</td><td>Private by default; count not public. Shared chats are the only public subset, count open.</td><td>None for bulk. Per-link fetch of a shared chat if the owner gives the URL.</td><td>Public link needs no account, but only on Free, Pro, Max, Ultra plans (Probe Log row 10). Edge challenge applies to plain clients (rows 1, 3).</td><td>noindex on every shared page, no sitemap (row 10); consumer terms forbid crawling "other than as permitted" (<a href="https://www.anthropic.com/legal/consumer-terms">terms</a>, read by curl 2026-12-11). Do not index.</td><td>Owner can unshare at once, so a link can die between crawls.</td></tr>
+            <tr><td>Artifacts (HTML, apps)</td><td>Open. Rendered in sandbox subdomains (row 6); listed on Explore only when the owner opts in.</td><td>None legitimate for crawl. robots.txt names <code>/artifact/</code>, <code>/public/artifacts/</code>, <code>/code/artifact/</code> as disallowed for the AdsBot group (row 2).</td><td>Link-holder access; Explore is beta and per-plan (row 10).</td><td>Help center asks search engines not to list them; the page is user-authored, so rights sit with each author.</td><td>Authors can edit and unpublish.</td></tr>
+            <tr><td>Marketing, changelog, customers</td><td>claude.com: about 3.3K URLs outside the marketplace (resources 608, changelog 308, customers 302, locales, code-with-claude 149) — Verified Metrics.</td><td>claude.com/sitemap.xml and /docs/sitemap.xml, then page crawl.</td><td>Open, no key; 12 of 12 sampled pages 200 (row 9).</td><td>Standard site terms; BlogPosting JSON-LD on blog items.</td><td>Changelog is the freshest class; docs sitemap lastmod reaches 2026-12-11.</td></tr>
+            <tr><td>Help center and API docs (text)</td><td>support: 402 English articles (about 4,981 URLs with locales). platform docs: 1,122 English URLs (5,666 with locales).</td><td>support.claude.com/sitemap.xml with lastmod; platform <code>/llms-full.txt</code> (70.0MB) or per-page <code>.md</code> twins (row 8).</td><td>Open, no key. support robots sets <code>Crawl-delay: 1</code>; platform disallows only <code>/api/</code>.</td><td>Provider-published docs; reuse terms not read for these hosts, so open for the index builder to confirm.</td><td>support lastmod to 2026-12-10, so edits land daily. Locale copies lag English; only English carries the full set.</td></tr>
+            <tr><td>Images, video, audio</td><td>Open. Shell exposes one 1138x640 og:image (row 5). CSP allows YouTube frames only (row 6); no first-party video host or audio endpoint was observed.</td><td>og:image per page; YouTube channel via its own API, outside this host.</td><td>Open for og:image; none otherwise.</td><td>Brand imagery; screenshots in help articles are provider-owned.</td><td>Static.</td></tr>
+            <tr><td>Comments / reviews</td><td>None observed; the product has no public comment surface in the sitemaps or robots paths.</td><td>None.</td><td>n/a</td><td>n/a</td><td>n/a</td></tr>
+            <tr><td>Structured entities</td><td>claude.com marketplace: 1,299 connector pages and 659 plugin pages; anthropic.com research 237 and news 285.</td><td>claude.com sitemap (path prefix <code>/marketplace/connectors</code>, <code>/marketplace/plugins</code>); anthropic.com Article JSON-LD (row 9).</td><td>Open, no key.</td><td>Partner-submitted listings; display rules not read.</td><td>Marketplace pages carry no lastmod, so freshness needs recrawl or the changelog (308 URLs).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Help-center URLs are <code>/{locale}/articles/{numeric id}-{slug}</code> and the numeric id is shared across 12 locales (the de URL for id 7996845 lists the en twin in hreflang; Probe Log row 7), so id is the dedup key and slug is not. Docs pages are <code>/docs/{locale}/...</code> with an <code>.md</code> twin.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>Help article and docs page for text; connector or plugin page for marketplace entities. Chats and artifacts have no legitimate unit.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Weak. Join keys are the support article id across locales and the docs path across <code>.html</code> and <code>.md</code>. There is no media table to join to.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>For docs, the <code>.md</code> twin over the rendered page: it is the source text without navigation. For support, JSON-LD <code>Article</code> plus <code>article:modified_time</code> (row 9). Marketing pages: body text; JSON-LD there describes the organization, not the page (row 9).</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>support lastmod is exact, so use it. claude.com has no lastmod in the main sitemap, so crawl by path class: changelog daily, marketplace weekly, resources weekly.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>The soft-404 shell (row 4) means a status-code-only crawler records fake llms.txt, humans.txt and ads.txt files on claude.ai; fingerprint the 459,487-byte body or its <code>data-build-id</code> to discard them.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Not observable: the app is walled. The robots.txt allowing Googlebot and Bingbot one Explore profile API path (row 2) is the only sign of a search-facing carve-out. <em>Basis:</em> robots.txt lines 55 to 60 name that single path for those two agents and no other crawler.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Open. Search queries that land on claude.ai are navigational (the brand) because no content page is crawlable (rows 1, 3); informational queries about Claude land on support and platform hosts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> help article (by numeric id), docs page (Markdown), changelog entry, connector or plugin page, research or news post. Never a conversation or artifact.</li>
+        <li><strong>Primary keys &amp; joins:</strong> support article id; docs path; claude.com path; each source host's canonical URL. Locale is a facet, not a key.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) platform llms-full.txt (70.0MB, open, English-first, one request); 2) support and anthropic.com sitemaps with lastmod (open, about 5.6K URLs) ; 3) claude.com sitemap crawl at 1 request per second (open, 5.6K URLs, no lastmod); 4) claude.ai itself: no path. Shared chats are noindex and artifacts are disallowed, so the ceiling for claude.ai is the robots.txt and the shell.</li>
+        <li><strong>Recrawl cadence:</strong> changelog and support daily by lastmod; docs weekly via llms-full.txt ETag; marketplace weekly; anthropic.com research and news weekly.</li>
+        <li><strong>Derivatives to generate:</strong> embeddings of the English help and docs text only; translation alignment from article ids for the other 11 locales instead of re-embedding each; no ASR or OCR, since no audio or video corpus was found.</li>
+        <li><strong>Demo to build:</strong> a locale-aligned help-center index keyed on article id that shows lastmod drift between English and each translation.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The edge challenge on every claude.ai route (Probe Log rows 1, 3) means any future change that opens the app to search engines would show up first as a Sitemap that stops returning 403; recheck the sitemap monthly.</li>
+        <li>Sharing policy is a plan-level setting: Team and Enterprise members cannot create public links (Probe Log row 10), so the public subset skews to consumer plans and may shrink on policy changes.</li>
+        <li>Explore is in beta (Probe Log row 10); its API path is the one crawler allowance in robots.txt and may change or vanish without notice.</li>
+        <li>llms-full.txt at 70.0MB is a single point of ingestion; if the provider rotates it, the per-page <code>.md</code> twins are the fallback.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://support.claude.com/en/articles/16762437-public-links-for-shared-chats">Public links for shared chats</a>, read 2026-12-11.</li>
+        <li><a href="https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts">Use Explore to find and make your own artifacts</a>, read 2026-12-11.</li>
+        <li><a href="https://www.anthropic.com/legal/consumer-terms">Anthropic consumer terms</a> (effective Oct 8, 2025 per page), read 2026-12-11.</li>
+        <li><a href="https://fourweekmba.com/ai-claude-hits-a-record-1-253b-web-visits-21-of-chatgpts/">FourWeekMBA on Similarweb October 2026 visits</a>; <a href="https://www.pymnts.com/artificial-intelligence-2/2026/anthropic-hits-30-billion-run-rate-as-enterprise-demand-accelerates/">PYMNTS</a>; <a href="https://news.bgov.com/legal-ops-and-tech/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo">Bloomberg Government</a>. Secondary reports, not Anthropic filings.</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>Public claude.ai content is narrow by design, with the sibling hosts carrying the SEO load. <em>Basis:</em> the app routes are challenged (Probe Log row 3) while the four sibling hosts return 200 on all 48 sampled pages with canonical and og tags (row 9).</li>
+        <li>ClaudeBot and CCBot are not blocked from share or artifact paths in robots.txt because those paths are protected another way. <em>Basis:</em> robots.txt lines 48 to 53 list only <code>/api/*</code>, <code>/lti/*</code>, <code>/u/</code>, while the edge challenge in row 1 already stops plain clients.</li>
+        <li>Share pages are noindex rather than robots-disallowed for general crawlers so that search engines can fetch the tag and obey it. <em>Basis:</em> <code>/share/</code> appears only in the AdsBot and adidxbot groups (robots.txt lines 25 and 44), while the help article states every shared page carries noindex (row 10).</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>How many shared chats and published artifacts exist? Closing it needs an Anthropic transparency figure or a count of Common Crawl or Wayback captures under <code>/share/</code> and <code>/public/artifacts/</code>.</li>
+        <li>Does a live shared-chat page really send noindex, and does the edge pass it to Googlebot? Closing it needs one real share URL fetched from a permitted client and its response headers and meta robots read.</li>
+        <li>What does the one allowed Explore profiles API path return and how large is it? Closing it needs a fetch under a Googlebot-verified identity, which this report did not attempt.</li>
+        <li>What reuse terms apply to the docs, help center and marketplace listings? Closing it needs the provider's content license on each host, not read in this probe.</li>
+        <li>How many consumer users does claude.ai have? Visits are in Verified Metrics, but no first-party MAU or paying-subscriber figure was found; an Anthropic filing or announcement would close it.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
