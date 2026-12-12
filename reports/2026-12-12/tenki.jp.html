@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tenki.jp Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../docs/index.html">Site Wise</a>
+      <span>2026-12-12</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>tenki.jp</h1>
+      <p class="lede">tenki.jp is Japan's leading weather portal: open to every crawler, with 1,912 city forecast pages the sitemaps barely list and a rolling radar image window.</p>
+      <div class="tag-row">
+        <span class="tag">Weather</span>
+        <span class="tag">Japan</span>
+        <span class="tag">Time-series images</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../docs/methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>tenki.jp is the consumer weather site and app of the Japan Weather Association (JWA), co-operated with the listed company ALiNK Internet; both are named as operators in the site's terms (<a href="https://tenki.jp/docs/rule/">tenki.jp rules</a>) <span class="evidence verified">verified</span>. It descends from a 1997 JWA disaster-weather service and was renamed tenki.jp in 2002 (<a href="https://edinetdb.jp/company/E35288/history">ALiNK history</a>, via a search excerpt) <span class="evidence verified">verified</span>. Revenue is advertising: ads.txt is 127KB (Probe Log row 11) and the site sells forecast-linked "index" products to advertisers (<a href="https://weather-jwa.jp/service/tenki_jp">JWA ad page</a>) <span class="evidence verified">verified</span>.</p>
+      <p>For an index builder it is unusually open: no AI-crawler blocks, server-rendered HTML, stable numeric URLs. The corpus has three shapes: a municipality grid of current forecasts (overwritten in place), an ID-sequenced article archive back to 2018, and image frames that expire within hours. Only the articles are a durable text corpus; the rest is a time series you must capture yourself.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>tenki.jp (www 301 to apex, Probe Log row 2)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://tenki.jp/</dd></div>
+        <div><dt>Category</dt><dd>Weather forecasts, observations, disaster information, editorial</dd></div>
+        <div><dt>Grouped hosts</dt><dd>earthquake.tenki.jp (own robots.txt and sitemaps), static.tenki.jp / storage.tenki.jp / c-storage.tenki.jp (media), /lite/ mobile twin on the same host</dd></div>
+        <div><dt>Owner</dt><dd>一般財団法人日本気象協会 (JWA) and 株式会社ALiNKインターネット</dd></div>
+        <div><dt>Founded / launched</dt><dd>1997 predecessor service; tenki.jp name 2002</dd></div>
+        <div><dt>Business model</dt><dd>Advertising and forecast-data products</dd></div>
+        <div><dt>Scale anchor</dt><dd>5.2B page views in FY Apr 2025–Mar 2026 (see Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div><dt>Annual page views</dt><dd>5.2B (52億 PV), Apr 2025–Mar 2026, advertiser-facing listing. <a href="https://media-radar.jp/detail6079.html">media-radar listing</a> (returned 403 to curl; figure read from a search excerpt, not the page) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>City forecast pages</dt><dd>1,912 unique <code>/forecast/{r}/{p}/{a}/{c}/</code> URLs under 50 prefecture pages in 10 regions — as of 2026-12-12, calculated by Site Wise from Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Forecaster diary archive</dt><dd>40,247 listed articles (2,012 full pages of 20 plus 7), earliest dated 2018-02-12 — as of 2026-12-12, calculated by Site Wise from Probe Log row 8 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Sitemap URLs</dt><dd>2,000 (1,000 PC + 1,000 lite), no lastmod — as of 2026-12-12, Probe Log row 4 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Latest diary ID</dt><dd>41616, dated 2026-12-12 07:53 JST — Probe Log row 7 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Radar / Amedas image window</dt><dd>about 23h; satellite about 6 days — as of 2026-12-12, Probe Log row 9 <span class="evidence verified">verified</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes run 2026-12-12 from a single IP at 1 request/s or slower; no UA spoofing.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-12</td><td><code>curl -sL https://tenki.jp/robots.txt</code></td><td>200, 1,139 bytes. <code>User-agent: *</code> blocks only <code>/promotion/.html</code>, <code>/index.html</code>, <code>/leisure/search/?</code>, <code>/?jiscode</code>. No GPTBot/ClaudeBot rules at all. Ad-tech bots (CriteoBot, GumGum, AmazonAdBot and others) get Crawl-delay 30–60 and are also kept out of <code>/bousai/</code> and <code>/past/</code>. Sitemap lines: <code>sitemap_pc.xml</code>, <code>sitemap_lite.xml</code>.</td></tr>
+            <tr><td>2026-12-12</td><td><code>curl -sI https://tenki.jp/</code> and www</td><td>HTTP/2 200, nginx behind CloudFront (<code>via ... CloudFront</code>, POP SFO53), <code>x-cache-status: HIT</code>, <code>vary: X-Tenki-App-Mode</code> (the app shell shares URLs with the web). HSTS max-age only 300. www answers 301 to the apex.</td></tr>
+            <tr><td>2026-12-12</td><td><code>dig +short NS tenki.jp</code></td><td>Four Route 53 nameservers (awsdns); apex A records 52.222.x (AWS CloudFront range). SPF includes a Sakura Internet host.</td></tr>
+            <tr><td>2026-12-12</td><td>Fetch both sitemaps, classify paths</td><td>PC: 1,000 unique URLs, 125,933 bytes; lite: 1,000 unique, 152,042 bytes. Both <code>last-modified: 2025-07-20</code>, every entry <code>changefreq daily</code>, no lastmod. PC mix: radar 202, world 164, thunder 130, pm25 76, forecast 72, yellow-sand 69, week 62, bousai 54. Only 12 of the 1,912 city pages appear.</td></tr>
+            <tr><td>2026-12-12</td><td>HTML sitemap <code>/docs/sitemap/</code></td><td>200, 90 unique internal links; a navigation index only, no object list.</td></tr>
+            <tr><td>2026-12-12</td><td>Walk <code>/forecast/</code> → 10 regions → 50 prefectures</td><td>61 pages fetched at 1 req/s, all 200. Prefecture pages list 1,912 unique city URLs (largest by link count: <code>/forecast/3/23/</code> 77, <code>/forecast/6/30/</code> 74, <code>/forecast/9/43/</code> 74, <code>/forecast/3/14/</code> 73). Hokkaido is split into 4 and Okinawa into 2 prefecture-level pages.</td></tr>
+            <tr><td>2026-12-12</td><td>Article page <code>/forecaster/deskpart/2026/12/12/41616.html</code></td><td>200, 147KB. JSON-LD <code>NewsArticle</code> with headline, description, <code>datePublished</code>/<code>dateModified</code> (both 07:53:03+09:00), keywords (14), two images, author Person with credential and affiliation; plus BreadcrumbList and two ItemLists. The ID 41616 also appears in the image path <code>forecaster_diary/image/4/41/416/41616/</code>.</td></tr>
+            <tr><td>2026-12-12</td><td><code>/forecaster/page-N.html</code> bisect</td><td>Page 1 is 2026-12-12; page 400 is 2025-04-15 (ID 33297); page 1000 is 2022-12 (ID 20967); page 2000 is 2018-04 (ID 297); page 2013 holds 7 items ending 2018-02-12 (ID 17); page 3000 is 404. ID 41616 vs 40,247 listed: ~1,369 IDs not listed.</td></tr>
+            <tr><td>2026-12-12</td><td>HEAD time-addressed images <code>static-images/{radar,amedas,satellite}/YYYY/MM/DD/hh/mm/00/...</code></td><td>Paths are JST; 10-minute radar frames, Amedas hourly (the 12:00 slot was 404 at 12:05 JST). Radar and Amedas 200 back to 2026-12-11 13:00, 404 at 12:30 and at every earlier probe (12/10, 12/08, 2025, 2024, 2018). Satellite 200 on 12/06 12:00, 404 on 12/05. Frame <code>last-modified</code> lags the slot by 9–14 min; <code>cache-control: max-age=180,s-maxage=290</code>.</td></tr>
+            <tr><td>2026-12-12</td><td>Home page JSON-LD</td><td>4 blocks: ItemList of diaries; WebSite+Organization (JWA) +CollectionPage; Dataset "今日の天気予報（全国）" with 13 <code>variableMeasured</code> city values each linked to a city URL; Dataset with two <code>DataDownload</code> JPEGs (radar, weather chart). City page JSON-LD is only WebSite, Organization and a <code>SpecialAnnouncement</code> when a warning is active; no forecast values.</td></tr>
+            <tr><td>2026-12-12</td><td><code>llms.txt</code>, <code>rss.xml</code>, <code>feed</code>, <code>security.txt</code>, <code>ads.txt</code></td><td>First four 404 (4,300-byte HTML error page); ads.txt 200, 127,631 bytes. No feed advertised in the home page head.</td></tr>
+            <tr><td>2026-12-12</td><td>Read <code>/docs/rule/</code> (revised 2024-06-20)</td><td>Article 5 reserves copyright in text, images and design to JWA and ALiNK. Article 8 prohibits acquiring site information with anything other than a browser or RSS reader, and any copying or publication beyond private use without approval. Article 6: links are free.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best path</th><th>Auth &amp; quota</th><th>License</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td>Forecast text and numbers</td><td>1,912 city pages plus <code>10days.html</code> twins (the twin is linked from the city page; count not separately probed). Daily values, hourly tables, warnings</td><td>Walk 50 prefecture pages for URLs, fetch city HTML</td><td>None; no throttle seen at 1 req/s over 61 fetches. A full city pass is ~1,912 fetches of ~330KB each</td><td>Terms Art. 5 and 8 restrict non-browser acquisition and reuse; robots.txt allows it. Legal reading is open</td><td>Overwritten in place several times a day; history is lost unless snapshotted</td></tr>
+            <tr><td>Editorial articles</td><td>~40.2K diary articles since 2018-02 plus suppl/season columns (separate ID spaces, not sized)</td><td>Paginate <code>/forecaster/page-N.html</code> (2,013 pages), then fetch articles with NewsArticle JSON-LD</td><td>None observed</td><td>Same terms; headline and description are in JSON-LD for snippet use</td><td>~13.7 new IDs/day (calculated: 41616−33297 over 606 days); dateModified equals datePublished on the one article sampled</td></tr>
+            <tr><td>Images: radar, Amedas, satellite</td><td>Radar every 10 min (11:10–11:50 slots all 200), Amedas hourly, satellite cadence not probed beyond hourly slots; one large JPEG per frame per product (about 80KB)</td><td>Poll predictable JST paths, or read the Dataset JSON-LD for the current frame</td><td>None; edge cache 180–290s</td><td>Dataset JSON-LD present, but no license field</td><td>Rolling: ~23h radar/Amedas, ~6 days satellite. You are the archive</td></tr>
+            <tr><td>Article images</td><td>1–several per article under <code>storage.tenki.jp/.../forecaster_diary/image/</code></td><td>URLs from article JSON-LD <code>image</code></td><td>None</td><td>Copyright reserved (Art. 5)</td><td>Timestamped paths; immutable</td></tr>
+            <tr><td>Video / audio</td><td>No video or audio object found in the home, radar, live or article samples</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td>Comments / reviews</td><td>No public comment surface seen on article or city pages</td><td>—</td><td>—</td><td>Terms Art. 7 covers SNS-linked posts only</td><td>—</td></tr>
+            <tr><td>Structured entities</td><td>City / prefecture / region hierarchy with numeric codes; forecaster profiles; warnings by JMA area code (<code>/bousai/warn/{r}/{p}/{code}/</code>)</td><td>Prefecture pages give the tree; city pages link index pages (<code>/indexes/{type}/{r}/{p}/{a}/{c}/</code>) and warnings</td><td>None</td><td>Underlying forecasts are from JWA's own licensed forecasting; reuse terms open</td><td>Tree is stable; values change daily</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>City key is the 4-number path (region/prefecture/area/city); the last number differs from the JMA area code used in warning URLs, so keep both. <code>/lite/</code> mirrors the tree at different URLs (sitemap lite has <code>/lite/forecast</code> entries); canonicalize to the PC URL. The home page carries <code>rel=alternate</code> to <code>/lite/</code> (home page fetch, Probe Log row 10).</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>City-day forecast snapshot (city key + fetch time) and article. A city page alone is not a document worth keeping without its capture timestamp.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Article ID joins the page, its images (ID in path) and the author slug. Radar and satellite frames join to anything only by JST timestamp, and to forecasts by fetch time. No stable key links an article to the cities it discusses.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>For articles, JSON-LD <code>headline</code> and <code>datePublished</code> match the page title and date on the sample; use them. For forecasts, only the HTML table exists (JSON-LD has none).</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>The sitemaps are not a freshness signal (static since 2025-07-20, Probe Log row 4). Use the diary list page 1 for new articles and a scheduled city sweep for forecasts.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Single publisher, no user content seen; the quality risk is duplication between PC and lite URLs and the near-identical boilerplate (330KB city pages). Strip the navigation before embedding.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Queries are place + time ("札幌 明日 天気"), answered by the city grid. <span class="evidence inferred">inferred</span> <em>Basis:</em> the home Dataset JSON-LD and page titles are organized as "{city}の今日明日の天気" (Probe Log row 10; city page title checked on <code>/forecast/1/2/1400/1100/</code>), which matches that query shape.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Current-conditions and next-day lookups dominate; the diary archive serves explanation queries ("why is it raining on the Sea of Japan side").</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> forecast snapshot (city key + fetch time) and article; frame URL for imagery.</li>
+        <li><strong>Primary keys &amp; joins:</strong> city 4-number path; diary ID; JST timestamp for imagery; JMA area code for warnings.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) diary pagination, 40.2K articles, no auth, highest value per fetch; 2) prefecture walk then city sweep, 1,912 pages, 3x daily; 3) poll radar every 10 min and satellite hourly to build the history the site discards; 4) the 2,000 sitemap URLs only as a seed, since they cover under 1% of city pages.</li>
+        <li><strong>Recrawl cadence:</strong> articles once after publication; forecasts 3x daily; warnings hourly in storms; images at their release interval.</li>
+        <li><strong>Derivatives to generate:</strong> embeddings of article text; structured parse of the city table into numeric forecast fields; OCR is not needed (weather charts carry text but forecasts exist as HTML); image embeddings for radar frames only if a retrieval case needs them.</li>
+        <li><strong>Demo to build:</strong> a rolling radar archive plus forecast snapshots, then show how the same city's forecast changed across fetches next to the observed frame.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Terms Article 8 bars non-browser acquisition while robots.txt permits it; a rights decision is needed before bulk ingestion (see Open Questions).</li>
+        <li>The image window is one day, so any gap in polling is permanent.</li>
+        <li>Static sitemaps mean a sitemap-driven crawler silently misses 99% of city pages.</li>
+        <li>No feed or llms.txt, so a layout change breaks HTML parsers without warning.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://tenki.jp/docs/rule/">tenki.jp terms of use (revised 2024-06-20)</a></li>
+        <li><a href="https://edinetdb.jp/company/E35288/history">ALiNK Internet history</a> (read through a search excerpt)</li>
+        <li><a href="https://media-radar.jp/detail6079.html">media-radar tenki.jp listing</a> (read through a search excerpt)</li>
+        <li><a href="https://weather-jwa.jp/service/tenki_jp">JWA tenki.jp advertising page</a> (read through a search excerpt)</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>Both sitemaps are hand-curated seed lists, not generated. <span class="evidence inferred">inferred</span> <em>Basis:</em> exactly 1,000 entries each, no lastmod, identical last-modified date (2025-07-20) and only 12 of 1,912 city URLs present (Probe Log row 4).</li>
+        <li>Robots.txt rules for the Criteo, GumGum and similar bots are ad-tech policy rather than search policy. <span class="evidence inferred">inferred</span> <em>Basis:</em> those user agents are ad-verification and contextual-ad crawlers, and the same list is copied verbatim to earthquake.tenki.jp (Probe Log row 1).</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li><span class="evidence open">open</span> Does Article 8 bind an automated crawler that respects robots.txt, and does JWA license the data? Ask JWA via its ad/data contact, or read the 気象業務法 forecast-business terms.</li>
+        <li><span class="evidence open">open</span> How many suppl, season and leisure-spot objects exist? Walk their list pages and bisect ID ranges as done for the diary.</li>
+        <li><span class="evidence open">open</span> What is the real unlisted-ID share of the diary (~1,369 gaps)? Probe a random sample of IDs below 41616 for 404s versus other sections.</li>
+        <li><span class="evidence open">open</span> Does <code>/promotion/.html</code> in robots.txt act as intended, or is it a typo for a wildcard? Fetch a few <code>/promotion/*.html</code> pages and compare with crawler behaviour.</li>
+        <li><span class="evidence open">open</span> Monthly users and app share. Get the JWA media sheet PDF (<code>static.tenki.jp/images/icon/docs/advertise/media-sheet.pdf</code> is dated 2021) or a current one from sales.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
