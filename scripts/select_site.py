@@ -25,6 +25,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (),
         "note": "The patient-facing content host (my.clevelandclinic.org) is analyzed together with the apex as Cleveland Clinic.",
     },
+    "bookmyshow.com": {
+        "match_hosts": ("in.bookmyshow.com",),
+        "match_suffixes": (),
+        "note": "The India locale host (in.bookmyshow.com) is analyzed together as BookMyShow.",
+    },
     "facebook.com": {
         "match_hosts": ("m.facebook.com", "mbasic.facebook.com", "touch.facebook.com"),
         "match_suffixes": (),
