@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mlb.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-13</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>mlb.com</h1>
+      <p class="lede">mlb.com is baseball's official site, with 535K sitemapped articles and open highlight video and captions, while player, stats and game pages sit outside every sitemap.</p>
+      <div class="tag-row">
+        <span class="tag">Sports</span>
+        <span class="tag">Baseball</span>
+        <span class="tag">Video + structured data</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>mlb.com is the league's own news, video, stats, scores, ticketing and team-site platform. Every page and API response carries a "MLB Advanced Media, L.P." copyright line (Stats API <code>copyright</code> field, Probe Log row 10) <span class="evidence verified">verified</span>. The same platform serves the 30 club sites as path prefixes (<code>/giants/</code>, <code>/yankees/</code>) and a Spanish edition under <code>/es/</code>, each with its own sitemap child (Probe Log row 7). Revenue is league business rather than site business: the league reported <a href="https://www.cbssports.com/mlb/news/mlb-reports-record-12-1-billion-in-revenues-for-2024-season">$12.1B for 2024</a> <span class="evidence verified">verified</span>, and under the 2026–28 national media deals ESPN becomes the exclusive MLB.TV rights holder, paying about $550M a year (<a href="https://www.axios.com/2025/11/20/mlb-espn-netflix-nbc-rights-deal">Axios, 2025-11-20</a>) <span class="evidence verified">verified</span>.</p>
+      <p>For an index builder the site splits in two. Editorial content (news, press releases, video pages) is well mapped by sitemaps and carries JSON-LD. The product core (players, stats, standings, game pages) is rendered from a Next.js app and appears in no sitemap, but the same data is available as JSON from a separate Stats API host that carries pitch-level tracking and links to open video, MP4 and caption files.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>www.mlb.com (apex 301 to www, Probe Log row 2)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://www.mlb.com/</dd></div>
+        <div><dt>Category</dt><dd>Sports league portal: news, video, stats, scores, tickets, club sites</dd></div>
+        <div><dt>Grouped hosts</dt><dd>statsapi.mlb.com (JSON), mlb-cuts-diamond.mlb.com (video and captions), img.mlbstatic.com (images), baseballsavant.mlb.com (Statcast), club prefixes and <code>/es/</code> on the same host</dd></div>
+        <div><dt>Owner</dt><dd>Major League Baseball, via MLB Advanced Media, L.P. (copyright holder)</dd></div>
+        <div><dt>Business model</dt><dd>League media and ticketing hub; media-rights streaming moves to ESPN in 2026</dd></div>
+        <div><dt>Scale anchor</dt><dd>535K news-sitemap entries, 2,459 regular-season games in 2026 (see Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div><dt>News sitemap entries</dt><dd>535,584 entries, 535,517 unique, in 965 weekly children from 1978 to 2026-W50; 132,846 (24.8%) under <code>/es/</code>. As of 2026-12-13, calculated by Site Wise from Probe Log row 5 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>News by section</dt><dd>/news 464.8K, /press-release 38.8K, /cut4 29.9K, /milb 2.0K (language prefix stripped) — as of 2026-12-13, calculated by Site Wise, Probe Log row 5 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Page sitemap URLs (English)</dt><dd>25,444 unique across 32 children (30 clubs, MiLB, MLB); mlb child 3.7K, tickets paths 10.3K, none for players, stats or games — as of 2026-12-13, Probe Log rows 7–8 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Video sitemap entries</dt><dd>about 1.8M entries across 2,008 weekly children dating to 1888, with weekly counts ranging from 4 to 6.5K inside one year; 185 of 2,008 children fetched (2 per year), so the total is a stratified estimate, not a count — as of 2026-12-13, calculated by Site Wise, Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Regular-season games</dt><dd>2,459 for 2026 (2,464 for 2025, 2,019 for 1995) from the Stats API schedule total — as of 2026-12-13, Probe Log row 10 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Player records</dt><dd>1,632 players on MLB rosters for 2026, 1,230 for 2000, 849 for 1970; 2,210 in Triple-A 2026 — as of 2026-12-13, Probe Log row 10 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Highlights per game</dt><dd>53 highlight items in the content endpoint for one 2026-10-01 game, 51 with a caption file — Probe Log row 11 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Pitch tracking per game</dt><dd>277 pitch events with tracking fields out of 330 play events in one game feed of 779KB — Probe Log row 11 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>MLB.TV consumption</dt><dd>19.4B minutes watched in 2025, +34% on 2024 — <a href="https://www.mlb.com/news/press-release-mlb-attendance-reaches-71-4-million-three-straight-years-of-growth-for-first-time-since-2007">MLB release</a> (figure read from a search excerpt) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>League attendance</dt><dd>71.4M in 2025, third straight yearly rise — same <a href="https://www.mlb.com/news/press-release-mlb-attendance-reaches-71-4-million-three-straight-years-of-growth-for-first-time-since-2007">MLB release</a> (search excerpt) <span class="evidence verified">verified</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes run 2026-12-13 from a single IP at about 1 request/s (up to 6 parallel on static sitemap files); no UA spoofing.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe"><code>curl -sL https://www.mlb.com/robots.txt</code></td><td data-label="Observation">200, 2,224 bytes, served from a Google storage bucket behind Fastly (<code>server: UploadServer</code>). <code>User-agent: *</code> only: disallows <code>/api/</code>, <code>/app/</code>, <code>/embed/</code>, <code>/en/</code>, <code>/mlb/</code>, <code>/share/</code>, <code>/tv/</code>, <code>/web/</code>, <code>/legacy</code>, <code>/beta</code> and <code>/search</code> for the main site, all 30 clubs and <code>/es/</code>. Zero GPTBot/ClaudeBot rules. Five Sitemap lines: 48-hr news, weekly-news index, weekly-video index, pages/en index, pages/es index. <code>/player/</code>, <code>/stats/</code>, <code>/gameday/</code> are not disallowed.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe"><code>curl -sI</code> apex and www; <code>dig +short NS</code>, <code>dig +short www</code></td><td data-label="Observation">Apex 301 to www (<code>cache-control: max-age=600</code>). www 200, <code>text/html</code>, 924KB uncompressed, <code>via ... varnish</code>, <code>cache-control: public, max-age=60</code>, HSTS max-age only 604800. www CNAME <code>mlb-tls.map.fastly.net</code> (Fastly). NS split between Google Cloud DNS and Route 53 (two providers).</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Home page parse</td><td data-label="Observation">Next.js (<code>__NEXT_DATA__</code> 370KB, route <code>/[[...path]]</code>, keys include <code>apolloCache</code>, <code>contentfulProps</code>, <code>dataGraph</code>). Zero JSON-LD blocks; OG/Twitter meta present; <code>hreflang</code> pair en and es only. The blob names <code>data-graph.mlb.com/graphql</code>, <code>graphql.cms.mlbinfra.com</code> and <code>statsapi.mlb.com</code>. A GET to the data-graph host returned 418, so it is not open.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Fetch five robots-listed sitemaps</td><td data-label="Observation">All 200, <code>application/gzip</code> served without a content-encoding, so plain <code>curl --compressed</code> leaves raw gzip and a naive count returns zero (first census pass did exactly this). 48-hr news: 70 URLs (52 en, 18 es), Google News tags, published 2026-12-11 to 2026-12-13; top keywords "Apple News" 49, "evergreen" 36. Weekly-news index 965 children (1978 to 2026-W50), weekly-video index 2,008 children (1888 to 2026-W50), pages/en and pages/es each 32 children. Every index is Last-Modified within 6 days of the probe, the 48-hr file 3 minutes.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Download and count all 965 weekly-news children</td><td data-label="Observation">All 965 returned 200, none empty. 535,584 entries, 535,517 unique. Entries per year: 2011 1.1K, 2012 12.5K, 2013 51.1K (peak 2013-W23, 1,749), 2016 52.9K, 2020 26.1K, 2025 28.1K, 2026 30.9K through W50. Before 2011 the files hold 1 to 73 entries per year. Each entry has <code>lastmod</code> only (no title or image). Latest week 2026-W49 holds 425 entries.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Stratified count of weekly-video children (2 per year, 185 fetched)</td><td data-label="Observation">All 200. Weekly counts vary by more than 100x inside one year (2012: 34 and 1,509; 2020: 279 and 2,562; 2025: 6,016 and 3,854). Scaled by year, about 1.8M entries; treat as order of magnitude. Entries use <code>video:video</code> with <code>content_loc</code>, thumbnail, title, description, <code>publication_date</code>, tags, plus en/es <code>xhtml:link</code> alternates. 2026-W49 sample: 429 unique URLs, 270 under <code>/es/video/</code>, 159 under <code>/video/</code>; content hosts 388 mlb-cuts-diamond, 32 adhoc-hlslive, 9 others; no <code>video:duration</code> in any of them.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Download all 32 pages/en children</td><td data-label="Observation">200 each; 25,534 entries, 25,444 unique. By top path: tickets 10,278, fans 3,142, ballpark 2,294, community 2,138, team 954, history 879, events 675. Per-club children 154 (athletics) to 1,339 (giants); <code>mlb.xml.gz</code> 3,722; <code>milb.xml.gz</code> 155. <code>lastmod</code> present (mlb child: 421 of its entries dated 2026-11). The es children were not fetched.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Search sitemap list for object pages; fetch examples</td><td data-label="Observation">Zero URLs under <code>/player/</code>, <code>/stats</code>, <code>/standings</code>, <code>/scores</code>, <code>/gameday/</code>, <code>/prospects</code>. Yet <code>/player/shohei-ohtani-660271</code> returns 200 (108KB; canonical points to <code>/dodgers/player/shohei-ohtani-660271</code>), <code>/stats</code> 200, <code>/dodgers/roster</code> 200, and <code>/gameday/849844</code> 301 to a slug path with tracking parameters appended. None carries JSON-LD.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Article <code>/news/minnesota-twins-first-al-pennant-1965</code> and video <code>/video/the-boardroom</code></td><td data-label="Observation">Article 200, 296KB, <code>cache-control: max-age=180</code>, one <code>NewsArticle</code> JSON-LD with headline, author Person, <code>datePublished</code> = <code>dateModified</code> (2026-12-11T19:24:20Z), image, canonical. The sitemap's <code>news:title</code> for the same URL is a different title ("Remembering ... first AL pennant in 1965" vs headline "From cellar dwellers to pennant winners..."). Video page 200, 443KB, one <code>VideoObject</code> with duration, <code>contentUrl</code> to the m3u8, thumbnail; no transcript or caption link in the JSON-LD.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Stats API: <code>/api/v1/teams</code>, <code>/sports</code>, <code>/schedule</code>, <code>/sports/{id}/players</code>, <code>/people/{id}</code></td><td data-label="Observation">No auth or key; <code>access-control-allow-origin: *</code>; <code>cache-control: max-age=60</code>. 30 MLB teams; 20 sport levels (MLB, Triple-A through Rookie, Winter, Korean and Japanese leagues, college, high school, Negro Leagues). Season schedule totals: 2026 2,459; 2025 2,464; 2015 2,471; 2005 2,457; 1995 2,019. Players: MLB 2026 1,632, 2000 1,230, 1970 849, 1950 530; Triple-A 2026 2,210. Person record has about 40 fields (ID, birth, bat/throw side, debut date, name slug, pronunciation). Only the www robots.txt was found; statsapi robots.txt is 404. 8 rapid schedule calls and 6 other calls all 200, no throttling seen. Every response's <code>copyright</code> field points to the terms at row 13.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Game 849844 (2026-10-01): <code>/api/v1.1/game/849844/feed/live</code> and <code>/api/v1/game/849844/content</code></td><td data-label="Observation">Feed 779KB: 69 plays, 330 play events, 277 with <code>pitchData</code> (speed, zone, plate time, extension, break and acceleration coordinates). Feed also holds boxscore, linescore, weather, umpire-challenge data. Content 801KB: <code>editorial</code> (preview, recap, wrap), <code>highlights.highlights.items</code> 53, of which 51 have <code>cclocationVtt</code>. For the recap clip (2:53): m3u8 200 (2.9KB), MP4 4000K 200 at 91MB, MP4 16000K 200 at 351MB, caption VTT 200 and readable ("WEBVTT Kind: captions; Language: en"), 1920x1080 image 371KB, trickplay URL pattern 404. No Authorization used on any.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe"><code>/feeds/news/rss.xml</code>, club RSS, <code>llms.txt</code>, <code>ads.txt</code>, <code>.well-known/security.txt</code></td><td data-label="Observation">RSS 200: 25 items spanning 2026-12-11 to 12-13, generator header names the CMS content API (<code>dapi.cms.mlbinfra.com</code>); a club feed (<code>/giants/feeds/news/rss.xml</code>) also 200. <code>/rss</code>, <code>/feed</code>, <code>llms.txt</code> 404. ads.txt 200, 13KB, 270 non-comment lines. security.txt 200 with a vulnerability-disclosure contact.</td></tr>
+            <tr><td data-label="Date">2026-12-13</td><td data-label="Probe">Read <a href="https://www.mlb.com/official-information/terms-of-use">terms of use</a> and <a href="http://gdx.mlb.com/components/copyright.txt">copyright.txt</a> (the page the API copyright field links to)</td><td data-label="Observation">Terms: no reproducing or displaying the properties beyond personal non-commercial use without written permission; prohibition list includes "use automated scripts to collect information from or otherwise interact with the MLB Digital Properties". copyright.txt: "Only individual, non-commercial, non-bulk use of the Materials is permitted". Both are in force while robots.txt permits the sitemap and article paths.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best path</th><th>Auth &amp; quota</th><th>License</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">News and press text</td><td data-label="Objects &amp; est. count">535.6K sitemap entries, 24.8% Spanish; /news 465K, press releases 39K, Cut4 30K (Probe Log row 5)</td><td data-label="Best path">Weekly-news sitemap tree, then article HTML with NewsArticle JSON-LD</td><td data-label="Auth &amp; quota">None; no throttle seen across 965 static files; article pages 296KB each</td><td data-label="License">Terms bar scripted collection; robots allows it. Legal reading open</td><td data-label="Freshness">Article cache 180s; sitemap carries <code>lastmod</code>; 48-hr file rebuilt every few minutes, RSS has the 25 newest</td></tr>
+            <tr><td data-label="Modality">Video: clips and pages</td><td data-label="Objects &amp; est. count">~1.8M sitemap entries (estimate, row 6); 53 highlights per sampled game</td><td data-label="Best path">Weekly-video sitemaps for pages; content endpoint for the clip list per game; m3u8/MP4 from the CDN host</td><td data-label="Auth &amp; quota">None observed for sitemap, content API, m3u8, MP4 and VTT</td><td data-label="License">Terms and copyright.txt reserve rights; the open URLs are not a license</td><td data-label="Freshness">Weekly files; recent weeks 300 to 6.5K entries; each clip has an upload-date path</td></tr>
+            <tr><td data-label="Modality">Captions / transcripts</td><td data-label="Objects &amp; est. count">51 of 53 sampled clips have a WebVTT file; no caption link on the video page itself (row 9)</td><td data-label="Best path">VTT URL from the content endpoint's <code>cclocationVtt</code>, joined to the clip by media ID</td><td data-label="Auth &amp; quota">None</td><td data-label="License">Same reservation</td><td data-label="Freshness">Created with the clip; short timed cues in the sample</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects &amp; est. count">One or more per article, video and player; Cloudinary transforms by URL (<code>w_250</code> vs <code>w_1920</code>)</td><td data-label="Best path">URLs from JSON-LD, sitemap thumbnails and content endpoint cuts</td><td data-label="Auth &amp; quota">None; <code>access-control-allow-origin: *</code>; edge cache 3h</td><td data-label="License">Rights reserved; photo store is a separate site</td><td data-label="Freshness">Immutable IDs</td></tr>
+            <tr><td data-label="Modality">Game events and pitch data</td><td data-label="Objects &amp; est. count">2,459 regular-season games in 2026 plus postseason; ~300 pitch events each, 779KB per game feed</td><td data-label="Best path">Schedule endpoint lists game IDs; live feed endpoint per ID</td><td data-label="Auth &amp; quota">None; no throttle in ~20 calls, bulk rate untested</td><td data-label="License">copyright.txt "non-bulk, non-commercial" governs</td><td data-label="Freshness">Feed carries a timestamp and wait hint; live games update continuously</td></tr>
+            <tr><td data-label="Modality">Players and teams (entities)</td><td data-label="Objects &amp; est. count">1,632 MLB players in 2026, ~2,210 Triple-A; 30 teams; 20 sport levels</td><td data-label="Best path"><code>/sports/{id}/players?season=</code> and <code>/people/{id}</code>; website player pages for display text only</td><td data-label="Auth &amp; quota">None</td><td data-label="License">As above</td><td data-label="Freshness">Roster endpoints by season; cache 60s</td></tr>
+            <tr><td data-label="Modality">Stats, standings, scores</td><td data-label="Objects &amp; est. count">Server-rendered tables on <code>/stats</code>, club roster pages; not in any sitemap (row 8)</td><td data-label="Best path">Stats API (people stats call returned 200); page HTML is a fallback</td><td data-label="Auth &amp; quota">None observed</td><td data-label="License">As above</td><td data-label="Freshness">Updated through games; cache 60s on the API</td></tr>
+            <tr><td data-label="Modality">Audio / live video</td><td data-label="Objects &amp; est. count">32 <code>adhoc-hlslive</code> content URLs in one week's video sitemap; no audio-only object found</td><td data-label="Best path">Not pursued; MLB.TV games are behind ESPN login from 2026</td><td data-label="Auth &amp; quota">Subscription</td><td data-label="License">Closed</td><td data-label="Freshness">—</td></tr>
+            <tr><td data-label="Modality">Comments / reviews</td><td data-label="Objects &amp; est. count">None seen on article or video samples</td><td data-label="Best path">—</td><td data-label="Auth &amp; quota">—</td><td data-label="License">—</td><td data-label="Freshness">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Articles and videos key on slug; some slugs end in a hash-like suffix (<code>...-c225084992</code> in the latest week). Games key on <code>gamePk</code> (849844), players on numeric person ID (660271), and the player page canonical swaps to the club-prefixed URL, so a bare <code>/player/</code> URL has two forms. The en and es video entries are separate URLs for the same clip; dedupe on <code>content_loc</code>. The 90 duplicate page URLs and 67 duplicate news URLs (Probe Log rows 5, 7) are within-sitemap repeats.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>Article; video clip (with its VTT segments); game (one feed with plays and pitches as children); player-season. A page-level index of the product core would be wrong: those pages are shells around the API data.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Game ID joins feed, content endpoint, highlight clips, recap text and captions. Person ID joins players to plays and to clip keywords. Clip ID joins MP4, m3u8, VTT and thumbnail. No key was seen joining a sitemap article to its game.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>For news, JSON-LD headline and dates beat the sitemap's <code>news:title</code>, which differed on the sampled article (row 9). For video, the content endpoint's <code>description</code> and <code>keywordsAll</code> are richer than the sitemap's tags.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Sitemap files for past weeks are static (GCS); only the current week and the 48-hr file change. Poll the 48-hr file and RSS for new articles; poll the schedule endpoint daily during the season; re-fetch a game's feed until its status is final.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Single publisher, club-produced material mixed in (video tags <code>club-produced</code>, <code>no-pre-roll</code> in the sample). Pre-2011 news weeks hold 1 to 73 entries per year, so the earlier archive is thin; the 2013 to 2019 weeks are 40 to 53K per year.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Site search result pages are disallowed for the main site, all 30 clubs and <code>/es/</code> (Probe Log row 1), so they add nothing to a crawl; lookups resolve through the player and game pages and the Stats API instead.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Name and game lookups (player, score, standings) dominate; the archive serves history and "recap of game X" queries. <span class="evidence inferred">inferred</span> <em>Basis:</em> only the editorial surface is sitemapped while the player and score pages live in the app (Probe Log row 8), and the 48-hr news file is tagged for Google News and Apple News (row 4).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> article, clip plus caption segments, game (plays and pitches as children), player-season.</li>
+        <li><strong>Primary keys &amp; joins:</strong> slug (articles, videos), <code>gamePk</code>, person ID, clip asset path; <code>lastmod</code> as the crawl clock.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) weekly-news tree then articles, 535K URLs at ~300KB each (~160GB of HTML); 2) schedule then per-game content and feed endpoints, ~2.5K games a season at ~1.6MB for the pair; 3) VTT captions for every sampled clip, the cheapest text-from-video source; 4) video sitemaps for pages, then selectively MP4 or HLS if frames or audio are needed; 5) player endpoints per season for entities. Do not rely on page sitemaps for products.</li>
+        <li><strong>Recrawl cadence:</strong> 48-hr file and RSS every few minutes; schedule daily; game feeds during live play then once at final; weekly sitemap children once, except the current week.</li>
+        <li><strong>Derivatives to generate:</strong> embeddings of article text; caption-segment embeddings keyed by clip and timestamp; pitch-level tabular features; keyframes from HLS only for clips that lack captions; no OCR needed.</li>
+        <li><strong>Demo to build:</strong> a "find the clip" search over caption segments joined to the game's pitch and play data, so a query like "walk-off in the ninth" returns the clip, its caption lines and the play record.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Terms of use and copyright.txt forbid scripted and bulk collection while robots.txt and the open endpoints allow it; a rights decision gates the Stats API and video paths (see Open Questions).</li>
+        <li>The video estimate rests on 2 weeks per year; a sitemap-driven plan may mis-size storage by a wide margin until a full count exists.</li>
+        <li>Products live behind an app that is in no sitemap; a crawler that follows sitemaps alone sees only the editorial and ticketing-style pages.</li>
+        <li>MLB.TV moves behind ESPN in 2026; live and archive game video are not an open path.</li>
+        <li>Plain <code>curl</code> on the gzip sitemaps silently yields zero counts, which makes a census look empty rather than failed.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://www.mlb.com/official-information/terms-of-use">MLB terms of use</a> (read in full, Probe Log row 13)</li>
+        <li><a href="http://gdx.mlb.com/components/copyright.txt">MLBAM copyright.txt</a> (fetched, Probe Log row 13)</li>
+        <li><a href="https://www.cbssports.com/mlb/news/mlb-reports-record-12-1-billion-in-revenues-for-2024-season">CBS Sports: MLB $12.1B revenue 2024</a> (via search excerpt)</li>
+        <li><a href="https://www.axios.com/2025/11/20/mlb-espn-netflix-nbc-rights-deal">Axios: MLB, ESPN, NBC and Netflix deals</a> (via search excerpt)</li>
+        <li><a href="https://www.mlb.com/news/press-release-mlb-attendance-reaches-71-4-million-three-straight-years-of-growth-for-first-time-since-2007">MLB: attendance 71.4M release</a> (via search excerpt)</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The weekly sitemap trees are generated by a CMS job, with players and stats excluded by design. <span class="evidence inferred">inferred</span> <em>Basis:</em> each child is a fixed-name weekly file (<code>weekly-news-2026-49</code>) with <code>lastmod</code> from the CMS, the RSS generator header names the CMS content API, and the page sitemaps contain only CMS-managed section paths (tickets, fans, ballpark, history), never app routes (Probe Log rows 4, 7, 8, 12).</li>
+        <li>The 2011 to 2013 jump in news entries marks where the sitemapped archive effectively begins. <span class="evidence inferred">inferred</span> <em>Basis:</em> yearly entries go 1.1K (2011), 12.5K (2012), 51.1K (2013) and before 2011 stay at 1 to 73 (Probe Log row 5); baseball did not change 40x, so the step marks where the archive starts.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li><span class="evidence open">open</span> Does the terms-of-use ban on automated scripts bind a robots-respecting crawler, and will MLB license bulk Stats API access? Ask MLB Advanced Media for a written licensing position.</li>
+        <li><span class="evidence open">open</span> Exact video entry count, and how many unique clips sit behind the en/es pairs. Fetch all 2,008 weekly-video children (about 2,000 requests, a few hundred MB) and dedupe on <code>content_loc</code>.</li>
+        <li><span class="evidence open">open</span> How many player and game pages exist on the website itself, versus the API? Sample player IDs and game IDs against the page routes for 200 vs 404.</li>
+        <li><span class="evidence open">open</span> Stats API rate limit and bulk throughput. Run a paced ramp from 1 to 10 requests/s against the schedule and feed endpoints and record the first 429.</li>
+        <li><span class="evidence open">open</span> Monthly users and the web/app split. Obtain the MLB media kit or an audited measurement; none was found in open sources.</li>
+        <li><span class="evidence open">open</span> Spanish page sitemap sizes. Fetch the 32 <code>/sitemaps/pages/es/</code> children.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
