@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>softonic.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-14</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>softonic.com</h1>
+      <p class="lede">softonic.com is a Barcelona software-download catalogue in 18 languages; its HTML now sits behind a Fastly wall, but its image CDN is open.</p>
+      <div class="tag-row">
+        <span class="tag">Software downloads</span>
+        <span class="tag">Multilingual</span>
+        <span class="tag">Walled HTML, open CDN</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Softonic is a Spanish software hosting and review site founded in Barcelona in June 1997; Wikipedia lists the owner as Softonic Internacional S.A. and the CEO as Fiona Garvey (<a href="https://en.wikipedia.org/wiki/Softonic">Wikipedia</a>) <span class="evidence verified">verified</span>. After Google withdrew its advertising in 2014, the company moved to a new model aimed at rebuilding trust with users and advertisers (same source) <span class="evidence verified">verified</span>. Revenue is advertising plus developer-side publishing services; the same Wikipedia page cites a 2026 Cinco Días report of €32.4M revenue for 2025, which I did not open myself.</p>
+      <p>For an index builder the catalogue is the asset: per-app pages with a rating, an editorial review, community reviews and a download page, grouped by platform and category. The wrinkle is access. Since at least September 2026 the live HTML is gated by a Fastly layer that returns an empty 412 to plain clients (Probe Log rows 1–2), so the usable evidence comes from open side doors: the image CDN, archived snapshots, and sister-language hosts that share the same app slugs.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>softonic.com (the English edition canonical is en.softonic.com)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://en.softonic.com/</dd></div>
+        <div><dt>Category</dt><dd>Software and app download catalogue, editorial articles</dd></div>
+        <div><dt>Grouped hosts</dt><dd>{slug}.en.softonic.com (app pages), en/de/fr/it/vi.softonic.com, country domains (softonic.jp, .kr, .nl, .pl, .ru, .se, .cn, .com.br, .com.tr, softonic-ar/-id/-th.com), images.sftcdn.net, assets.sftcdn.net, avatars.sftcdn.net</dd></div>
+        <div><dt>Owner</dt><dd>Softonic Internacional S.A. (per Wikipedia)</dd></div>
+        <div><dt>Founded / launched</dt><dd>June 1997, Barcelona</dd></div>
+        <div><dt>Business model</dt><dd>Advertising; developer publishing tools</dd></div>
+        <div><dt>Scale anchor</dt><dd>127.7M average monthly sessions in 2025 (see Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div><dt>Monthly sessions</dt><dd>127.7M average, 2025, with over 1.5B visits for the year; Asia 51.25% and the Americas 22.25% of traffic. <a href="https://en.wikipedia.org/wiki/Softonic">Wikipedia</a> (cites a company figure; the primary source was not opened) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Languages</dt><dd>18 hreflang languages plus x-default — as of the 2026-01-14 archived <code>/windows</code> page, Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Windows category pages</dt><dd>137 unique <code>/windows/{category}</code> links on one page — as of the 2026-01-14 snapshot, calculated by Site Wise from Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Example app rating</dt><dd>ChatGPT page: 8.9/10 from 115 ratings, <code>dateModified</code> 2025-08-12 — snapshot 2026-01-15, Probe Log row 7 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Robots.txt size</dt><dd>5,799 bytes, snapshot 2026-10-04 — Probe Log row 3 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Image CDN cache</dt><dd><code>max-age=31536000</code> (one year), served via two varnish layers — as of 2026-12-14, Probe Log row 8 <span class="evidence verified">verified</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">All probes run 2026-12-14 at well under 1 request/s from one US-exit IP, with the default curl user agent. Archive probes read Wayback <code>id_</code> snapshots at 10 requests/min or slower. Because the origin refuses plain clients, page-level rows describe archived copies, with the snapshot date stated. I did not try to evade the wall.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe"><code>curl -sI https://www.softonic.com/</code> and <code>https://softonic.com/</code></td><td data-label="Observation">HTTP/2 412, <code>content-length: 0</code>, <code>retry-after: 0</code>, <code>x-fastly-version: 630</code>, <code>access-control-expose-headers: x-country-code,x-region</code>, HSTS two years with preload. The same empty 412 came back from en., es., softonic.com.br and softonic.com.tr, and for <code>/robots.txt</code>, <code>/sitemap.xml</code> and an app subdomain (<code>chatgpt.en.softonic.com</code>). I tried one browser-style Accept and Accept-Language pair, with no change.</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Archived home page, snapshot 2026-09-11</td><td data-label="Observation">The Wayback copy of <code>en.softonic.com/</code> is a 3KB "Client Challenge" page (JavaScript required, script path <code>/_fs-ch-…/script.js</code>), not content. So the wall predates this probe by at least three months. <em>Basis:</em> the archived body is the challenge template, titled "Client Challenge".</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Wayback copy of <code>/robots.txt</code>, snapshot 2026-10-04</td><td data-label="Observation">200, 5,799 bytes. One <code>User-agent: *</code> group, then <code>Allow: /</code>. Disallows are mostly per-language listing slugs: trending, new-versions, opinion, rating, last-news, <code>/*/free-download/launch</code>-type launch paths, <code>/*/compare/</code>, <code>/gallery/</code>, <code>/.well-known/</code>. The AI group (GPTbot, PerplexityBot, OAI-SearchBot, ClaudeBot, ImagesiftBot, Timpibot and Russian bots) gets <code>Crawl-delay: 5</code>, not a block. No <code>Sitemap:</code> line appears in the snapshot.</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Wayback CDX search for sitemap URLs on <code>en.softonic.com/sitemap*</code> and domain-wide filter</td><td data-label="Observation">Zero archived 200 captures returned in both queries. The sitemap tree could not be censused. Closing this is in Open Questions.</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Wayback CDX for <code>chatgpt.en.softonic.com/</code></td><td data-label="Observation">One 200 capture in 2026 (2026-01-15). The archive barely covers app pages, so a coverage census through it is not possible.</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Archived <code>en.softonic.com/windows</code>, snapshot 2026-01-14 (45KB gzip, 326KB decoded)</td><td data-label="Observation">Real content. Canonical self-referencing; 19 hreflang entries (ar, de, en, es, fr, id, it, ja, ko, nl, pl, pt, ru, sv, th, tr, vi, zh, x-default) each pointing at a different host. 137 unique <code>/windows/{category}</code> links; app links use the form <code>{slug}.en.softonic.com</code>. JSON-LD is only a <code>SiteNavigationElement</code> list (3 items); no per-app data on the listing page.</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Archived app page <code>chatgpt.en.softonic.com/</code>, snapshot 2026-01-15 (327KB decoded)</td><td data-label="Observation">JSON-LD has ItemList, a 5-level BreadcrumbList (Home, Windows, AI, AI Chat, ChatGPT) and <code>SoftwareApplication</code> with <code>name</code>, <code>applicationCategory</code>, <code>operatingSystem</code> (Windows 10), <code>image</code>, <code>description</code>, <code>dateModified</code> (2025-08-12), <code>offers</code> (price 0 USD), <code>inLanguage</code>, <code>aggregateRating</code> (8.9 of 10, 115 ratings) and a <code>review</code> array. Sub-pages seen: <code>/download</code> and <code>/community-reviews</code>. No file size, version or checksum field in the JSON-LD. Page title is "ChatGPT for AI Chat: review, features &amp; use cases".</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe"><code>curl -sI</code> on an <code>images.sftcdn.net</code> app icon taken from the archived page; also <code>assets.sftcdn.net</code></td><td data-label="Observation">The real icon: 200, <code>image/jpeg</code>, 3,672 bytes, <code>cache-control: public,max-age=31536000</code>, an ETag, <code>age</code> about 6.3 days, <code>via: 1.1 varnish, 1.1 varnish</code>. A made-up path returns 404 rather than 412, so the CDN is outside the HTML wall. <code>assets.sftcdn.net/public/…png</code> also 200. The icon URL embeds a UUID and a numeric token plus a human slug.</td></tr>
+            <tr><td data-label="Date">2026-12-14</td><td data-label="Probe">Wikipedia API extract and wikitext for "Softonic"</td><td data-label="Observation">Returns the owner, CEO, founding date, 18 languages, 2025 traffic figures and revenue, each with a citation in the wikitext. Used for Context and Verified Metrics.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">Paths below that touch the walled HTML are marked as such. None of them assume bypassing the wall.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text (app pages, reviews, articles)</td><td data-label="Objects &amp; est. count">App catalogue count <span class="evidence open">open</span>; 137 Windows categories (Probe Log row 6); editorial articles under <code>/articles/{slug}</code></td><td data-label="Best legitimate path">Crawl by an approved search crawler, or ask the company for a partner feed. Plain crawl is refused (row 1).</td><td data-label="Auth &amp; quota">Fastly 412 for unrecognised clients; robots allows <code>/</code> and sets Crawl-delay 5 for named AI bots</td><td data-label="License / display">Page text is Softonic's; developer descriptions are the developers'. Not stated in anything I read.</td><td data-label="Freshness">Archived app page dated 2025-08-12, snapshot 2026-01-15</td></tr>
+            <tr><td data-label="Modality">Images (icons, screenshots)</td><td data-label="Objects &amp; est. count">One per app at minimum; count <span class="evidence open">open</span></td><td data-label="Best legitimate path">Open CDN at images.sftcdn.net once a URL is known (row 8)</td><td data-label="Auth &amp; quota">None observed; one-year cache</td><td data-label="License / display">Developer artwork; mirroring needs rights review</td><td data-label="Freshness">Immutable per URL (UUID plus token path)</td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects &amp; est. count">Not seen in the archived pages I read</td><td data-label="Best legitimate path">None identified</td><td data-label="Auth &amp; quota">n/a</td><td data-label="License / display">n/a</td><td data-label="Freshness">n/a</td></tr>
+            <tr><td data-label="Modality">Audio</td><td data-label="Objects &amp; est. count">None</td><td data-label="Best legitimate path">None</td><td data-label="Auth &amp; quota">n/a</td><td data-label="License / display">n/a</td><td data-label="Freshness">n/a</td></tr>
+            <tr><td data-label="Modality">Comments / reviews</td><td data-label="Objects &amp; est. count">Per-app <code>/community-reviews</code>; example app had 115 ratings (row 7)</td><td data-label="Best legitimate path">HTML crawl only; <code>review</code> array in JSON-LD</td><td data-label="Auth &amp; quota">Wall applies</td><td data-label="License / display">User-generated, Softonic terms apply; not read</td><td data-label="Freshness">Rolling</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects &amp; est. count"><code>SoftwareApplication</code> JSON-LD per app, 14 fields seen on one page</td><td data-label="Best legitimate path">Parse JSON-LD from the app page; no feed or API found</td><td data-label="Auth &amp; quota">Wall applies</td><td data-label="License / display">Open schema.org markup; reuse terms <span class="evidence open">open</span></td><td data-label="Freshness"><code>dateModified</code> was months old on the sample</td></tr>
+            <tr><td data-label="Modality">Downloadable binaries</td><td data-label="Objects &amp; est. count">One <code>/download</code> page per app</td><td data-label="Best legitimate path">Link out to the developer's file; do not mirror</td><td data-label="Auth &amp; quota">Launch paths such as <code>/*/free-download/launch</code> are disallowed in robots (row 3)</td><td data-label="License / display">Distribution rights are the developers'</td><td data-label="Freshness">Per release</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The app slug is the key, and it repeats across the 18 language hosts (the app page lives on <code>{slug}.en.softonic.com</code>, categories on <code>/windows/{category}</code>). hreflang gives the cross-language join and a self-canonical is present (row 6). Whether a slug is identical in every language is <span class="evidence open">open</span>.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>The app page, with its review and rating as attached fields. The download page and community-reviews page are separate URLs keyed by the same slug (row 7).</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>App to icon: the image URL is embedded in the <code>image</code> field of the JSON-LD (row 7). The icon path has a UUID and a token, so it is stable per version of the artwork. App to category: the BreadcrumbList.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>The page title is a template ("{name} for {category}: review, features &amp; use cases"), so the JSON-LD <code>name</code> is the cleaner app name. The title carries SEO phrasing. <em>Basis:</em> the ChatGPT page title versus its JSON-LD <code>name</code> being the same templated string; the breadcrumb leaf holds the plain "ChatGPT".</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>The sample's <code>dateModified</code> (2025-08-12) was five months older than the snapshot, so it tracks the editorial text, not the version list. Recrawl rate per app is <span class="evidence open">open</span>.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>The company's own history is the signal: the 2014 Google ad withdrawal and Wikipedia's note that the site was once accused of spreading malware through its downloader. Treat any record of installer behaviour as dated.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Robots disallows <code>/*:best-software</code>-style filter pages and the trending, rating and new-versions listings in every language (row 3), so ranked listings are kept out of search engines on purpose. <em>Basis:</em> those Disallow lines.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>"Download X" navigational queries, backed by the <code>/download</code> and review sub-pages per app. <em>Basis:</em> every app has a dedicated <code>/download</code> URL (row 7).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> app (slug) with rating, review text, category path and icon.</li>
+        <li><strong>Primary keys &amp; joins:</strong> slug; hreflang set for languages; breadcrumb for category; <code>image</code> URL for the icon.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) a partner or data agreement with Softonic — the only route to the catalogue given row 1; coverage ceiling is the whole catalogue. 2) Verified-crawler access, only if Softonic grants it. 3) Archive snapshots for a thin historical sample (row 5 shows archive coverage of app pages is sparse). The image CDN is open but needs URLs from one of the above.</li>
+        <li><strong>Recrawl cadence:</strong> category pages weekly, app pages monthly, once access exists; no measured basis yet (Open Questions).</li>
+        <li><strong>Derivatives to generate:</strong> embeddings of the review text; icon thumbnails; category taxonomy from breadcrumbs.</li>
+        <li><strong>Demo to build:</strong> a slug join across hreflang hosts for one category, which checks the language-link claim without touching the wall once access is arranged.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Wall hardening: HTML went from archived-readable (2026-01) to a challenge page (2026-09 snapshot) and a 412 today; a catalogue index that depends on plain crawl will not work.</li>
+        <li>Redistribution rights: binaries and artwork belong to developers; mirror nothing.</li>
+        <li>Many hosts (18 languages across 13 domains) multiply the cost of any permission request.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Softonic">Softonic on Wikipedia</a> — owner, CEO, founding, traffic, revenue, 2014 history</li>
+        <li>Archived <a href="http://web.archive.org/web/20261004083726id_/https://www.softonic.com/robots.txt">robots.txt (2026-10-04)</a>, <a href="http://web.archive.org/web/20260114104139id_/https://en.softonic.com/windows">/windows (2026-01-14)</a>, <a href="http://web.archive.org/web/20260115152215id_/https://chatgpt.en.softonic.com/">ChatGPT app page (2026-01-15)</a>, <a href="http://web.archive.org/web/20260911060144id_/https://en.softonic.com/">home (2026-09-11)</a></li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The Fastly wall predates this probe. <em>Basis:</em> the 2026-09-11 archived home page is the "Client Challenge" template.</li>
+        <li>The image CDN sits outside the HTML wall. <em>Basis:</em> a real icon returned 200 and a made-up path returned 404, both without the 412 the HTML hosts gave.</li>
+        <li>Ranked listings are deliberately kept out of search engines. <em>Basis:</em> robots Disallow lines for trending, rating, new-versions and last-news in every language.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>How many apps does the catalogue hold, per language? — needs the sitemap tree; try a browser-run fetch of <code>/sitemap.xml</code> or a company data contact.</li>
+        <li>Is the wall keyed on client type, region or rate? — test from a non-US exit and a recognised-crawler verification path with Softonic's permission.</li>
+        <li>Does the live robots.txt still match the October 2026 snapshot, and does it list sitemaps? — fetch it from a client that passes the wall.</li>
+        <li>What are the 2025 revenue and traffic primary sources? — open the Cinco Días article cited by Wikipedia and Softonic's own annual report.</li>
+        <li>Are app slugs identical across the 18 language hosts? — sample 50 slugs across 3 languages once access exists.</li>
+        <li>What do the reuse terms say about reviews and ratings? — read the terms page from a passing client.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
