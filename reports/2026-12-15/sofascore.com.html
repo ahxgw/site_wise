@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sofascore.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../docs/index.html">Site Wise</a>
+      <span>2026-12-15</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>sofascore.com</h1>
+      <p class="lede">sofascore.com maps 1.24M English match pages in its sitemaps, but its HTML and API refuse automated clients; only images are open.</p>
+      <div class="tag-row">
+        <span class="tag">Sports</span>
+        <span class="tag">Live scores</span>
+        <span class="tag">Structured data, 29 locales</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../docs/methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>Sofascore is a Zagreb-based live-score and statistics app. Its <a href="https://corporate.sofascore.com/about">corporate About page</a> says it began in 2010 as a live-score feed attached to a Croatian music blog, took the Sofascore name in 2012, and relaunched its brand and product in 2022 <span class="evidence verified">verified</span>. The same page claims coverage of "over 20,000 tournaments in 20+ sports" and says its rating algorithm has "rated almost 3 million players" (company claims, read 2026-12-15). Its own <a href="https://sofascore.helpscoutdocs.com/article/129-sports-data-api-availability">FAQ</a> says that because of data-provider agreements it cannot offer its data as API endpoints, does not supply data to bookmakers, and refers media to a widgets programme <span class="evidence verified">verified</span>. Revenue figures were not found in open sources.</p>
+      <p>For an index builder the site is an entity database wrapped in a locale matrix: every match, player, team and tournament has one canonical English URL plus up to 28 translated alternates, listed in sitemaps that robots.txt names. The pages and the JSON API behind them sit behind a Fastly edge that returned 403 to every automated request in this run, so the sitemap trees (from the Internet Archive) and the image CDN are the only measurable surfaces.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>www.sofascore.com (apex answers the same 403, Probe Log row 1)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://www.sofascore.com/ with locale prefixes such as <code>/de/</code>, <code>/es-la/</code></dd></div>
+        <div><dt>Category</dt><dd>Live scores, fixtures, results, player and team statistics, ratings, tournament tables</dd></div>
+        <div><dt>Grouped hosts</dt><dd>api.sofascore.com (JSON, walled), img.sofascore.com (images, open), corporate.sofascore.com (company site, open), sofascore.helpscoutdocs.com (FAQ)</dd></div>
+        <div><dt>Owner</dt><dd>Sofascore (Zagreb, Croatia); the About page gives the address, no parent company seen</dd></div>
+        <div><dt>Business model</dt><dd>Advertising (an <code>ads.txt</code> redirect exists, row 2), B2B widgets and media partnerships per the corporate site; subscription not checked</dd></div>
+        <div><dt>Scale anchor</dt><dd>1.24M English event URLs, 29 locales (see Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div><dt>English event pages in sitemaps</dt><dd>1,238,287 across 22 sports; tennis 816,031, football 406,186, basketball 101,892, esports 76,836, table tennis 42,864. Capture of 2026-05-02, calculated by Site Wise from Probe Log rows 4–5 (full parts counted at 10,000, which held for the two full parts measured) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>English player pages</dt><dd>at least 1,019,742 across 10 sports (football 573,864, basketball 181,562, American football at least 150,000); six children were not measured past their part count, so this is a lower bound. Capture of 2026-05-01/02, calculated, Probe Log rows 5–6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>English team pages</dt><dd>at least 352,362 across 19 sports (tennis 214,888 and football 49,010, which are individual-player and club entries respectively). Lower bound, capture of 2026-05-01, calculated, Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>English tournament pages</dt><dd>at least 17,752 across 11 sports (football 5,226; tennis index of 2 parts not measured). Lower bound, capture of 2026-05-01, calculated, Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Other entity sitemaps (English)</dt><dd>races 4,740, venues 553, sports 25, player comparisons 139, managers 4 parts (size not measured) — capture of 2026-05-01, Probe Log row 6 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Locale count</dt><dd>29 locales, 145 Sitemap lines in robots.txt (29 × 5 families); every sampled event URL lists 1 to 29 <code>hreflang</code> alternates — capture of 2026-05-01, Probe Log rows 3–4 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Page-level multiplier</dt><dd>about 36M event URLs if every English event has all 28 alternates (1,238,287 × 29). Calculated by Site Wise; per-URL alternate counts were measured on only two football parts (Probe Log row 4) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Football event IDs</dt><dd>6 to 9-character custom IDs; in two sampled parts, 7 characters 3,300 of 10,000 and 9 characters 2,926 of 10,000 — Probe Log row 4 <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Monthly users (company claim)</dt><dd>35 million monthly active users, per the company's 15th-anniversary post as shown in a search excerpt (<a href="https://www.sofascore.com/news/?p=82923">Sofascore Turns 15</a>; the page itself returned 403 to this run) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Staff</dt><dd>307 employees per a <a href="https://builtin.com/company/sofascore">Built In listing</a> (search excerpt, undated) <span class="evidence verified">verified</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">Live probes ran 2026-12-15 from a single IP at about 1 request/s with a plain <code>SiteWise-research/1.0</code> user agent; no browser UA spoofing. Rows 3–6 read Internet Archive captures (dated May 2026) fetched on 2026-12-15 at one request per 7 to 16 seconds. The archive went offline partway through the run (row 10).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-15</td><td><code>curl -sI</code> apex and www; <code>/robots.txt</code>, <code>/sitemap.xml</code>, <code>/llms.txt</code>, <code>/football</code>; DNS via DoH</td><td>Every path, apex and www, returns <code>HTTP/2 403</code>, <code>server: Varnish</code>, a 48-byte body <code>{"error": {"code": 403, "reason": "Forbidden" }}</code>, <code>retry-after: 0</code>, <code>strict-transport-security: max-age=300</code>. Same result for default curl and a descriptive UA, with and without a browser <code>Accept</code> header. www is a CNAME to <code>sofascore.map.fastly.net</code> (Fastly IPs 151.101.x). NS are Cloudflare (<code>burt.ns.cloudflare.com</code>, <code>arya.ns.cloudflare.com</code>), so DNS and edge are split across two vendors. The live robots.txt could not be read.</td></tr>
+            <tr><td>2026-12-15</td><td><code>api.sofascore.com</code> event and live endpoints; <code>ads.txt</code>; <code>api.sofascore.app</code></td><td><code>api.sofascore.com/api/v1/event/…</code>, <code>/sport/football/events/live</code> and <code>/robots.txt</code>: 403 as in row 1. <code>www/ads.txt</code> answers 308 to <code>api.sofascore.com/api/v1/asset/ads/ads-txt</code>, itself 403. <code>api.sofascore.app/api/v1/…</code> returns <code>200</code> with <code>content-length: 0</code> on two paths (live list, one event) and 403 on the site root, so it is a placeholder, not data.</td></tr>
+            <tr><td>2026-12-15</td><td>Wayback CDX and <code>id_</code> fetch of <code>www.sofascore.com/robots.txt</code> (capture 2026-05-01, 11,811 bytes)</td><td>Three 200 captures in 2026 (March, April, May), 1,038 to 1,052 bytes of CDX length. Rules: <code>Bytespider</code> disallowed wholesale. <code>User-agent: *</code> disallows <code>/*/2017-</code> through <code>/*/2025-</code>, <code>/images/share/</code>, and <code>/standings/</code> in English plus 24 localized standings paths (<code>/de/tabelle/</code>, <code>/fr/classement/</code>, …). No GPTBot or ClaudeBot rules. 145 <code>Sitemap:</code> lines, 29 locales × 5 families (main, events, players, teams, tournaments), each <code>{locale}_sitemap_{family}_index.xml.gz</code>. The year-dated disallows suggest date-keyed pages that the site asks crawlers to skip.</td></tr>
+            <tr><td>2026-12-15</td><td>Wayback copies of <code>en_sitemap_main_index</code> and <code>en_sitemap_events_index</code>; two football event parts (1 and 41)</td><td>Main index (captured 2026-05-01) lists 9 children: events, players, teams, tournaments indexes plus managers, venues, sports, races, player_comparison. Events index (2026-05-02) lists 23 sport children with <code>lastmod</code> 2026-05-02T01:01Z onward. Football child lists 41 parts; part 1 has 10,000 URLs, part 41 has 6,186 (calculated 406,186). Entries carry only <code>loc</code> and 28 to 29 <code>xhtml:link</code> alternates: no <code>lastmod</code>, no title, no image. Parts are ordered by custom event ID (<code>AAAbsBAAb</code> … <code>zzubszwuc</code>), not by date, and the URL carries no date. Part <code>lastmod</code> values step 1 to 2 seconds apart (01:42:14, 01:42:15, …), so the tree is rebuilt in one batch.</td></tr>
+            <tr><td>2026-12-15</td><td>Count the English events tree: 22 sport children, last part of every indexed sport</td><td>Nine sports are single files (aussie-rules 601, bandy 1,300, beach volley 663, cricket 5,229, floorball 3,181, futsal 8,009, minifootball 208, rugby 8,268, water polo 2,663 = 30,122). Fourteen are indexes of 2 to 82 parts; last parts fetched give tennis 6,031, basketball 1,892, esports 6,836, ice hockey 9,178, volleyball 9,363 and so on. Total 1,238,287. Tennis is 82 parts (81 full).</td></tr>
+            <tr><td>2026-12-15</td><td>Count players, teams, tournaments, venues, races children</td><td>Players: 10 sports; football 58 parts (last 3,864), basketball 19 (last 1,562), American football 16, baseball 4, handball 4, cricket 3, ice hockey 3, rugby 2 (unmeasured last parts), futsal 1,669, minifootball 2,647. Teams: 19 sports; tennis 22 parts (last 4,888; URL shape <code>/tennis/player/…</code>), football 5 (last 9,010). Tournaments: 11 sports; football 5,226 in one file, tennis 2 parts. Venues 553, races 4,740 (<code>/motorsport/race/…</code>). Tennis and badminton appear only under teams, never under players; esports, darts and snooker have events and teams but no players child.</td></tr>
+            <tr><td>2026-12-15</td><td><code>img.sofascore.com/api/v1/{team,player,unique-tournament,category}/{id}/image</code> (12 requests, 1/s)</td><td>Team 2817, player 12994, unique-tournament 17 and category 1465 return 200 PNG or WebP (4.5KB to 26KB) from Cloudflare with <code>x-hitmiss: hit</code>, <code>cache-control: max-age=86400, public, s-maxage=604800</code>, an <code>etag</code>, and <code>access-control-allow-origin: *</code>. <code>/image/small</code> and <code>/image/dark</code> variants exist (2.5KB, 12.6KB). Unknown IDs (<code>team/99999999</code>) return 404 JSON with <code>max-age=3</code>. Image paths for manager, country, event and venue returned 404 for the IDs tried. No auth and no throttle at 1 req/s.</td></tr>
+            <tr><td>2026-12-15</td><td>ID-density sample on the image CDN: 8 random IDs per band, teams and players (96 requests, 1.2s apart)</td><td>Teams hit 4, 5, 8, 1, 1, 0 of 8 in bands 1–10K, 10K–100K, 100K–500K, 500K–1M, 1M–2M, 2M–4M. Players hit 5, 1, 2, 2, 3, 1 of 8 in the same bands. With 8 per band these are rough density hints, not counts; the 100K to 500K team band is the densest, and some IDs above 2M exist for players. No 429 seen.</td></tr>
+            <tr><td>2026-12-15</td><td><code>corporate.sofascore.com</code>: robots, sitemap, About, Widgets, FAQ article</td><td>robots.txt: <code>Allow: /</code>, <code>Disallow: /api/</code>, sitemap list (index <code>lastmod</code> 2025-12-17). Served by Cloudflare, Next.js (<code>x-powered-by</code>). About page 200, 312KB, with the scale claims in Context. Widgets page 200 (marketing page for embeddable stats). FAQ article on API availability 200 (Context). <code>sofascore.com/news/?p=82923</code> returns 403.</td></tr>
+            <tr><td>2026-12-15</td><td><a href="https://web.archive.org/cdx/search/cdx?url=www.sofascore.com/football/match/&amp;matchType=prefix&amp;output=json&amp;limit=-4">CDX query for archived event and player pages</a></td><td>The Internet Archive returned its "Temporarily Offline" page instead of JSON on both queries, so no archived event or player HTML was read and no JSON-LD or embedded-state sample could be taken.</td></tr>
+            <tr><td>2026-12-15</td><td>Web search for terms of use, ownership and user figures</td><td>The Sofascore terms of use were not retrieved (not reachable from this run); the FAQ position in Context is the only licensing statement read. An Apify actor listing for a Sofascore scraper exists but was not opened.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best path</th><th>Auth &amp; quota</th><th>License</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td>Match pages (structured results, lineups, stats)</td><td>1.24M English; 29 locales multiply the URL count to about 36M (Verified Metrics)</td><td>Sitemap tree to page HTML; HTML refuses automated clients (row 1)</td><td>Edge 403 for every tested client; terms unread</td><td>Not licensed for API use per FAQ; page terms open</td><td>Sitemap index <code>lastmod</code> only, no per-URL date (row 4)</td></tr>
+            <tr><td>Players (entities, ratings)</td><td>at least 1.02M English across 10 sports; tennis players are in the teams tree (214.9K)</td><td>Sitemap URL plus numeric ID in the path (<code>/football/player/joel/884981</code>)</td><td>As above</td><td>As above</td><td>Unknown</td></tr>
+            <tr><td>Teams, tournaments, venues, races</td><td>at least 352K teams, 17.8K tournaments, 553 venues, 4,740 races</td><td>Sitemap trees</td><td>As above</td><td>As above</td><td>Unknown</td></tr>
+            <tr><td>JSON API</td><td>Endpoints named by the page host (<code>api.sofascore.com</code>) are 403 (row 2)</td><td>None legitimate; FAQ says no API access is offered</td><td>Closed</td><td>FAQ: provider agreements forbid sharing source data</td><td>—</td></tr>
+            <tr><td>Images (crests, player photos, league logos)</td><td>IDs for teams, players, unique tournaments, categories; density rough (row 8)</td><td><code>img.sofascore.com/api/v1/{type}/{id}/image</code></td><td>None; no throttle at 1 req/s</td><td>Rights not stated; player photos are third-party images in the usual case (open)</td><td>Edge cache 7 days, ETag per image</td></tr>
+            <tr><td>Text / news</td><td>A <code>/news/</code> section exists (one URL seen); no article census</td><td>Not reachable (403)</td><td>Closed in this run</td><td>—</td><td>—</td></tr>
+            <tr><td>Video / audio</td><td>No video or audio object measured</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td>Live chat / community</td><td>Described on the About page (live match chat)</td><td>Not measured</td><td>—</td><td>—</td><td>Live</td></tr>
+            <tr><td>Embeddable widgets</td><td>Product sold via a media-partnership contact (Context)</td><td>Contact corporate team</td><td>Contract</td><td>Contract</td><td>Live</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Players, teams and tournaments key on a numeric ID that ends the URL path (<code>/tennis/player/hine-kelli/165204</code>); matches key on a short alphanumeric custom ID (<code>AAAbsBAAb</code>), with the slug in front. Locale variants share the ID, so dedup on ID and treat the 29 prefixed URLs as translations of one object.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>Match (with lineups and stats as children), player, team, tournament, venue. Tennis players sit in the teams sitemap, so type from the URL path rather than the sitemap family.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Image URLs use the numeric IDs that player, team and tournament pages carry (<code>/api/v1/team/2817/image</code>), so entity records join to images with no extra lookup. Match custom IDs are not the numeric IDs the image and API paths use; the mapping was not observed.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>Unmeasured: no page HTML was read. Page text is the only source because the API is closed.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>No per-URL <code>lastmod</code>; only a daily-looking rebuild of the sitemap tree (index <code>lastmod</code> 2026-05-02T01:xx, row 4). Event parts are ordered by ID, not date, so new matches land inside arbitrary parts and a diff of the whole tree is the only way to find them.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>The corpus includes amateur and youth matches (football parts list clubs such as <code>fc-olimp-comrat-fc-cahul-2005</code>, <code>dunbeholden-fc-montego-bay-united-fc</code>), and the About page describes a self-serve tool for local organisers (Torneo), so coverage depth likely varies by tournament.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Not measured; search pages could not be fetched. The robots.txt disallows standings and year-dated paths, not search.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Lookups of a named match, team or player and live scores. <span class="evidence inferred">inferred</span> <em>Basis:</em> the sitemap trees are 1.24M event and 1.0M+ player pages (Verified Metrics), the product is a live-score app, and the standings pages are the ones robots.txt disallows in 25 language variants (row 3).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> match, player, team, tournament; images attached by numeric ID.</li>
+        <li><strong>Primary keys &amp; joins:</strong> numeric ID from the path for entities; custom ID for matches; sitemap family plus sport for typing.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) the English sitemap tree as a free, official object list (1.24M events, 1.0M+ players, 352K+ teams) with no page fetch, giving the corpus skeleton and ID inventory; 2) the image CDN by ID for crests, logos and photos, the only open content path found; 3) a licensed data feed or the corporate widgets programme for match content, since the FAQ rules out an API and the edge blocks page fetches; 4) page HTML only after a written permission or a fetch policy is agreed. Do not plan around <code>api.sofascore.com</code>.</li>
+        <li><strong>Recrawl cadence:</strong> sitemap index daily (the tree appears to rebuild together); image ETags weekly; match content cannot be planned until a legitimate content path exists.</li>
+        <li><strong>Derivatives to generate:</strong> entity table (ID, sport, slug, locale set); image embeddings for crests and logos; no text or video derivatives available.</li>
+        <li><strong>Demo to build:</strong> an entity resolver that maps a typed club, player or league name to a Sofascore ID and returns its image, from sitemap slugs plus the image CDN, which needs no walled path.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The edge refuses every automated request tested, so a page-level index is blocked until the site grants access (see Open Questions).</li>
+        <li>The FAQ says the underlying data is covered by provider agreements; indexing match data even from public pages may raise rights issues beyond robots.txt.</li>
+        <li>All sitemap counts rest on May 2026 archive captures; the live tree may differ by seven months of growth and the live robots.txt could not be read.</li>
+        <li>The year-dated disallow rules (<code>/*/2017-</code> to <code>/*/2025-</code>) mean part of the historical match archive is excluded for compliant crawlers.</li>
+        <li>No <code>lastmod</code> per URL and ID-ordered parts make change detection a full-tree diff.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://corporate.sofascore.com/about">Sofascore corporate About page</a> (fetched, Probe Log row 9)</li>
+        <li><a href="https://sofascore.helpscoutdocs.com/article/129-sports-data-api-availability">Sofascore FAQ: sports data API availability</a> (fetched, Probe Log row 9)</li>
+        <li><a href="https://web.archive.org/web/20260501025549id_/https://www.sofascore.com/robots.txt">Wayback capture of www.sofascore.com/robots.txt, 2026-05-01</a> (Probe Log row 3)</li>
+        <li><a href="https://web.archive.org/web/20260502051436id_/https://www.sofascore.com/sitemaps/en_sitemap_events_index.xml.gz">Wayback capture of the English events sitemap index, 2026-05-02</a> (Probe Log row 4)</li>
+        <li><a href="https://www.sofascore.com/news/?p=82923">Sofascore Turns 15</a> (via search excerpt; the page returned 403)</li>
+        <li><a href="https://builtin.com/company/sofascore">Built In: Sofascore</a> (via search excerpt)</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The sitemap tree is regenerated as one batch, probably daily. <span class="evidence inferred">inferred</span> <em>Basis:</em> the football child's 41 parts carry <code>lastmod</code> values 1 to 2 seconds apart on 2026-05-02T01:42Z and the events index lists children from 01:01Z on the same day (Probe Log row 4); the daily cadence itself was not observed.</li>
+        <li>Tennis and badminton athletes are filed under the "teams" family because those sports score individuals as competitors. <span class="evidence inferred">inferred</span> <em>Basis:</em> <code>en_sitemap_teams_tennis</code> parts contain <code>/tennis/player/…</code> URLs and no tennis players child exists (Probe Log row 6).</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li><span class="evidence open">open</span> Does a descriptive, robots-respecting client ever pass the edge, and what triggers the 403? Retry from other networks and ask Sofascore for an allowlist; compare against the live robots.txt.</li>
+        <li><span class="evidence open">open</span> What are the live sitemap counts today? Fetch the 145 live index files once the edge allows it, or read newer Wayback captures when the archive returns.</li>
+        <li><span class="evidence open">open</span> Do event pages carry JSON-LD, Open Graph or embedded JSON state, and how much match data is in the HTML? Sample 50 pages across sports.</li>
+        <li><span class="evidence open">open</span> Do the event sitemaps include finished historical matches, and how far back? Read event dates from a sample of the 1.24M URLs.</li>
+        <li><span class="evidence open">open</span> What do the terms of use say about crawling and reuse? Read the English terms page.</li>
+        <li><span class="evidence open">open</span> Revenue and web versus app traffic split. Look for filings from the Zagreb company or a media kit.</li>
+        <li><span class="evidence open">open</span> Does the <code>/news/</code> section have its own sitemap or feed, and how many articles? Fetch it once reachable.</li>
+        <li><span class="evidence open">open</span> Exact player, team and tournament counts for the unmeasured last parts. Fetch those parts from the archive or live.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
