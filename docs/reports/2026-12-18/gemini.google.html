@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gemini.google Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-18</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>gemini.google</h1>
+      <p class="lede">Google's marketing site for the Gemini app: 29 English pages multiplied by about 94 country-and-language variants, with the product itself on gemini.google.com.</p>
+      <div class="tag-row">
+        <span class="tag">AI product marketing</span>
+        <span class="tag">Google / Alphabet</span>
+        <span class="tag">Localized</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>gemini.google is the public brochure for Google's Gemini assistant: product overviews, feature pages (Deep Research, Canvas, Gemini Live, image, video and music generation), a student page, subscription tiers, policy guidelines, and a dated release-notes page. The root path does not serve a page. It 302s to <code>gemini.google.com</code>, where the logged-in chat product lives behind <code>Disallow: /app/</code> and <code>/chat/</code> (Probe Log rows 1, 2 and 10). For an index builder this is two corpora on two hosts. The brochure is small, open and heavily localized. The product is large, personalized and closed. The brochure is where Google states what Gemini can do, which models exist and when features shipped, so it is a dated, first-party changelog for a fast-moving product.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>gemini.google (root 302s to gemini.google.com)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://gemini.google/about/ (per page canonical tag; no page at <code>/</code>)</dd></div>
+        <div><dt>Category</dt><dd>AI assistant, product marketing and changelog</dd></div>
+        <div><dt>Grouped hosts</dt><dd>gemini.google.com (app, FAQ, image-prompt gallery); media on storage.googleapis.com and lh3.googleusercontent.com</dd></div>
+        <div><dt>Owner</dt><dd>Google, under Alphabet. JSON-LD <code>parentOrganization</code>: Google (Probe Log row 6)</dd></div>
+        <div><dt>Founded / launched</dt><dd>Oldest dated release-note entry on the page is 2023.04.10 (Probe Log row 7)</dd></div>
+        <div><dt>Business model</dt><dd>Funnel into free and paid Gemini subscriptions, <code>/subscriptions/</code> and <code>/business/</code> are in the sitemap (Probe Log row 3). No ads observed on the brochure pages</dd></div>
+        <div><dt>Scale anchor</dt><dd>Gemini app at one billion users, Alphabet Q3 2026 call, 2026-10-28 (Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>Gemini app users</dt>
+          <dd>"The Gemini app is now at one billion users" — Sundar Pichai, Alphabet Q3 2026 call, 2026-10-28 (<a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/">Google blog</a>); the sentence is confirmed first-hand in the fetched page <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Growth path</dt>
+          <dd>Reported as 650M a year earlier and 950M in July 2026, with the presentation using "1B+" monthly active users (<a href="https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/">PPC Land</a>, secondary source; not re-checked against the Alphabet slides) <span class="evidence verified">verified</span> as reported</dd>
+        </div>
+        <div>
+          <dt>Sitemap URLs fetched</dt>
+          <dd>2,264 URLs in three of four listed child sitemaps, 2026-12-18, calculated by Site Wise from Probe Log row 3. The fourth child returns HTTP 500, so this is a lower bound <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Distinct pages</dt>
+          <dd>29 distinct English paths once country prefix and <code>?hl=</code> are stripped; 94 variants per core path, calculated by Site Wise, 2026-12-18, Probe Log row 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Release notes</dt>
+          <dd>100 dated entries on one page, 2023.04.10 to 2026.12.15; 17 in 2023, 36 in 2024, 29 in 2025, 18 in 2026 (Probe Log row 7), calculated by Site Wise <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sister-host sitemap</dt>
+          <dd>gemini.google.com/sitemap.xml: 932 URLs, 52 distinct paths, 2026-12-18, calculated by Site Wise (Probe Log row 10) <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations made for this report (at least three; see the <a href="../../methodology.html">probe playbook</a>). These are the only rows that may back a <em>verified</em> tag without an external link.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe"><code>curl -sL https://gemini.google/robots.txt</code></td><td data-label="Observation">HTTP 200, 66 bytes: <code>User-agent: *</code>, <code>Allow: /</code>, one <code>Sitemap:</code> line. No AI-crawler rules at all, an unusual allowance for a Google AI product. The sister host gemini.google.com differs: <code>Allow: /app/download</code>, <code>Disallow: /app/</code>, <code>Disallow: /chat/</code>, own sitemap.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe"><code>curl -sI https://gemini.google/</code>, with and without browser UA, <code>Accept-Language: en-US</code>, and a Googlebot UA</td><td data-label="Observation">HTTP 302 to <code>https://gemini.google.com/</code> every time, body "Found. Redirecting", 48 to 116 bytes, <code>cache-control: no-cache, no-store</code>, <code>server: Google Frontend</code>. Same result for all four UAs, so no UA gating seen. DNS: gemini.google resolved to 216.239.32.61 (Google range; local resolver and 1.1.1.1 agree).</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Sitemap census: <code>/sitemap.xml</code> index, then <code>sitemap_1..5.xml</code></td><td data-label="Observation">Index lists 4 children. Child 1: 29 URLs (all x-default, no country prefix), 451KB. Child 2: 867 URLs, 16.2MB. Child 3: 1,368 URLs, 25.6MB, about 995KB with <code>--compressed</code>. Child 4: HTTP 500 on 4 tries (including browser UA and XML Accept); child 5: 404. No <code>lastmod</code> anywhere. Child 3 carries 235,950 <code>xhtml:link</code> hreflang elements, roughly 170 per URL, which explains the size.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Parse of the 2,264 fetched <code>&lt;loc&gt;</code> values</td><td data-label="Observation">0 duplicates. 29 distinct country-stripped paths. 85 two-letter country prefixes (<code>/ae/</code>, <code>/in/</code>, <code>/ca/</code>, …) and 27 distinct <code>?hl=</code> values. 24 core paths appear 94 times each in the sitemap family; <code>/overview/agent/</code> 6, <code>/overview/personal-intelligence/</code> 92, and <code>/explore/</code>, <code>/latest-news/</code>, <code>/overview/daily-brief/</code>, <code>/overview/storybook/</code> once each (English only). Biggest per-country counts: <code>/in/</code> 192 URLs, <code>/ca/</code> 50, most others 24.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Fetch of /about/, /overview/, /explore/, /latest-news/, /release-notes/, /overview/deep-research/ with a browser UA</td><td data-label="Observation">All HTTP 200, 148KB to 362KB of HTML, <code>cache-control: private, max-age=15, s-maxage=30</code>, a <code>__session</code> cookie set, and <code>vary: accept-language, x-appengine-country, x-country-code</code>, so region and language can change the response. No <code>&lt;link rel="alternate" hreflang&gt;</code> tags in the HTML head (0 found); the alternates exist only inside the sitemap. Server text per page: 5K to 137K characters; 176 to 229 <code>&lt;img&gt;</code> tags per page.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Structured-data sample, same 6 pages</td><td data-label="Observation">Every page has Open Graph (7 tags), Twitter (4) and a canonical. JSON-LD: <code>Organization</code> on all 6 (brand Gemini, parentOrganization Google, <code>sameAs</code> to blog.google, X and Instagram); <code>FAQPage</code> on /explore/; <code>VideoObject</code> on /overview/deep-research/ with name, description, duration PT8M49S, uploadDate and a YouTube <code>contentUrl</code>. Coverage is thin: structured data does not describe the product, the models or the features.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Release-notes page parse</td><td data-label="Observation">Date headings in <code>YYYY.MM.DD</code> form, 100 of them, newest 2026.12.15, oldest 2023.04.10. <code>?page=2</code> returns the same 339,092 bytes as page 1, so the page does not paginate; whether the 100-entry window is a cap is unconfirmed. Page text is 137K characters, the largest text object on the host.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Media sample, 5 pages, plus <code>curl -sI</code> on one MP4</td><td data-label="Observation">923 <code>&lt;img&gt;</code> tags served from storage.googleapis.com (bucket <code>gweb-gemini-cdn</code>), 40 from lh3.googleusercontent.com. 12 MP4 <code>&lt;source&gt;</code> tags, all on the same bucket. One MP4: 943,383 bytes, <code>last-modified</code> 2026-12-14, <code>accept-ranges: bytes</code>, <code>max-age=31536000</code>. 0 <code>&lt;track&gt;</code> captions. Bucket root listing: 403.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Localization check: <code>/ae/about/?hl=ar</code> and <code>/us/about/?hl=en</code></td><td data-label="Observation">Both 200. The Arabic page is <code>lang="ar-AE" dir="rtl"</code> with an Arabic title. Each variant canonicals to itself (<code>https://gemini.google/ae/about/?hl=ar</code>), so the 94 variants are separate indexable documents, not duplicates folded to one.</td></tr>
+            <tr><td data-label="Date">2026-12-18</td><td data-label="Probe">Sister host: <code>gemini.google.com/sitemap.xml</code>, <code>/</code>, <code>/share/x</code></td><td data-label="Observation">932 URLs, 0 duplicates, 52 distinct paths with hreflang per URL. The top paths (63 variants each): <code>/</code>, <code>/app</code>, <code>/app/download</code>, <code>/faq</code>, <code>/overview/image-generation</code>, <code>/updates</code>. A second family, <code>/images/prompt/&lt;style&gt;</code> (arcade, bento, bloom, chibi, clay and more), has 15 variants each. <code>/</code> returns 200, and a nonexistent <code>/share/…</code> path also returns 200, so status codes cannot be used to test existence there.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">The core deliverable: per modality, what exists, the best legitimate path to it, what auth/quota costs, what a third-party UI may display, and how fast it churns. Every cell is verifiable, tagged, or <em>open</em>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text</td><td data-label="Objects &amp; est. count">29 English pages; 2,264+ localized URLs (Probe Log rows 3–4). Release notes alone are 137K characters (row 7).</td><td data-label="Best legitimate path">Sitemap index, then <code>sitemap_1.xml</code> for the 29 canonical English URLs, then fetch pages</td><td data-label="Auth &amp; quota">None. Anonymous, no rate limit hit in about 40 requests <span class="evidence verified">verified</span></td><td data-label="License / display">Google site terms; robots.txt allows everything. Reuse terms for page text not found in this pass <span class="evidence open">open</span></td><td data-label="Freshness">Release notes update on a days-to-weeks cadence (entries 2026.12.14 and 2026.12.15); other pages are open</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects &amp; est. count">176 to 229 <code>&lt;img&gt;</code> tags per page, mostly product UI illustrations (Probe Log row 8)</td><td data-label="Best legitimate path">HTML <code>src</code>, <code>srcset</code>; origin is the <code>gweb-gemini-cdn</code> bucket and lh3 image proxy</td><td data-label="Auth &amp; quota">None; bucket listing is 403, objects are public</td><td data-label="License / display">Marketing assets owned by Google; bulk mirroring needs a rights review</td><td data-label="Freshness">New uploads as pages change; content-hash filenames suggest immutable objects <span class="evidence inferred">inferred</span> (Basis: 40-hex <code>uploads/&lt;hash&gt;.mp4</code> names and <code>max-age=31536000</code>)</td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects &amp; est. count">12 MP4 sources on 5 sampled pages; 1 YouTube <code>VideoObject</code> (Deep Research roundtable, 8:49)</td><td data-label="Best legitimate path">MP4 via <code>&lt;source data-src&gt;</code> (range requests supported); YouTube embed for long-form</td><td data-label="Auth &amp; quota">None for MP4; YouTube via its own API quota</td><td data-label="License / display">Embed is the safe display path; the MP4s are short product loops</td><td data-label="Freshness">MP4 <code>last-modified</code> 2026-12-14, so loops are replaced with feature launches</td></tr>
+            <tr><td data-label="Modality">Audio</td><td data-label="Objects &amp; est. count">No standalone audio objects found. The music-generation page exists but its audio is not exposed in the sampled markup <span class="evidence open">open</span></td><td data-label="Best legitimate path">Audio tracks inside the MP4 loops, if any</td><td data-label="Auth &amp; quota">None</td><td data-label="License / display">Open</td><td data-label="Freshness">Unknown</td></tr>
+            <tr><td data-label="Modality">Comments / reviews</td><td data-label="Objects &amp; est. count">None on the brochure site. 0 comment objects in 6 sampled pages</td><td data-label="Best legitimate path">Not applicable</td><td data-label="Auth &amp; quota">Not applicable</td><td data-label="License / display">Not applicable</td><td data-label="Freshness">Not applicable</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects &amp; est. count"><code>FAQPage</code> on /explore/; <code>Organization</code> on every page; the release-notes list is the only entity-like corpus (100 dated entries)</td><td data-label="Best legitimate path">JSON-LD from page HTML; release notes via parsing <code>YYYY.MM.DD</code> headings</td><td data-label="Auth &amp; quota">None</td><td data-label="License / display">Same as text</td><td data-label="Freshness">Release notes are the freshest object class on the host</td></tr>
+            <tr><td data-label="Modality">Product conversation corpus</td><td data-label="Objects &amp; est. count">On gemini.google.com: 932 sitemap URLs, no chats. <code>/app/</code> and <code>/chat/</code> are disallowed; shared-chat pages were not observed in the sitemap <span class="evidence open">open</span></td><td data-label="Best legitimate path">Not indexable. Stay on the brochure and image-prompt gallery</td><td data-label="Auth &amp; quota">Google account required for the product</td><td data-label="License / display">User content, not licensed for reuse</td><td data-label="Freshness">Not applicable</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <p class="muted">Only where this site differs from the <a href="../../methodology.html">default platform assumptions</a>. Delete any block that would just restate them.</p>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The identity of a document is <code>(country, hl, path)</code>. Each variant canonicals to itself (Probe Log row 9), so dedup must be done by the indexer: group on the stripped path and keep the <code>x-default</code> English page as the head. Per-country variants of the same language (<code>/us/…?hl=en</code> vs <code>/ca/…?hl=en</code>) are probably near-identical. <em>Basis:</em> <code>?hl=en</code> appears on 601 sitemap URLs across many country prefixes while only 27 distinct <code>hl</code> values exist.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>One page is one topic, so page-level units suffice for brochure pages. The release notes page should be split at each <code>YYYY.MM.DD</code> heading into 100 dated chunks, since a single 137K-character document is too coarse for a changelog query.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Text to media joins by position in HTML only. Filenames are content hashes, so there is no stable media ID that survives a re-upload. The YouTube <code>contentUrl</code> video ID is the one stable cross-modal key (Probe Log row 6).</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>The rendered body text beats JSON-LD, which carries only organization boilerplate on 5 of 6 sampled pages. Model names in marketing copy change fast: the /about/ meta description names a current frontier model, and older release-note entries name earlier ones, so entity linking needs a dated model list built from the release notes.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>HTML is served with <code>max-age=15, s-maxage=30</code>, but the sitemap has no <code>lastmod</code>, so change detection needs body hashing. Poll the release-notes page daily; recrawl brochure pages weekly or on a release-note trigger.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>First-party marketing with no UGC, so spam is not a concern. The risk is promotional claims presented as capability facts; the release notes are the sturdier source for dated claims.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>No on-site search was found in the sampled pages <span class="evidence open">open</span>. Queries about Gemini features likely resolve to help.google.com, blog.google or the app itself, with gemini.google as one source of three. <em>Basis:</em> the Organization <code>sameAs</code> points to blog.google as the editorial home.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Navigational and comparison queries: "what is Gemini", "Gemini Deep Research", "Gemini vs …", "Gemini release notes". The pages are written for these intents, and a changelog query benefits most from dated chunks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <p class="muted">The actionable conclusion: how Site Wise would build the index for this site.</p>
+      <ul>
+        <li><strong>Retrieval unit:</strong> page for brochure content; dated entry for release notes; one video for each <code>VideoObject</code> and MP4 loop.</li>
+        <li><strong>Primary keys &amp; joins:</strong> <code>(country, hl, path)</code> as the document key, stripped <code>path</code> as the group key, YouTube video ID as the media key, <code>YYYY.MM.DD</code> heading as the changelog key.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) <code>sitemap_1.xml</code>, 29 English pages, anonymous, covers 100% of the core corpus. 2) <code>sitemap_2/3.xml</code>, 2,235 localized URLs at about 42MB raw (about 1MB compressed for child 3 alone), anonymous, adds language coverage only. 3) gemini.google.com sitemap, 932 URLs, adds the FAQ, updates and image-prompt gallery. Child 4 is unreachable (HTTP 500); the 24 core paths times 94 variants already equal 2,256 of the 2,264 fetched URLs, so it may hold little or nothing beyond them <span class="evidence open">open</span>.</li>
+        <li><strong>Recrawl cadence:</strong> release notes daily; English brochure pages weekly; localized variants monthly, or when the English page's hash changes.</li>
+        <li><strong>Derivatives to generate:</strong> ASR for the 12 MP4 loops only if they carry speech (not tested); alt-text style captions for UI screenshots; no OCR needed since text is in HTML.</li>
+        <li><strong>Demo to build:</strong> a Gemini feature timeline: split the 100 release-note entries by date, tag feature names, and answer "when did X ship" with a dated link. Cheap, fully anonymous, and checkable against the page.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <p class="muted">Only risks that change indexing strategy: legal/licensing shifts, API deprecations, ownership changes, wall hardening. Skip generic business risks.</p>
+      <ul>
+        <li>Sitemap child 4 returns HTTP 500 and the index still lists it. Any census that trusts the index silently undercounts (Probe Log row 3); alert on non-200 children.</li>
+        <li>Location-dependent responses (<code>vary: x-appengine-country</code>) mean a crawler from one region may see content that differs from another; crawl from at least two regions before declaring variants equal.</li>
+        <li>The root redirect and a permissive robots.txt (no AI-crawler rules) are policy by omission and could change with one edit. The sister host already disallows the product paths.</li>
+        <li>The 100-entry release-notes window may drop old entries; archive each crawl, because history may not stay on the page.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/">Alphabet Q3 2026 earnings call: remarks from our CEO</a> (Google, 2026-10-28)</li>
+        <li><a href="https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/">PPC Land: Gemini app gains 350M users in a year</a> (secondary)</li>
+        <li>First-hand probes of gemini.google and gemini.google.com, 2026-12-18 (Probe Log)</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The brochure site is a small, open corpus separate from the product. <em>Basis:</em> 29 distinct sitemap paths on gemini.google against 52 on gemini.google.com, and <code>Disallow: /app/</code> and <code>/chat/</code> on the latter.</li>
+        <li>The huge hreflang block in child 3 is generated per URL by a template, not curated. <em>Basis:</em> about 170 <code>xhtml:link</code> elements per URL in child 3 (235,950 over 1,368 URLs) and none in the page HTML.</li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>What does sitemap child 4 contain, and is it empty or extra locales? Retry from another network or after a few hours and count its URLs.</li>
+        <li>Is the 100-entry release-notes list a cap? Compare the oldest entry across a week of crawls, or check Wayback snapshots of <code>/release-notes/</code> for older dates.</li>
+        <li>Are shared-chat pages (<code>gemini.google.com/share/…</code>) indexable? Test one real shared link's robots and meta robots, and look for them in a Common Crawl index.</li>
+        <li>Do the MP4 loops carry audio or speech? Run <code>ffprobe</code> on the 12 sampled files.</li>
+        <li>What page text may be reused? Read the Google terms for the site and a published license note for marketing assets.</li>
+        <li>Do per-country same-language variants differ in body text? Diff <code>/us/about/?hl=en</code> against <code>/ca/about/?hl=en</code> and <code>/in/about/?hl=en</code>.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
