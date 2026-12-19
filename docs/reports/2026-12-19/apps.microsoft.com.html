@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>apps.microsoft.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-19</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>apps.microsoft.com</h1>
+      <p class="lede">Microsoft's web storefront for Windows apps and games: about 196K live product pages behind a 403 wall, but open keyless catalog APIs expose metadata.</p>
+      <div class="tag-row">
+        <span class="tag">App store</span>
+        <span class="tag">Microsoft</span>
+        <span class="tag">HTML walled, APIs open</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>apps.microsoft.com is the browser face of the Microsoft Store for Windows: home, apps, games and curated-collection pages, plus one <code>/detail/{productId}</code> page per product with description, screenshots, ratings, system requirements and an install button that hands off to the Store client. Plain <code>curl</code> gets HTTP 403 with an empty body on every HTML route (Probe Log row 2), so the pages are not the practical ingestion path. The sitemap and two keyless Microsoft catalog APIs are: they return the same product records the Store client renders, with ratings, images, packages and category. The sitemap is also misleading. Its index lists four parts, but four more exist, and 86% of the URLs in those extra parts point at IDs that no longer resolve (Probe Log rows 4 to 9).</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>apps.microsoft.com</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://apps.microsoft.com/detail/{productId} (per sitemap; first entries are <code>/home</code>, <code>/games</code>, <code>/apps</code>)</dd></div>
+        <div><dt>Category</dt><dd>Software storefront / product catalog</dd></div>
+        <div><dt>Grouped hosts</dt><dd>displaycatalog.mp.microsoft.com and storeedgefd.dsx.mp.microsoft.com (catalog APIs); store-images.s-microsoft.com (images). Not in scope: microsoft.com/store (retail), xbox.com</dd></div>
+        <div><dt>Owner</dt><dd>Microsoft. Its EU Digital Services Act table lists the "PC App Store" (<a href="https://support.microsoft.com/en-us/account-billing/information-on-average-monthly-active-recipients-of-service-in-the-european-union-0515c3e5-e0c9-4471-9e11-cdbe2bb2f4c3">Microsoft Support</a>) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Founded / launched</dt><dd>Windows Store initial release 2012-10-26, with Windows 8 (<a href="https://en.wikipedia.org/wiki/Windows_Store">Wikipedia</a>, secondary) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Business model</dt><dd>Platform distribution: the catalog carries prices, in-app purchases and free-trial flags (field names in the storeedge payload, Probe Log row 9). Revenue share is not published in anything probed</dd></div>
+        <div><dt>Scale anchor</dt><dd>PC App Store: about 24M EU average monthly recipients, six months ended 2026-06-30 (Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>EU reach</dt>
+          <dd>PC App Store "approximately 24 million" average monthly recipients of service, previous six months ended 2026-06-30; PC Games Store about 3M, Console Store about 4M, Xbox.com Website Store about 1M. Page fetched 2026-12-19. Microsoft states the table "may not be representative of other statistics or metrics" (<a href="https://support.microsoft.com/en-us/account-billing/information-on-average-monthly-active-recipients-of-service-in-the-european-union-0515c3e5-e0c9-4471-9e11-cdbe2bb2f4c3">Microsoft Support</a>). It is EU only, and it does not say whether apps.microsoft.com traffic is counted under "PC App Store" <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap, listed tree</dt>
+          <dd>190,210 URLs in the 4 parts named by the index, 189,656 distinct product IDs, 532 collection pages, 2026-12-19, calculated by Site Wise from Probe Log rows 3 and 4 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap, unlisted tree</dt>
+          <dd>173,042 URLs in parts 5 to 8, which the index does not name; part 9 and above return a 500 error. 2026-12-19, calculated by Site Wise from Probe Log row 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Distinct IDs, union</dt>
+          <dd>344,851 distinct product IDs across both trees; 17,847 appear in both. 2026-12-19, calculated by Site Wise from Probe Log row 6 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Resolvable products</dt>
+          <dd>About 196.5K: 189,656 listed IDs plus 6,850 <code>XP</code> IDs found only in the unlisted tree. Calculated by Site Wise on 2026-12-19, assuming sample hit rates hold (Probe Log rows 7 to 9: 134 of 134 <code>9x</code> IDs, 80 of 80 <code>XP</code> IDs, 0 of 46 <code>XM</code> IDs resolved). It is a ceiling for the public catalog, not the Store's own count <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>App/game mix</dt>
+          <dd>103 Application and 31 Game in a random sample of 134 resolved <code>9x</code> listed IDs (77% / 23%), 2026-12-19, calculated by Site Wise from Probe Log row 7 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Record freshness</dt>
+          <dd>134 of 134 sampled <code>9x</code> records have a <code>LastModifiedDate</code> in 2026; 36 of 40 sampled listed <code>XP</code> records and 35 of 40 unlisted-only <code>XP</code> records have <code>LastUpdateDateUtc</code> in 2026. 2026-12-19, Probe Log rows 7 and 9 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Media coverage</dt>
+          <dd>All 134 sampled <code>9x</code> records carry images and a description; 18 (13%) carry a video entry. 0 of 40 sampled <code>XP</code> records carry a trailer. 2026-12-19, Probe Log rows 7 and 9, calculated by Site Wise <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Batch size</dt>
+          <dd>displaycatalog returned 100 of 100 requested products in one call, 2026-12-19, Probe Log row 7 <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations made for this report (at least three; see the <a href="../../methodology.html">probe playbook</a>). These are the only rows that may back a <em>verified</em> tag without an external link.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe"><code>curl -sL https://apps.microsoft.com/robots.txt</code></td><td data-label="Observation">HTTP 200, 43 bytes, no trailing newline, the single line <code>Sitemap: https://apps.microsoft.com/sitemap</code>. No <code>User-agent</code>, no <code>Disallow</code>, no AI-crawler rules: nothing is disallowed to anyone. The sitemap URL has no <code>.xml</code> extension.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe"><code>curl -sI</code> on <code>/</code>, <code>/home</code>, <code>/detail/9nblggh4nns1</code>, <code>/sitemap.xml</code>, <code>/llms.txt</code>, <code>/store/apps</code></td><td data-label="Observation">All HTTP 403, <code>content-type: text/html</code>, <code>content-length: 1484</code> but an empty body with and without <code>--compressed</code>, <code>cache-control: no-store</code>, <code>x-cache: CONFIG_NOCACHE</code>, an <code>x-azure-ref</code> header (Azure Front Door). <code>/sitemap</code>, by contrast, is 200 with <code>x-powered-by: ASP.NET</code>, <code>x-cache: TCP_REMOTE_HIT</code>, and a long CSP whose <code>media-src</code> names sfds-production.azurefd.net, cdn-dynmedia-1.microsoft.com and cdn.trailers.xboxservices.com. I did not vary the User-Agent.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe"><code>curl -s https://apps.microsoft.com/sitemap</code></td><td data-label="Observation">Sitemap index with 4 children, <code>/sitemap/segmented?segment=sitemap-part-1</code> to <code>-4</code>, every <code>lastmod</code> 2026-12-18.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe">Fetch parts 1 to 4 (about 10MB each, uncompressed, 2s apart)</td><td data-label="Observation">Parts 1 to 3: 50,000 URLs each; part 4: 40,210. Part 1 begins with <code>/home</code>, <code>/games</code>, <code>/apps</code>, <code>/themes</code>, then 532 <code>/collections/</code> pages (468 <code>computed</code>, 64 <code>curated</code>); everything else is <code>/detail/{id}</code> with no query string. <code>changefreq</code> daily, <code>priority</code> 1 on the top pages. Every <code>lastmod</code> is 2026-12-18T02:3x to 02:4x, and about 1,000 consecutive URLs share each second-level value. 14 product IDs repeat, so 189,670 detail URLs hold 189,656 distinct IDs. Total transfer for all 8 parts (this row and the next): about 76MB (calculated).</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe">Probe the next part numbers: <code>sitemap-part-5</code> to <code>-10</code>, <code>-12</code>, <code>-15</code>, <code>-20</code></td><td data-label="Observation">Parts 5, 6, 7: 50,000 URLs each; part 8: 23,042; parts 9 and above: HTTP 500 with the body "Status Code: 500; Internal Server Error". These 173,042 URLs are not in the index. Every <code>lastmod</code> is 2025-07-18. Every URL carries <code>?hl=en-US&amp;gl=XX</code>: US 63,267, JP 25,007, GB 24,089, CN 22,603, DE 14,167, AU 11,684, FR 7,945, CA 4,182, about 100 others.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe">ID-prefix census of both trees (<code>grep</code>/<code>sort</code> on the files above)</td><td data-label="Observation">Listed tree: 9N 67,599, XP 60,115, 9P 43,732, 9M 10,655, 9W 7,400 (12-character <code>9x</code> IDs and 14-character <code>XP</code> IDs). Unlisted tree: XM 148,345 (every ID once), XP 24,697. 17,847 XP IDs are in both. Union 344,851.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe"><code>GET displaycatalog.mp.microsoft.com/v7.0/products?bigIds=…&amp;market=US&amp;languages=en-US</code>, no key, no cookie</td><td data-label="Observation">HTTP 200 <code>application/json</code>, <code>cache-control: no-cache, no-store</code>, no rate-limit headers seen. A batch of 100 IDs returned 100 products (about 185KB per 2 products). Record keys include <code>LocalizedProperties</code> (title, description, images, videos, publisher, support URI), <code>MarketProperties</code> (release date, content ratings, <code>UsageData</code> with 7-day, 30-day and all-time rating counts), <code>Properties</code> (category, package family name), <code>DisplaySkuAvailabilities</code> (packages, price). Random sample of 200 listed-only IDs: all 134 <code>9x</code> IDs resolved; all 66 <code>XP</code> IDs returned an empty list in US, GB, JP, CN and DE.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe">displaycatalog on 6 random unlisted <code>XM</code> IDs; plus 100 unlisted-only <code>XP</code> IDs</td><td data-label="Observation">All 6 <code>XM</code> return HTTP 200 with zero products in US and in their sitemap market. 0 of 100 <code>XP</code> found.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe"><code>GET storeedgefd.dsx.mp.microsoft.com/v9.0/products/{id}?market=US&amp;locale=en-US&amp;deviceFamily=Windows.Desktop</code>, 40 random IDs per group, 1 req/s</td><td data-label="Observation">Keyless. Listed <code>XP</code>: 40 of 40 HTTP 200. Unlisted-only <code>XP</code>: 40 of 40 HTTP 200. Unlisted <code>XM</code>: 40 of 40 HTTP 404 <code>DataNotFound</code>, "Spark product … is not…". Payload carries <code>Description</code>, <code>Images</code>, <code>AverageRating</code>, <code>RatingCount</code>, <code>Installer</code>, <code>SystemRequirements</code>, <code>SupportedLanguages</code>, <code>Price</code>. Only 1 of 40 listed and 0 of 40 unlisted <code>XP</code> records have a rating count above 0. For <code>9NBLGGH4NNS1</code> (App Installer) this endpoint reports 1,562 ratings (average 3.6); displaycatalog reports 7,431 all-time. Probes for <code>/v8.0/reviews/{id}</code>, <code>/v9.0/reviews/{id}</code> and <code>/v9.0/products/{id}/reviews</code> return 404, so no keyless review-text path was found.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe">Wayback <code>id_</code> copy of <code>/detail/9nblggh4nns1</code> (snapshot 2026-12-03, region <code>gl=CA</code>), gzip decoded</td><td data-label="Observation">217,679 bytes of HTML. Title "App Installer - Microsoft Apps". Open Graph present (<code>og:title</code>, <code>og:description</code>, <code>og:image</code> 225x225 on store-images.s-microsoft.com, <code>og:locale</code> en-US). No JSON-LD, no <code>schema.org</code> or <code>itemprop</code> markup. The live page was not fetchable for comparison.</td></tr>
+            <tr><td data-label="Date">2026-12-19</td><td data-label="Probe"><code>curl -sI</code> on a store-images.s-microsoft.com image URL taken from displaycatalog</td><td data-label="Observation">HTTP 200, <code>image/png</code>, <code>cache-control: public, max-age=7776000</code> (90 days), no auth, <code>server: Microsoft-HTTPAPI/2.0</code>. The 317-byte response was a logo.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">The core deliverable: per modality, what exists, the best legitimate path to it, what auth/quota costs, what a third-party UI may display, and how fast it churns. Every cell is verifiable, tagged, or <em>open</em>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text</td><td data-label="Objects &amp; est. count">About 196.5K product descriptions and titles (Verified Metrics). Collections: 532 pages</td><td data-label="Best legitimate path">displaycatalog <code>bigIds</code> batches of 100 for <code>9x</code> IDs; storeedge per ID for <code>XP</code> IDs (Probe Log rows 7 and 9)</td><td data-label="Auth &amp; quota">None needed, no key. No quota header seen; about 200 calls over this run drew no 429 <span class="evidence verified">verified</span></td><td data-label="License / display">Terms for programmatic use not read (Open Questions). Descriptions are publisher-written</td><td data-label="Freshness">Records modified in 2026 in 134 of 134 <code>9x</code> samples; listed sitemap rebuilt 2026-12-18</td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects &amp; est. count">Several per product: 21 entries on App Installer (logo, screenshots, tiles, hero). Count at scale open</td><td data-label="Best legitimate path">Image URLs from the records above, served by store-images.s-microsoft.com (Probe Log row 11)</td><td data-label="Auth &amp; quota">None; 90-day public cache</td><td data-label="License / display">Publisher-owned artwork; thumbnails for an index are lower-risk than mirroring (see methodology default)</td><td data-label="Freshness">Content-addressed URL, so a changed image gets a new URL</td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects &amp; est. count">Trailers on 13% of sampled <code>9x</code> products (18 of 134); none on 40 sampled <code>XP</code></td><td data-label="Best legitimate path"><code>Videos</code> and <code>CMSVideos</code> arrays in displaycatalog; the host list is in the page CSP (Probe Log row 2)</td><td data-label="Auth &amp; quota">Video file fetches not probed; <code>Videos</code> entries read without auth</td><td data-label="License / display">Publisher or Xbox-hosted trailers; embed or link only</td><td data-label="Freshness">Changes with game launches; open</td></tr>
+            <tr><td data-label="Modality">Audio</td><td data-label="Objects &amp; est. count">None as a catalog object. Music or podcast apps are listed as ordinary apps; no audio payload field was seen</td><td data-label="Best legitimate path">Not applicable</td><td data-label="Auth &amp; quota">Not applicable</td><td data-label="License / display">Not applicable</td><td data-label="Freshness">Not applicable</td></tr>
+            <tr><td data-label="Modality">Comments / reviews</td><td data-label="Objects &amp; est. count">Aggregates only: average and count, with 7-day, 30-day and all-time windows in displaycatalog <code>UsageData</code>. Review text: not reached</td><td data-label="Best legitimate path">Aggregates from both APIs. Review text: open (Open Questions)</td><td data-label="Auth &amp; quota">Aggregates keyless</td><td data-label="License / display">Reviewer text would be user content; license not read</td><td data-label="Freshness">Counts move daily: 7-day and 30-day windows are in the record</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects &amp; est. count">Product (ID, package family name, publisher, category and subcategory, content ratings, price, supported languages, system requirements, install packages); collections</td><td data-label="Best legitimate path">The same two APIs. The sitemap is the discovery list, with a gap: use both trees and drop non-resolving IDs</td><td data-label="Auth &amp; quota">None</td><td data-label="License / display">Metadata, facts-level; no explicit licence found in the responses</td><td data-label="Freshness">Daily sitemap rebuild; record-level <code>LastModifiedDate</code> for diffing</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The product ID is the only key. It comes in three shapes: 12-character <code>9N/9P/9M/9W…</code> (resolved by displaycatalog and storeedge), 14-character <code>XP…</code> (storeedge only; displaycatalog returned empty for all 66 sampled), and <code>XM…</code> (resolves nowhere). The same ID appears once per market in the unlisted tree, so dedup on ID, not URL. The sitemap writes IDs in lowercase; the APIs return uppercase.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>The product record: title, description, category, rating aggregates, publisher, requirements. Collections are lists of product IDs and carry no content of their own.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Image and video URLs hang off the product ID inside the record. The publisher ID and package family name join products to one developer. No transcript or caption objects were seen.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>The API <code>ProductDescription</code> beats the page's Open Graph text, which is the only structured markup on the page (Probe Log row 10). Descriptions are publisher-written, so keyword stuffing lives there. <code>Description</code> in storeedge and <code>ProductDescription</code> in displaycatalog are both exposed.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>The sitemap <code>lastmod</code> is not a change signal: all 190,210 listed URLs share a build window on 2026-12-18. <em>Inferred.</em> Basis: about 1,000 consecutive URLs share each second-level timestamp (Probe Log row 4). Use record <code>LastModifiedDate</code> instead <span class="evidence inferred">inferred</span></p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Not measured. The 66 listed <code>XP</code> IDs in the sample show that displaycatalog alone would wrongly call a third of the listed sample dead; 3 of 3 of those <code>XP</code> IDs checked in storeedge returned HTTP 200. Measure hit rates per ID prefix and per API.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Not probed: the Store's own search and autosuggest endpoints were not called, and <code>site:</code> usage is not measured.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Not measured. The categories in the sample (Productivity 20 and Utilities &amp; tools 23 of 134; games split across Action, Puzzle, Shooter) suggest utility and tool lookups dominate the catalog, not necessarily the queries.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> one product record, keyed by uppercase product ID, in one market and language. Collections are edges, not documents.</li>
+        <li><strong>Primary keys &amp; joins:</strong> product ID; publisher ID and package family name for developer grouping; collection ID for lists; image and video URLs as children of the product.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) The sitemap index plus parts 5 to 8, deduplicated to about 345K IDs (8 requests, about 76MB), no auth. 2) displaycatalog in batches of 100 for the 129,541 listed <code>9x</code> IDs, about 1,300 calls (calculated), no key. 3) storeedge, one call per ID, for about 67K <code>XP</code> IDs (60,115 listed plus 6,850 unlisted-only, calculated), no key; at the 1 req/s used here that is about 19 hours. 4) Skip all HTML (HTTP 403) and skip all <code>XM</code> IDs. Coverage ceiling: about 196.5K products.</li>
+        <li><strong>Recrawl cadence:</strong> weekly diff of the sitemap ID set; daily refetch of the top-rated slice using <code>UsageData</code> 7-day windows; monthly sweep of the rest by <code>LastModifiedDate</code>.</li>
+        <li><strong>Derivatives to generate:</strong> text embeddings from title, description and category; screenshot OCR and image embeddings for apps whose descriptions are short; no ASR needed (13% of products have a video, and no captions were seen).</li>
+        <li><strong>Demo to build:</strong> a sitemap-reconciliation report: ID-diff the two sitemap trees against displaycatalog and storeedge, and plot live, ghost and unlisted IDs by prefix. All data is anonymous and already in hand.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>Both catalog APIs are undocumented for third parties in anything probed. They are used by the Store client, so a change of schema or a new key requirement would arrive without notice. Open Questions covers the terms.</li>
+        <li>The HTML 403 wall is already in place for plain clients. A crawl that depends on page markup has no first-party path (the only HTML read here was a Wayback copy).</li>
+        <li>The sitemap index and the actual sitemap tree disagree, and parts 9 and above return 500. A crawler that trusts the index misses 6,850 real <code>XP</code> products and a crawler that trusts the tree downloads 148K dead IDs.</li>
+        <li>The rating count for the same product differs between the two APIs (Probe Log row 9), so any ranking feature built on <code>RatingCount</code> must pin one source.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://support.microsoft.com/en-us/account-billing/information-on-average-monthly-active-recipients-of-service-in-the-european-union-0515c3e5-e0c9-4471-9e11-cdbe2bb2f4c3">Microsoft Support: average monthly active recipients in the EU</a>, fetched 2026-12-19</li>
+        <li><a href="https://en.wikipedia.org/wiki/Windows_Store">Wikipedia: Windows Store</a> (launch date, secondary source)</li>
+        <li>First-hand: <code>apps.microsoft.com/robots.txt</code>, <code>/sitemap</code> and its segments, displaycatalog.mp.microsoft.com, storeedgefd.dsx.mp.microsoft.com, store-images.s-microsoft.com, a Wayback <code>id_</code> copy (Probe Log)</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>Parts 5 to 8 are a stale legacy tree that the live build no longer links. <em>Basis:</em> all 173,042 URLs carry <code>lastmod</code> 2025-07-18 while the listed parts say 2026-12-18; the index omits them; 86% of their IDs (<code>XM</code>) return 404 in storeedge. <span class="evidence inferred">inferred</span></li>
+        <li>The 403 is a route-scoped Front Door rule, not a global block. <em>Basis:</em> the same client got 200 for <code>/robots.txt</code>, <code>/sitemap</code> and <code>/sitemap/segmented</code>, and 403 for <code>/home</code>, <code>/detail/…</code>, <code>/sitemap.xml</code> and <code>/llms.txt</code> within one minute. <span class="evidence inferred">inferred</span></li>
+        <li>The <code>XP</code> catalog is served only by the newer storeedge path. <em>Basis:</em> 80 of 80 sampled <code>XP</code> IDs resolve in storeedge and 0 of 166 resolve in displaycatalog (66 listed plus 100 unlisted-only). <span class="evidence inferred">inferred</span></li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>Is there a keyless review-text endpoint? Open the Reviews tab on a detail page in a real browser, record the XHR it makes, then replay it with <code>curl</code>. This run did not use a browser session.</li>
+        <li>Why do <code>RatingCount</code> values differ (1,562 vs 7,431 for <code>9NBLGGH4NNS1</code>)? Pull both for 50 products and vary <code>deviceFamily</code> and <code>market</code> in the storeedge call.</li>
+        <li>What do Microsoft's terms say about third-party programmatic use of displaycatalog and storeedge? Read the Microsoft Store Policies and the Microsoft Services Agreement, and look for a documented Display Catalog API.</li>
+        <li>How many <code>XP</code> products exist beyond the 67K IDs in the sitemaps? Fetch the Store's Win32 app listing pages for a sample category and compare IDs to the union.</li>
+        <li>Do market variants of a product differ in content? Fetch 30 <code>9x</code> IDs in 5 markets and diff descriptions and ratings.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
