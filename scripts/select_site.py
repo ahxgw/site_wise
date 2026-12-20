@@ -100,6 +100,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (),
         "note": "Thread pages and sitemaps (detail.chiebukuro.yahoo.co.jp) are analyzed together with the top host as Yahoo!知恵袋.",
     },
+    "espncricinfo.com": {
+        "match_hosts": ("cricinfo.com",),
+        "match_suffixes": (),
+        "note": "The legacy cricinfo.com apex 302s to www.cricinfo.com, which serves the espncricinfo edition cookies; analyzed together as ESPNcricinfo.",
+    },
     "indiatimes.com": {
         "match_hosts": ("timesofindia.indiatimes.com",),
         "match_suffixes": (),
