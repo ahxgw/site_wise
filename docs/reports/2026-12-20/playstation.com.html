@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>playstation.com Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../index.html">Site Wise</a>
+      <span>2026-12-20</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>playstation.com</h1>
+      <p class="lede">Sony's official PlayStation site: 156K sitemap URLs in 65 sitemaps, 1.8K US game pages with price and SKU JSON-LD, plus open AEM page JSON.</p>
+      <div class="tag-row">
+        <span class="tag">Gaming platform</span>
+        <span class="tag">Sony</span>
+        <span class="tag">Open HTML, open sitemaps</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>playstation.com is the marketing, support and legal front door of PlayStation: console pages (PS5, PS4, accessories), one editorial page per game, PlayStation Plus, deals, and a large support tree (error codes, hardware help, open-source notices). It is not the store. Purchases and the full game catalog sit on <code>store.playstation.com</code>, a separate Next.js host that a game page's SKU joins to (Probe Log rows 8 and 11). Unlike most sites in this series, plain <code>curl</code> gets HTTP 200 on HTML, robots, sitemaps and <code>llms.txt</code>, so the whole sitemap can be crawled without a wall. The site runs on Adobe Experience Manager and exposes the page-component JSON that AEM builds each page from. The numbers that matter to a retriever: about 156K sitemap URLs, about 5.7K distinct pages once the locale prefix is removed, and a crawl-delay of 5 seconds that would take 9 days to honor across the tree.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>playstation.com (apex 301s to www.playstation.com, which 301s to /en-us/)</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://www.playstation.com/{locale}/{path}/ with a trailing slash, e.g. <code>/en-us/games/baldurs-gate-3/</code></dd></div>
+        <div><dt>Category</dt><dd>Brand, product marketing and customer support for a game platform</dd></div>
+        <div><dt>Grouped hosts</dt><dd>image.api.playstation.com (images), static.playstation.com and gmedia.playstation.com (assets). Probed but out of scope: store.playstation.com</dd></div>
+        <div><dt>Owner</dt><dd>Sony Interactive Entertainment, part of Sony Group (<a href="https://sonyinteractive.com/en/our-company/business-data-sales/">SIE business data</a>) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Founded / launched</dt><dd>PlayStation console launched 1994-12-03 in Japan (<a href="https://en.wikipedia.org/wiki/PlayStation_(console)">Wikipedia</a>, secondary). <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Business model</dt><dd>Hardware, software and subscription sales (Sony segment lines in Verified Metrics); the site itself carries no ads in anything probed and pushes users to the Store and the PlayStation App</dd></div>
+        <div><dt>Scale anchor</dt><dd>127M PlayStation monthly active users, September 2026 (Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <dl class="fact-list">
+        <div>
+          <dt>Monthly active users</dt>
+          <dd>127M accounts across the PlayStation platform in September 2026, up 7% year on year (119M a year earlier); 125M in March 2026. As of 2026-09-30, reported 2026-11-04 (<a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf">Sony Q2 FY2026 supplement</a>, <a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonyspeech.pdf">CFO remarks</a>). This is platform accounts, not visits to playstation.com <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>PS5 installed base</dt>
+          <dd>More than 100M units sold in, as of 2026-11-10 (<a href="https://sonyinteractive.com/en/our-company/business-data-sales/">SIE Business Data &amp; Sales</a>). Sell-in, not sell-through. Quarterly: 2.6M in July to September 2026 against 4.0M a year earlier (<a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf">Sony supplement</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Segment sales</dt>
+          <dd>Game &amp; Network Services: sales ¥1,208.5B and operating income ¥220.1B for the quarter ended 2026-09-30; Network Services (PlayStation Plus and advertising) ¥218.3B; Digital Software and Add-on Content ¥643.9B (<a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf">Sony supplement</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Digital share of full games</dt>
+          <dd>78% of PS4 and PS5 full-game software units were digital downloads in the quarter ended 2026-09-30 (<a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf">Sony supplement</a>). This is why the game's commercial object lives on the Store host <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap URLs</dt>
+          <dd>155,563 URLs: 152,111 in 50 locale sitemaps plus 3,452 in 15 language-stub sitemaps, 2026-12-20, calculated by Site Wise from Probe Log row 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Distinct pages</dt>
+          <dd>5,721 distinct paths once the locale prefix is stripped from the 50 locale sitemaps; 2026-12-20, calculated by Site Wise from Probe Log row 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>en-us tree</dt>
+          <dd>3,561 URLs: 1,788 game pages, 111 game sub-pages, 601 error-code pages, 202 hardware-support pages, 81 PS4 open-source notices. 2026-12-20, calculated by Site Wise from Probe Log row 6 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Locale spread</dt>
+          <dd>Largest locale ja-jp 4,664 URLs, en-us 3,561, smallest zh-hans-cn 1,093; a game page declares 104 distinct hreflang values. 2026-12-20, Probe Log rows 5 and 7 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Crawl-delay cost</dt>
+          <dd>At the robots <code>Crawl-delay: 5</code>, 155,563 URLs take 9.0 days, 2026-12-20, calculated by Site Wise from Probe Log rows 2 and 5 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Structured-data coverage</dt>
+          <dd>15 of 22 reachable sampled en-us pages (68%) carry a schema.org <code>Product</code>; 13 also carry <code>VideoObject</code>; 3 carry no JSON-LD and no Open Graph (all support pages). 2026-12-20, calculated by Site Wise from Probe Log row 8 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Sitemap freshness</dt>
+          <dd>59 of 59 sampled game URLs return 200; 1 of 23 random en-us URLs returns 301 (<code>/en-us/games/the-survivalists/</code> to <code>/en-us/ps5/games/</code>). 2026-12-20, Probe Log row 9 <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations made for this report (at least three; see the <a href="../../methodology.html">probe playbook</a>). These are the only rows that may back a <em>verified</em> tag without an external link.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl -sI</code> on apex, <code>www</code>, <code>/sitemap.xml</code>, an image URL; <code>dig +short</code></td><td data-label="Observation">Apex: HTTP 301 from <code>awselb/2.0</code> to <code>https://www.playstation.com:443/</code>. <code>www</code>: <code>AkamaiGHost</code>, 301 to <code>/en-us/</code>, CNAME <code>www.playstation.com-v2.edgekey.net</code>. <code>/sitemap.xml</code> (root) is 404 from <code>AkamaiNetStorage</code>. HTML pages carry <code>x-dispatcher: AEMCS</code>, <code>x-vhost: publish</code> (Adobe Experience Manager Cloud Service), <code>cache-control: max-age=0, no-cache, no-store</code>, and <code>x-served-by: cache-bfi-…</code> plus <code>x-timer</code> headers. Images: <code>server: Akamai Image Manager</code>.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl -sL https://www.playstation.com/robots.txt</code></td><td data-label="Observation">HTTP 200, 655 bytes. One <code>User-agent: *</code> block disallows <code>*/explore/testing/</code>, <code>*/community/community-score*</code>, <code>*/?category*</code>, <code>*/search/?q*</code>, two AEM <code>/content/…</code> paths, and <code>*/sitemap_gpdc.xml</code>; <code>Crawl-delay: 5</code> for all, 10 for AhrefsBot, YandexBot and bingbot; <code>Algolia Crawler</code> is allowed <code>*/sitemap_gpdc.xml</code>; <code>PetalBot</code> is <code>Disallow: /</code>. No GPTBot, ClaudeBot or other AI-crawler rule, so the <code>*</code> block applies to them. One <code>Sitemap:</code> line: <code>/sitemap_index.xml</code>.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl -s https://www.playstation.com/llms.txt</code>, then the files it lists</td><td data-label="Observation">HTTP 200, 3,842 bytes, "Last updated: 2025-08-18", generated by an "LLMs.txt Generator". It allows LLM agents to use content "for real-time information" and disallows "AI model training or dataset ingestion without explicit permission", with an admin contact. It lists a Markdown twin for each page, such as <code>/en-us/ps-plus.md</code>, <code>/en-us/ps5/games.md</code> and <code>/en-us/support/error-codes.md</code>. All three tested return HTTP 200 <code>text/markdown</code> with <code>content-length: 0</code>. A request for the normal page with <code>Accept: text/markdown</code> returns HTML.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl</code> on <code>/sitemap_gpdc.xml</code></td><td data-label="Observation">HTTP 301 with an empty body for a browser user agent. The robots rule above reserves this file for the Algolia crawler. Its content was not read (Open Questions).</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe">Fetch <code>/sitemap_index.xml</code> and all 65 children, 1.5s apart, gzip accepted</td><td data-label="Observation">Index: 65 children, no <code>lastmod</code>. 50 are <code>/{locale}/sitemap.xml</code> (152,111 URLs; ja-jp 4,664, en-us 3,561, en-gb 3,427, fr-fr 3,416, de-de 3,406 … zh-hans-cn 1,093; 5,721 distinct paths after the locale prefix). 15 are language stubs <code>/sitemap-{ar,bg,el,en,es,he,hr,ro,ru,sk,sl,sr,th,tr,uk}.xml</code> (3,452 URLs in total), each listing only top-level pages (<code>/ps5/</code>, <code>/ps4/</code>, <code>/games/</code>, <code>/deals/</code>) for locales that have no full sitemap. No <code>lastmod</code> in any child. Locale sitemaps declare image and video namespaces but the en-us file carries only <code>&lt;loc&gt;</code> entries.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe">Path census of <code>en-us/sitemap.xml</code> (3,561 URLs)</td><td data-label="Observation">1,788 are <code>/games/{slug}/</code> and 111 more are game sub-pages (e.g. <code>/games/apex-legends/meet-the-legends/</code>); 601 <code>/support/error-codes/</code>; 202 <code>/support/hardware/</code>; 94 <code>/support/games/</code>; 81 <code>/oss/ps4/</code>, 37 <code>/oss/ps-vita/</code>, 26 <code>/oss/ps-vr/</code>, 25 <code>/oss/ps3/</code>; 44 <code>/support/account/</code>. Only 1 URL matches <code>/ps5/games/</code>.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe">Fetch 4 en-us pages in full: <code>/games/the-last-of-us-part-ii/</code>, <code>/ps5/</code>, <code>/ps-plus/</code>, <code>/support/error-codes/</code></td><td data-label="Observation">All HTTP 200, 45KB to 176KB of HTML. Game, console and Plus pages carry 2 to 3 <code>ld+json</code> blocks and 7 Open Graph tags; the error-codes index carries none. The Last of Us Part II page has 21 <code>VideoObject</code> blocks with <code>name</code>, <code>description</code>, <code>thumbnailUrl</code>, <code>uploadDate</code> and a <code>contentUrl</code> of the form <code>https://www.youtube.com/watch?v=…</code> (YouTube-hosted, not first-party video). The canonical tag points to the same URL; the page declares 104 to 105 hreflang alternates.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe">JSON-LD sample: 23 random en-us sitemap URLs, 1s apart</td><td data-label="Observation">22 returned 200, 1 returned 301 (row 9). Of the 22: 15 have a <code>Product</code> with <code>sku</code> such as <code>UP3685-PPSA13465_00-0404969663258693</code>, <code>category: "Full Game"</code>, one image and an <code>Offer</code>; 13 of those 15 also have <code>VideoObject</code>; 4 have only <code>BreadcrumbList</code> (plus <code>VideoObject</code> on one); 3 support pages have no JSON-LD and no <code>og:title</code>. Seven game pages checked individually: 6 carry <code>"price"</code> and <code>"priceCurrency": "USD"</code> in the Offer (USD 19.99 to 69.99); the free-to-play title carries an empty <code>Offer</code>.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl -I</code> on 59 random <code>/en-us/games/{slug}/</code> URLs from the sitemap, 0.7s apart; plus one 301 follow-up</td><td data-label="Observation">59 of 59 returned 200. The one stale URL in the earlier 23-URL sample, <code>/en-us/games/the-survivalists/</code>, returned 301 with <code>location: /en-us/ps5/games/</code>, so a delisted game redirects to a category rather than returning 404.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl</code> on <code>/en-us/ps-plus.model.json</code>, <code>/en-us/games/the-last-of-us-part-ii.model.json</code>, <code>/en-us/ps-plus.json</code>, <code>/en-us.infinity.json</code>, <code>/content/sites.json</code></td><td data-label="Observation"><code>.model.json</code> returns 200 <code>application/json</code> for both pages: 224KB for Plus, 8KB for the game page. Top-level keys: <code>title</code>, <code>description</code>, <code>templateName</code> (<code>general-content</code>), <code>language</code>, <code>lastModifiedDate</code> (epoch ms 1796234093080 = 2026-12-02 17:54 UTC for Plus), <code>:items</code> and <code>:itemsOrder</code>. The Plus page has 41 section components, 11 experience fragments and 4 raw-HTML components. <code>.json</code> and <code>.infinity.json</code> return 301, <code>/content/sites.json</code> returns 404. The 8KB game-page model has no <code>sku</code> and no video links, so game data is rendered from another source.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl -sI</code> on <code>image.api.playstation.com/vulcan/ap/rnd/202611/1705/….png</code>, with and without <code>?w=200</code></td><td data-label="Observation">HTTP 200, <code>content-type: image/webp</code> for a <code>.png</code> URL, 190,102 bytes; with <code>?w=200</code> the body is 18,100 bytes. <code>cache-control: public, no-transform, max-age=86400, stale-while-revalidate=2592000</code>, <code>last-modified: Tue, 17 Nov 2026 05:16:14 GMT</code>, <code>etag</code>. No auth. This is the URL named in the game page's <code>Product.image</code> and <code>og:image</code>.</td></tr>
+            <tr><td data-label="Date">2026-12-20</td><td data-label="Probe"><code>curl</code> on <code>store.playstation.com/robots.txt</code>, <code>/sitemap.xml</code> and the product URL built from the SKU above</td><td data-label="Observation">Robots: allows AdsBot-Google, Googlebot, Googlebot-Image and <code>*</code>, with <code>Disallow: /chihiro-api/</code> and <code>/event/batch</code>. <code>/sitemap.xml</code>: 301, empty. <code>/en-us/product/UP3685-PPSA13465_00-0404969663258693</code>: HTTP 200, 89KB, a <code>__NEXT_DATA__</code> blob of 364KB that includes <code>basePrice</code>, <code>averageRating</code> and <code>releaseDate</code> keys, and one <code>Product</code> JSON-LD block. The SKU on playstation.com is therefore a working join to the Store.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">The core deliverable: per modality, what exists, the best legitimate path to it, what auth/quota costs, what a third-party UI may display, and how fast it churns. Every cell is verifiable, tagged, or <em>open</em>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Modality">Text</td><td data-label="Objects &amp; est. count">About 156K sitemap pages; 5.7K distinct paths across locales; 3.6K in en-us, of which 601 error-code and 1.8K game pages (Verified Metrics)</td><td data-label="Best legitimate path">Sitemap index, then HTML or the AEM <code>.model.json</code> twin of each URL (Probe Log rows 5, 6, 10). The <code>.md</code> twins in <code>llms.txt</code> are empty today (row 3)</td><td data-label="Auth &amp; quota">None. Robots asks for a 5-second delay; no 429 seen in any request of this run, made 0.7 to 1.5s apart <span class="evidence verified">verified</span></td><td data-label="License / display"><code>llms.txt</code> allows real-time LLM use and bars model training without permission; the page terms were not read (Open Questions)</td><td data-label="Freshness">Pages are <code>no-store</code>; the sitemap has no <code>lastmod</code>; the model JSON carries a per-page <code>lastModifiedDate</code></td></tr>
+            <tr><td data-label="Modality">Images</td><td data-label="Objects &amp; est. count">At least one per game page (<code>Product.image</code>, <code>og:image</code>); gallery counts open</td><td data-label="Best legitimate path">Image URLs from JSON-LD or HTML on <code>image.api.playstation.com</code>, resizable with a width parameter (Probe Log row 11)</td><td data-label="Auth &amp; quota">None; 1-day cache with a 30-day stale window</td><td data-label="License / display">Publisher and Sony artwork; thumbnails for an index are lower-risk than mirroring (methodology default)</td><td data-label="Freshness">Content-hashed paths with <code>last-modified</code> and <code>etag</code></td></tr>
+            <tr><td data-label="Modality">Video</td><td data-label="Objects &amp; est. count">21 <code>VideoObject</code> on one game page; 13 of 22 sampled pages carry at least one (Verified Metrics)</td><td data-label="Best legitimate path">JSON-LD <code>VideoObject</code> on the page, with <code>contentUrl</code> pointing to YouTube (Probe Log row 7)</td><td data-label="Auth &amp; quota">None for the markup; media itself is on YouTube, whose terms govern it</td><td data-label="License / display">Link or embed only; no first-party video file or caption was found</td><td data-label="Freshness">Changes with trailers per release; <code>uploadDate</code> is in each block</td></tr>
+            <tr><td data-label="Modality">Audio</td><td data-label="Objects &amp; est. count">None as a site object. Open-source notices and support pages carry no audio payload in the sample</td><td data-label="Best legitimate path">Not applicable</td><td data-label="Auth &amp; quota">Not applicable</td><td data-label="License / display">Not applicable</td><td data-label="Freshness">Not applicable</td></tr>
+            <tr><td data-label="Modality">Comments / reviews</td><td data-label="Objects &amp; est. count">None on the marketing host in the sample. The Store host carries an <code>averageRating</code> key (Probe Log row 12); review text not reached</td><td data-label="Best legitimate path">Open (Open Questions)</td><td data-label="Auth &amp; quota">Open</td><td data-label="License / display">User content; terms not read</td><td data-label="Freshness">Open</td></tr>
+            <tr><td data-label="Modality">Structured entities</td><td data-label="Objects &amp; est. count">Game <code>Product</code> records: name, <code>sku</code>, category, image, price and currency; plus 1.8K game URLs in en-us alone. AEM page models for all pages</td><td data-label="Best legitimate path">JSON-LD on each game page; the SKU is the join to store.playstation.com (Probe Log rows 8 and 12)</td><td data-label="Auth &amp; quota">None</td><td data-label="License / display">Facts-level metadata; prices are regional and change often, so store them as observations with a date</td><td data-label="Freshness">Price moves with promotions; model JSON carries its own timestamp</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>The URL is <code>/{locale}/{path}/</code> and the same path appears under up to 50 locales plus 104 hreflang values on a page. Dedup on the path after the locale, then keep one record per (path, locale). A game's real key is the Store SKU in <code>Product.sku</code> (format <code>UP3685-PPSA13465_00-…</code>); the slug is not stable, since a delisted game redirects to a category page (Probe Log row 9). <em>Inferred.</em> Basis: the two published sitemaps carry 152,111 locale URLs but only 5,721 distinct paths <span class="evidence inferred">inferred</span></p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>A page, with a game page as the useful special case: one description, one price, one SKU, a set of trailers. Error-code pages (601 in en-us) are the natural passage-level support corpus: each is one code with its fix steps.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Page to image is the <code>og:image</code> and <code>Product.image</code> URL; page to video is the <code>VideoObject.contentUrl</code> (a YouTube ID); page to commerce record is the <code>sku</code>. All three are in the page markup, so no extra crawl is needed to join them. No transcript or caption object is exposed.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>For a game, the JSON-LD name, price and SKU beat the page title, which carries marketing suffixes. The AEM model JSON is complete for editorial pages (224KB for Plus) but thin for game pages (8KB, no SKU), so use HTML for games and model JSON for editorial and support pages. The <code>llms.txt</code> Markdown twin is not usable until it returns a body.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>The sitemap gives no change signal. <em>Inferred.</em> Basis: no <code>lastmod</code> in any of the 65 children (Probe Log row 5), and <code>no-store</code> on every HTML response (row 1). Price changes with promotions, so price-bearing game pages need a faster cycle than support pages <span class="evidence inferred">inferred</span></p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Low: the content is first-party. The failure mode is staleness (1 of 23 random sitemap URLs was a redirect) and locale duplication, not manipulation.</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>The robots file disallows <code>*/search/?q*</code> and <code>*/?category*</code>, so result pages are not an ingestion path. The reserved <code>sitemap_gpdc.xml</code> for an on-site search vendor suggests the site's own search is built from a separate feed (<em>Basis:</em> the robots <code>Algolia Crawler</code> allow rule, Probe Log row 2) <span class="evidence inferred">inferred</span></p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Not measured. The path mix (601 error codes and 202 hardware-help pages against 1,788 game pages in en-us) shows what the site publishes, not what users search for.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> one page per (path, locale). Game pages carry a commerce record keyed by SKU; support pages are passages.</li>
+        <li><strong>Primary keys &amp; joins:</strong> path after the locale; <code>Product.sku</code> to store.playstation.com; <code>VideoObject.contentUrl</code> (YouTube ID); <code>og:image</code> URL.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) Sitemap index plus 65 children (66 requests, about 13MB uncompressed, no auth), then HTML of the 5.7K distinct paths in one locale each, about 5.7K requests. At the stated 5-second delay that is about 8 hours; the full 156K locale tree is 9 days and repeats the same paths under other locales. 2) <code>.model.json</code> for editorial and support pages, where page text is easier to parse than HTML. 3) JSON-LD on game pages for price, SKU, image and trailer. 4) Store host for ratings and full catalog, separately budgeted (Open Questions). Coverage ceiling on this host: about 156K URLs, 5.7K distinct pages.</li>
+        <li><strong>Recrawl cadence:</strong> game pages weekly with a diff on JSON-LD price; support and legal monthly; sitemap monthly for new paths, since no <code>lastmod</code> exists.</li>
+        <li><strong>Derivatives to generate:</strong> text embeddings from error-code pages and game descriptions; image embeddings from game key art; no ASR, since trailers are YouTube-hosted and the captions are not on this host.</li>
+        <li><strong>Demo to build:</strong> an error-code answer box: index the 601 en-us error-code pages as passages and answer a pasted code (such as CE-100008-9). The data is open, small and already in hand.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The <code>llms.txt</code> bars model training and dataset ingestion "without explicit permission". An index that stores page text for retrieval is a different use from training, but the line needs a legal read before any embedding corpus is built.</li>
+        <li>The Markdown twins advertised in <code>llms.txt</code> return empty 200s today, so a pipeline that trusts the file silently ingests nothing. The file is dated 2025-08-18 and the pages have moved on since.</li>
+        <li>The robots file has a 5-second delay and a named crawler allowlist for one sitemap. A tighter policy or an Akamai bot rule could close the open HTML without notice; the <code>www</code> edge is Akamai, which walls other hosts in this series.</li>
+        <li>Prices are regional and promotional. Treating a stored price as a fact, rather than as a dated observation, would serve stale answers.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf">Sony Group: FY2026 Q2 supplemental information</a> (published 2026-11-04) and <a href="https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonyspeech.pdf">Q2 FY2026 CFO remarks</a> (2026-11-05)</li>
+        <li><a href="https://sonyinteractive.com/en/our-company/business-data-sales/">Sony Interactive Entertainment: Business Data &amp; Sales</a>, as returned by search on 2026-12-20</li>
+        <li><a href="https://en.wikipedia.org/wiki/PlayStation_(console)">Wikipedia: PlayStation (console)</a> (launch date, secondary source)</li>
+        <li>First-hand: <code>www.playstation.com</code> robots.txt, llms.txt, sitemap index and 65 children, sampled HTML and <code>.model.json</code>, image.api.playstation.com, store.playstation.com (Probe Log)</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The marketing host and the Store are separate systems joined by the SKU. <em>Basis:</em> game-page JSON-LD carries <code>sku</code> <code>UP3685-PPSA13465_00-…</code>, which resolves as a product URL on store.playstation.com (HTTP 200, Probe Log row 12), while the playstation.com game <code>.model.json</code> contains no <code>sku</code> (row 10) <span class="evidence inferred">inferred</span></li>
+        <li>The front end is Akamai with an AEM publish tier behind it. <em>Basis:</em> <code>AkamaiGHost</code> and the <code>edgekey.net</code> CNAME on <code>www</code>, <code>x-dispatcher: AEMCS</code> on HTML (Probe Log row 1) <span class="evidence inferred">inferred</span></li>
+        <li>A Fastly layer also serves HTML. <em>Basis:</em> <code>x-served-by: cache-bfi-…</code> with an <code>x-timer</code> header, the format Fastly uses (Probe Log row 1); the CDN chain was not otherwise confirmed <span class="evidence inferred">inferred</span></li>
+        <li>The 15 language-stub sitemaps cover locales that lack a full tree. <em>Basis:</em> each stub holds 2 to 3 top-level paths per locale (<code>/ar-bh/ps5/</code>, <code>/bg-bg/games/</code>) while the 50 full trees hold 1,093 to 4,664 URLs (Probe Log row 5) <span class="evidence inferred">inferred</span></li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>What does <code>/sitemap_gpdc.xml</code> contain, and is it the feed behind on-site search? Follow the 301 with a normal user agent and read the target; this run saw only the 301 and did not impersonate the allowed crawler.</li>
+        <li>How large is the Store catalog, and what can be read from it? Follow the 301 from <code>store.playstation.com/sitemap.xml</code>, count product URLs, and sample 100 product pages for <code>basePrice</code>, rating count and review text. Budget it separately: the host has its own robots file.</li>
+        <li>Do the <code>.md</code> twins ever return content, for example only for named agents? Request the three tested URLs with a declared agent user agent and with <code>Accept: text/markdown</code> and compare lengths.</li>
+        <li>Do the site terms allow retrieval indexing, given the <code>llms.txt</code> training bar? Read the terms of use page and ask the <code>llms.txt</code> admin contact.</li>
+        <li>How many locales localize prices and descriptions, as opposed to translating the same record? Fetch the same game slug in 10 locales and diff the <code>Offer</code> and description fields.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
