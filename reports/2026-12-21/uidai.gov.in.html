@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>uidai.gov.in Site Profile - Site Wise</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <main class="report-shell">
+    <nav class="top-nav">
+      <a href="../../docs/index.html">Site Wise</a>
+      <span>2026-12-21</span>
+    </nav>
+
+    <header class="report-hero">
+      <p class="eyebrow">Daily Site Profile</p>
+      <h1>uidai.gov.in</h1>
+      <p class="lede">India's Aadhaar authority publishes about 104 English routes, PDF circulars and a monthly statistics dashboard, but refused every TLS handshake from a US exit.</p>
+      <div class="tag-row">
+        <span class="tag">Government</span>
+        <span class="tag">National ID</span>
+        <span class="tag">Live fetch walled, archive open</span>
+      </div>
+      <p class="muted">Evidence: <span class="evidence verified">verified</span> <span class="evidence inferred">inferred</span> (must state basis) <span class="evidence open">open</span> — conventions in the <a href="../../docs/methodology.html">methodology</a>.</p>
+    </header>
+
+    <section class="section-card">
+      <h2>Context</h2>
+      <p>uidai.gov.in is the public website of the Unique Identification Authority of India, the statutory body that issues and authenticates the 12-digit Aadhaar number. The site itself is small and informational: an explainer tree, forms and handbooks, legal documents, circulars, annual reports, a developer sandbox page and a statistics dashboard. The traffic-heavy actions (download Aadhaar, update address, order a PVC card, book an appointment) live on separate hosts behind OTP login, so they are not indexable content. The current site is a Next.js rebuild whose files come from a separate <code>backend.uidai.gov.in</code> host. The old site was Apache and served a language-selection page at the root until at least 2026-08-03 (Probe Log row 6).</p>
+      <p>The main finding for an index builder is access, not size. From a US exit, every <code>*.uidai.gov.in</code> host failed the TLS handshake (Probe Log row 1), and there is no sitemap file (row 4). Discovery therefore runs through the HTML Site Map page, and fetching runs through an in-India egress or an archive.</p>
+      <dl class="fact-list">
+        <div><dt>Host</dt><dd>uidai.gov.in</dd></div>
+        <div><dt>Canonical URL</dt><dd>https://uidai.gov.in/en/{slug} (canonical tag on all 5 sampled pages, Probe Log row 7)</dd></div>
+        <div><dt>Category</dt><dd>Government identity authority: informational site plus document library</dd></div>
+        <div><dt>Grouped hosts</dt><dd>myaadhaar.uidai.gov.in, myaadhaarbeta.uidai.gov.in (login services); backend.uidai.gov.in (files and images); bookappointment, tathya, career (all <code>*.uidai.gov.in</code>)</dd></div>
+        <div><dt>Owner</dt><dd>UIDAI, a statutory authority under the Ministry of Electronics and Information Technology (<a href="http://uidai.gov.in/en/about-uidai/unique-identification-authority-of-india.html">UIDAI About page</a>) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Founded / launched</dt><dd>Constituted by Planning Commission notification 2009-01-28; established as statutory authority 2016-07-12 under Section 11 of the Aadhaar Act (<a href="https://uidai.gov.in/images/E_UIDAI_Annual_Report_24-25.pdf">UIDAI Annual Report 2024-25, para 1.3</a>) <span class="evidence verified">verified</span></dd></div>
+        <div><dt>Business model</dt><dd>Government-funded. The site sells nothing, and ads or paid tiers were not observed in any captured page.</dd></div>
+        <div><dt>Scale anchor</dt><dd>145.69 Cr (1.46B) Aadhaar numbers generated, cumulative to Oct-2026 (Verified Metrics)</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Verified Metrics</h2>
+      <p class="muted">1 crore (Cr) = 10M. Dashboard figures were read from the archived dashboard page, whose footer says "Last Updated 11 Nov 2026" (Probe Log row 9).</p>
+      <dl class="fact-list">
+        <div>
+          <dt>Aadhaar numbers generated</dt>
+          <dd>145.69 Cr (1,456,900,410 cumulative) through Oct-2026; archive capture 2026-11-13 (<a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">UIDAI dashboard, archived</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Cross-check, earlier year</dt>
+          <dd>More than 141.80 Cr generated through 2025-03-31 (<a href="https://uidai.gov.in/images/E_UIDAI_Annual_Report_24-25.pdf">UIDAI Annual Report 2024-25, para 1.4.1</a>). The dashboard series gives 144.26 Cr for Mar-2026, so about 2.5 Cr in FY 2025-26, calculated by Site Wise <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Enrolment rate</dt>
+          <dd>24.6M new numbers over the 12 months Nov-2025 to Oct-2026; Oct-2026 alone 1.46M. Calculated by Site Wise from the monthly series in the same capture (<a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">dashboard</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Aadhaar updates</dt>
+          <dd>170.78 Cr cumulative at Oct-2026; 243.6M in the 12 months to Oct-2026 (calculated) (<a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">dashboard</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Authentications</dt>
+          <dd>19,050.81 Cr (190.5B) cumulative at Oct-2026. Oct-2026 monthly 2.44B, about 79M per day (calculated by Site Wise, 31 days) (<a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">dashboard</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>eKYC</dt>
+          <dd>2,752.41 Cr (27.5B) cumulative at Oct-2026; 6.09B in the 12 months to Oct-2026 (calculated) (<a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">dashboard</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Registered devices</dt>
+          <dd>2.49 Cr (24.9M) cumulative at Oct-2026 (<a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">dashboard</a>) <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>English routes</dt>
+          <dd>104 distinct internal English routes (and 16 <code>/hi</code> routes) on the Site Map page, archive capture 2026-11-13; calculated by Site Wise from Probe Log row 8 <span class="evidence verified">verified</span></dd>
+        </div>
+        <div>
+          <dt>Document hubs sampled</dt>
+          <dd>Circulars: 10 PDFs per page over 3 pages. Handbooks: 12 PDFs. Annual Reports: 6 PDFs. All captured 2026-11-13; counted from Probe Log row 10 <span class="evidence verified">verified</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section-card">
+      <h2>Probe Log</h2>
+      <p class="muted">First-hand observations made for this report (at least three; see the <a href="../../docs/methodology.html">probe playbook</a>). Live probes ran 2026-12-21. Rows 3 to 11 read Internet Archive captures (<code>id_</code> raw mode, paced under 10 requests a minute), and each row names the capture date.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Probe</th><th>Observation</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-21</td><td><code>curl -sI https://uidai.gov.in/</code> and 3 sibling hosts</td><td>Hosts: <code>uidai.gov.in</code>, <code>www</code>, <code>myaadhaar</code>, <code>resident</code>, plus <code>backend.uidai.gov.in</code>. None returns a response (curl code 000 for <code>backend…/get/files</code>, empty header output for the rest; <code>--tlsv1.2</code> changes nothing). A verbose run on the apex shows the proxy CONNECT succeed, then LibreSSL "sslv3 alert handshake failure". Port 80 returns 502 from the proxy. Controls: <code>https://www.google.com/</code> returns 200, and the exit country is US. The live site is unreachable from this exit</td></tr>
+            <tr><td>2026-12-21</td><td>DNS-over-HTTPS A records (1.1.1.1 resolver) plus APNIC RDAP</td><td><code>uidai.gov.in</code> resolves to 103.57.226.101 and 103.58.114.101; <code>backend</code> to 103.57.226.31 and 103.58.114.31; <code>myaadhaar</code> is a CNAME to <code>myaadhaar.uidai.gov.in.akadns.net</code> then 103.58.114.193. RDAP says both /24 blocks are named "UIDAI", country IN, organisation "Unique Identification Authority Of India". No CDN IPs on the apex or backend</td></tr>
+            <tr><td>2026-12-21</td><td>Wayback <code>id_</code> of <code>uidai.gov.in/robots.txt</code>, capture 2026-10-08</td><td>Body is 15 bytes: <code>User-Agent: *</code> and a blank line. No <code>Disallow</code>, no <code>Sitemap</code> line, no AI-crawler rules. The response carries a CSP that names <code>backend.uidai.gov.in</code>, <code>aadhaarmitra</code> and <code>aadhaarchatbotfrontend</code> subhosts, Bhashini, Clarity, UserWay and YouTube</td></tr>
+            <tr><td>2026-12-21</td><td>Wayback CDX for <code>/sitemap.xml</code>, <code>/en/sitemap.xml</code>, <code>/en/site-map</code></td><td>Apex <code>/sitemap.xml</code>: 3 latest captures (2026-04-10 to 2026-05-02) are 301 to <code>www.uidai.gov.in/en/sitemap.xml</code>. That target has 4 captures from 2026-04-01 to 2026-05-02, all 404. No XML sitemap was captured at any point. An HTML page at <code>/en/site-map</code> exists (row 8)</td></tr>
+            <tr><td>2026-12-21</td><td>Wayback <code>id_</code> headers, <code>www.uidai.gov.in/en/</code>, capture 2026-12-20</td><td>HTTP 200, gzip, <code>Cache-Control: public, max-age=30, stale-while-revalidate=60</code>, <code>X-Cache: HIT</code> with <code>Age: 11</code>, <code>Vary: rsc, next-router-state-tree…</code>, <code>X-Frame-Options: DENY</code>, HSTS. <code>/_next/static</code> assets confirm Next.js. Body 64,380 bytes compressed, 557,433 decompressed</td></tr>
+            <tr><td>2026-12-21</td><td>Wayback <code>id_</code> of <code>uidai.gov.in/</code>, capture 2026-08-03</td><td>Old Apache stack: <code>Server: Apache</code>, a "Language Selection" page, assets at <code>includes/bootstrap5_1_3.min.css</code>. The same root was still the language selector in August, while <code>www.uidai.gov.in/en/</code> already had 200 captures from 2026-01-05 (CDX; the framework of those early captures was not checked)</td></tr>
+            <tr><td>2026-12-21</td><td>Structured-data sample, 5 archived pages (home, dashboard, circulars, faq, site-map)</td><td>All 5 carry <code>&lt;meta name="robots" content="index, follow"&gt;</code>, a canonical on the apex host, and JSON-LD: <code>GovernmentOrganization</code> and <code>WebSite</code> on every page, <code>BreadcrumbList</code> on 4, <code>FAQPage</code> on 3 (home, circulars, faq). <code>og:type</code> is <code>article</code> and the title string repeats its suffix ("… | Government of India - Unique Identification Authority of India | Government of India"). The dashboard page has no <code>Dataset</code> markup</td></tr>
+            <tr><td>2026-12-21</td><td>Parse <code>/en/site-map</code>, capture 2026-11-13</td><td>400,986 bytes. 104 distinct English routes and 16 <code>/hi</code> routes after dropping fragments. Internal English hrefs have no <code>/en</code> prefix (for example <code>/about-aadhaar</code>). Five hrefs use a literal <code>base:</code> scheme (<code>base:aadhaar-act</code>, <code>base:aadhaar-dashboard</code>, 3 PDFs). 17 absolute links go to 6 <code>*.uidai.gov.in</code> hosts, all login or file hosts. Press, photo and video hubs are linked from the page, but the archive lacks them (row 11)</td></tr>
+            <tr><td>2026-12-21</td><td>Extract chart data from <code>/en/aadhaar-dashboard</code>, capture 2026-11-13</td><td>Page footer: "Published on 11 May 2026", "Last Updated 11 Nov 2026", "Owner: TC". The Next.js flight payload holds 5 series (enrolment, update, auth, ekyc, devices), each 12 months Nov-2025 to Oct-2026 with <code>monthly</code> and <code>cumulative</code> values. The subtitle says "FY 2025-26" although the series ends Oct-2026. The Oct-2026 cumulative enrolment (1,456,900,410) matches the 145.69 Cr tile. A ".csv" button exists, but its URL is not in the HTML</td></tr>
+            <tr><td>2026-12-21</td><td>Parse document hubs <code>/en/circulars</code>, <code>/handbooks</code>, <code>/annual-reports</code>, capture 2026-11-13</td><td>Each item shows Doc Type, Size and Uploaded On; all 28 items are PDF. Circulars: 10 items on page 1, pagination "1 2 3", sizes 123.53 KB to 2.04 MB, newest uploaded 18-09-2026, oldest on page 1 05-04-2023. Handbooks: 12 items, 11 languages, newest 18-09-2022. Annual Reports: 3 years x English and Hindi. File URLs follow <code>backend.uidai.gov.in/get/files/media/document/YYYY-MM/name.pdf</code>. Items uploaded in 2023 sit in a <code>2026-05</code> folder</td></tr>
+            <tr><td>2026-12-21</td><td>Archive coverage: 12 hub pages requested at 2026-11-13, plus CDX for 3 more</td><td>HTTP 200 for dashboard, circulars, handbooks, annual-reports and faq (5 of 12). HTTP 404 in the archive for notifications, press-releases, videos, photos, parliament-questions, aadhaar-in-media and tenders; CDX shows no 200 for <code>press-releases</code>, <code>aadhaar-act</code> or <code>videos</code>. The archive is a partial mirror, so a 404 here is not proof the live page is absent</td></tr>
+            <tr><td>2026-12-21</td><td>Wayback CDX prefix query over <code>backend.uidai.gov.in/get/files/media/document/</code> (2 tries) and a PDF fetch</td><td>First try returned the "Internet Archive: Temporarily Offline" page, the second a 504. A direct <code>id_</code> fetch of one 2026-09 circular PDF returned a 404 HTML page. The PDF corpus size could not be measured</td></tr>
+            <tr><td>2026-12-21</td><td>Web-search index sample (Parallel Search, 2 queries)</td><td>An external crawler holds live-site text for <code>/en/aadhaar-act</code> and <code>/en/right-to-information</code>, plus 5 legacy <code>uidai.gov.in/images/*.pdf</code> files (annual reports 2017-18, 2018-19, 2024-25, a 2026 handbook, the 2009 notification) and one legacy <code>/en/about-uidai/….html</code> page. The legacy and new file paths coexist in outside indexes</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Access Matrix</h2>
+      <p class="muted">Live fetches are untested from India, so "best path" means the path that worked in these probes. Counts are lower bounds from the captured hubs.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modality</th><th>Objects &amp; est. count</th><th>Best legitimate path</th><th>Auth &amp; quota</th><th>License / display</th><th>Freshness</th></tr></thead>
+          <tbody>
+            <tr><td>Text (HTML pages)</td><td>104 English routes, mirrored under <code>/hi</code> (16 seen); some are hubs, some content (Probe Log row 8)</td><td>Discover from <code>/en/site-map</code> (no XML sitemap, row 4). Fetch from an India egress or from the archive (rows 5, 8)</td><td>None observed; robots.txt allows all (row 3). A US exit cannot connect (row 1)</td><td>Terms not read (open, see Open Questions)</td><td>Footer "Last Updated" per page, for example 2026-06-30 on circulars and 2026-11-11 on the dashboard (rows 9, 10)</td></tr>
+            <tr><td>Structured entities</td><td>5 national counters + 60 monthly points (5 series x 12 months); organisation and FAQ JSON-LD (row 7)</td><td>Parse the inline flight payload of <code>/en/aadhaar-dashboard</code>; the ".csv" button is a second path, but its URL is not exposed (row 9)</td><td>None</td><td>Government statistics; reuse terms not read</td><td>Monthly; the 2026-11-13 capture ends at Oct-2026</td></tr>
+            <tr><td>Documents (PDF)</td><td>At least 28 listed in 3 hubs; circulars alone span 3 pages (row 10). Site-wide count open</td><td>Hub pages list title, size, date and a <code>backend.uidai.gov.in/get/files/media/document/…</code> URL. The same files may also exist under legacy <code>/images/</code> (row 12)</td><td>None observed; the backend host also fails TLS from a US exit (row 1)</td><td>Open (see Open Questions); text is government policy, many with 2 language versions</td><td>Circulars: newest upload 2026-09-18. Handbooks static since 2022 (row 10)</td></tr>
+            <tr><td>Images</td><td>The 2026-12-20 home capture references 56 distinct image URLs (webp, svg) on the backend host; a Photos hub is listed, count open</td><td>Collect from page markup, as the Photos hub was not archived (row 11)</td><td>As above</td><td>Open</td><td>Folders named by month: <code>2026-04</code>, <code>2026-05</code> and <code>2026-06</code> on the home page</td></tr>
+            <tr><td>Video</td><td>YouTube embeds; thumbnails are re-hosted as <code>…_maxresdefault.webp</code> on the backend host. A Videos hub is listed, count open</td><td>YouTube channel (linked as <code>youtube.com/user/AadhaarUID</code>) with its official API or oEmbed; the site holds no video files in the pages sampled</td><td>YouTube Data API quota applies; not probed</td><td>YouTube terms; not probed</td><td>Open</td></tr>
+            <tr><td>Audio, comments, reviews</td><td>None found among the 104 routes</td><td>Not applicable. Grievance filing is a login flow on <code>myaadhaar</code> (row 8)</td><td>OTP login</td><td>Do not index</td><td>Not applicable</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Retrieval Notes (site-specific deltas)</h2>
+      <div class="subgrid">
+        <div>
+          <h4>Identifier &amp; dedup</h4>
+          <p>Canonical is the apex host with an <code>/en</code> or <code>/hi</code> prefix (row 7), but the archive serves the same content at <code>www.</code>, so merge both hosts. Fold every legacy <code>/images/*.pdf</code> and the new <code>backend…/media/document/YYYY-MM/*.pdf</code> into one record by content hash, since both appear in outside indexes (row 12). The <code>YYYY-MM</code> folder is not the document date. <span class="evidence inferred">inferred</span> Basis: circulars uploaded in 2023 sit in a <code>2026-05</code> folder (row 10), which looks like the migration month.</p>
+        </div>
+        <div>
+          <h4>Retrieval unit</h4>
+          <p>One PDF is the unit for the library, with the hub's title, size and "Uploaded On" attached. For the dashboard the unit is one metric-month. Explainer pages are short, so page level is enough.</p>
+        </div>
+        <div>
+          <h4>Cross-modal joins</h4>
+          <p>Hub item to PDF is by URL and is stable within a month folder. Video-to-page join is the YouTube ID, which survives in the backend thumbnail file name (<code>0PAbudU2X1A_maxresdefault.webp</code>). Hindi-to-English joins are by route slug, since 16 of 104 slugs were seen under <code>/hi</code> and the rest are untested.</p>
+        </div>
+        <div>
+          <h4>Authoritative content field</h4>
+          <p>For counts, the dashboard payload beats prose on other pages. Its tile, series and cumulative values agree (row 9). The subtitle "FY 2025-26" is wrong for a series ending Oct-2026, so trust the month labels. Translations beyond Hindi are done client-side by Bhashini machine translation, which the footer calls experimental. Index source-language text only.</p>
+        </div>
+        <div>
+          <h4>Freshness &amp; recrawl</h4>
+          <p>Pages carry a "Last Updated" stamp, which is a cheap change signal in place of a sitemap <code>lastmod</code>. The home page is cached for 30 seconds at the edge (row 5), so refetching more often gains nothing.</p>
+        </div>
+        <div>
+          <h4>Quality &amp; spam</h4>
+          <p>Low spam risk: single publisher, no user content. The defects are in crawlability. Five <code>base:</code> hrefs cannot be followed by a link extractor, internal hrefs lack the locale prefix (row 8), and the page title repeats its suffix (row 7).</p>
+        </div>
+        <div>
+          <h4>Internal vs external search</h4>
+          <p>Whether on-site search exists is open; none was seen in the captured markup. People who want the downloads and updates leave for the <code>myaadhaar</code> login host, so most of the demand is outside the indexable site. Aadhaar queries are mostly "how do I" questions, and the FAQ JSON-LD is shaped for them.</p>
+        </div>
+        <div>
+          <h4>User query profile</h4>
+          <p>Task and status queries ("download Aadhaar", "check status", "update address") resolve to transactional hosts, not to this corpus. The corpus serves policy lookups: circular text, charges, handbooks and statistics.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Indexing Plan</h2>
+      <ul>
+        <li><strong>Retrieval unit:</strong> page for explainers; PDF (with page-level chunks) for the library; metric-month row for the dashboard.</li>
+        <li><strong>Primary keys &amp; joins:</strong> canonical URL (apex, locale-prefixed); PDF content hash; hub item title plus Uploaded On; metric name plus month label.</li>
+        <li><strong>Ingestion paths, ranked:</strong> 1) India-egress crawl seeded from <code>/en/site-map</code> and the 3+ document hubs: no auth, robots allows all, ceiling about 104 routes plus the PDF library. 2) Archive replay of <code>id_</code> captures for history and for what the live wall hides: free, but only 5 of 12 hubs sampled were captured and it throttles. 3) Third-party search-index snapshot as a gap check: it shows content the archive lacks, but gives no freshness control.</li>
+        <li><strong>Recrawl cadence:</strong> dashboard monthly (the 2026-11-13 capture shows Last Updated 11 Nov); circulars and notifications weekly; explainers and handbooks quarterly.</li>
+        <li><strong>Derivatives to generate:</strong> PDF text extraction (OCR for scanned legal documents, since the 2009 notification is a scan), language ID for the 11 handbook editions, a time-series table from the dashboard.</li>
+        <li><strong>Demo to build:</strong> a dashboard-series extractor that reads the flight payload and answers "how many authentications in month X", checked against the tile totals as in row 9.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Risks to the Index</h2>
+      <ul>
+        <li>The connection wall decides who can build this index at all. A crawler outside India may get nothing live, so a US-run index would depend on the archive and on outside snapshots.</li>
+        <li>The site was rebuilt in 2026 and its file paths changed from <code>/images/</code> to <code>backend…/get/files/media/</code>. Another migration would break stored URLs, so key on content hash.</li>
+        <li>The dashboard exists only inside a rendering payload with no stable data URL, so a front-end change can silently remove it.</li>
+        <li>The login hosts hold personal identity data. Keep them out of scope even if a crawler could reach them.</li>
+      </ul>
+    </section>
+
+    <section class="section-card">
+      <h2>Source Notes</h2>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/aadhaar-dashboard">UIDAI Aadhaar Dashboard, Internet Archive capture 2026-11-13</a> (dashboard figures, Probe Log row 9)</li>
+        <li><a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/site-map">UIDAI Site Map, Internet Archive capture 2026-11-13</a> (row 8)</li>
+        <li><a href="https://web.archive.org/web/20261113092505/https://www.uidai.gov.in/en/circulars">UIDAI Circulars hub, Internet Archive capture 2026-11-13</a> (row 10)</li>
+        <li><a href="https://uidai.gov.in/images/E_UIDAI_Annual_Report_24-25.pdf">UIDAI Annual Report 2024-25</a> (141.80 Cr through 2025-03-31, constitution history), read through search-engine excerpts, not fetched by Site Wise</li>
+        <li><a href="http://uidai.gov.in/en/about-uidai/unique-identification-authority-of-india.html">UIDAI About page (legacy URL)</a> (ownership, 2016-07-12 date), read through search-engine excerpts</li>
+        <li><a href="https://uidai.gov.in/en/aadhaar-act">The Aadhaar Act page</a> (Section 11 text), read through search-engine excerpts</li>
+      </ul>
+      <h3>Inferences</h3>
+      <ul>
+        <li>The connection failure is a network-level or geographic restriction on the origin, not a bot rule on one path. <em>Basis:</em> the handshake failed on 5 of 5 hosts (apex, <code>www</code>, <code>myaadhaar</code>, <code>resident</code>, <code>backend</code>) while Google answered through the same proxy (row 1), and all addresses sit in UIDAI-registered netblocks (row 2). <span class="evidence inferred">inferred</span></li>
+        <li>The site was never given an XML sitemap during the 2026 rebuild. <em>Basis:</em> 3 captures of the apex path redirect to a <code>/en/sitemap.xml</code> that was 404 in 4 captures between 2026-04-01 and 2026-05-02, and robots.txt carries no <code>Sitemap</code> line (rows 3, 4). <span class="evidence inferred">inferred</span></li>
+        <li>The unprefixed internal hrefs on the English Site Map page are rewritten by the framework at runtime or resolve by redirect. <em>Basis:</em> the same archive crawl captured <code>/en/circulars</code> and <code>/en/handbooks</code> with 200, and the English pages reference slugs such as <code>/circulars</code> (row 8), but no unprefixed URL was fetched. <span class="evidence inferred">inferred</span></li>
+      </ul>
+      <h3>Open Questions</h3>
+      <ul>
+        <li>Is the TLS refusal geographic or reputational? Re-run the row 1 command from an India-region VM and from a second non-India network and compare.</li>
+        <li>How many PDFs does the library hold? Page every document hub from an India egress, or rerun the archive CDX prefix query on <code>backend…/media/document/</code> once the archive recovers.</li>
+        <li>What are the reuse terms? Fetch and read the "Website Policies" page (<code>/en/website-policies</code>), which could not be fetched from here.</li>
+        <li>Where is the dashboard CSV, and does "generated" include deactivated numbers? Open the ".csv" button's network request, and compare with the annual report definition.</li>
+        <li>How big are the press-release, photo, video, notification and tender hubs? They were not archived (row 11); count them from the live pages.</li>
+        <li>Does an unprefixed route like <code>/about-aadhaar</code> redirect to <code>/en/about-aadhaar</code>? Fetch it from an India egress and read the status and <code>Location</code>.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
