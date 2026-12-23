@@ -100,6 +100,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (),
         "note": "Thread pages and sitemaps (detail.chiebukuro.yahoo.co.jp) are analyzed together with the top host as Yahoo!知恵袋.",
     },
+    "cloud.microsoft": {
+        "match_hosts": ("office.com",),
+        "match_suffixes": (".cloud.microsoft",),
+        "note": "Microsoft 365 app subdomains (word., excel., outlook., etc.) and office.com, which 301s to m365.cloud.microsoft, are analyzed together as cloud.microsoft.",
+    },
     "espncricinfo.com": {
         "match_hosts": ("cricinfo.com",),
         "match_suffixes": (),
