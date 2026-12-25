@@ -105,6 +105,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (".cloud.microsoft",),
         "note": "Microsoft 365 app subdomains (word., excel., outlook., etc.) and office.com, which 301s to m365.cloud.microsoft, are analyzed together as cloud.microsoft.",
     },
+    "savefrom.net": {
+        "match_hosts": ("en1.savefrom.net",),
+        "match_suffixes": (),
+        "note": "The apex 302s to en1.savefrom.net, which serves the tool pages; analyzed together as SaveFrom.",
+    },
     "espncricinfo.com": {
         "match_hosts": ("cricinfo.com",),
         "match_suffixes": (),
