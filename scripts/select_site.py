@@ -105,6 +105,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (".cloud.microsoft",),
         "note": "Microsoft 365 app subdomains (word., excel., outlook., etc.) and office.com, which 301s to m365.cloud.microsoft, are analyzed together as cloud.microsoft.",
     },
+    "gismeteo.ru": {
+        "match_hosts": ("gismeteo.by", "gismeteo.kz"),
+        "match_suffixes": (),
+        "note": "The Belarus and Kazakhstan hosts reuse the same place IDs (hreflang alternates) and are analyzed together as Gismeteo.",
+    },
     "savefrom.net": {
         "match_hosts": ("en1.savefrom.net",),
         "match_suffixes": (),
