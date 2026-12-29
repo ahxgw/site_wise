@@ -56,9 +56,9 @@ AGGREGATED_HOSTS = {
         "note": "Locale subdomains (es., it., etc.) are analyzed together as Pornhub.",
     },
     "xhamster.com": {
-        "match_hosts": ("xhamster.desi",),
+        "match_hosts": ("xhamster.desi", "amp.xhamster.com"),
         "match_suffixes": (),
-        "note": "The xhamster.desi mirror serves the same video ID space and xhcdn.com assets, so it is analyzed together as xHamster.",
+        "note": "The xhamster.desi mirror serves the same video ID space and xhcdn.com assets, and amp.xhamster.com 302s to the apex, so they are analyzed together as xHamster.",
     },
     "yelp.com": {
         "match_hosts": ("m.yelp.com",),
@@ -104,6 +104,11 @@ AGGREGATED_HOSTS = {
         "match_hosts": ("office.com",),
         "match_suffixes": (".cloud.microsoft",),
         "note": "Microsoft 365 app subdomains (word., excel., outlook., etc.) and office.com, which 301s to m365.cloud.microsoft, are analyzed together as cloud.microsoft.",
+    },
+    "eci.gov.in": {
+        "match_hosts": (),
+        "match_suffixes": (".eci.gov.in",),
+        "note": "Service subdomains (results., voters., electoralsearch., affidavit., ecinet., etc.) are analyzed together as the Election Commission of India.",
     },
     "gismeteo.ru": {
         "match_hosts": ("gismeteo.by", "gismeteo.kz"),
