@@ -110,6 +110,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (".eci.gov.in",),
         "note": "Service subdomains (results., voters., electoralsearch., affidavit., ecinet., etc.) are analyzed together as the Election Commission of India.",
     },
+    "onlyfans.com": {
+        "match_hosts": ("of.tv",),
+        "match_suffixes": (".onlyfans.com",),
+        "note": "Service subdomains (blog., store., start., etc.) and of.tv, the company's free video service, are analyzed together as OnlyFans.",
+    },
     "gismeteo.ru": {
         "match_hosts": ("gismeteo.by", "gismeteo.kz"),
         "match_suffixes": (),
