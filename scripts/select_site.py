@@ -115,6 +115,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (".onlyfans.com",),
         "note": "Service subdomains (blog., store., start., etc.) and of.tv, the company's free video service, are analyzed together as OnlyFans.",
     },
+    "vk.com": {
+        "match_hosts": ("vk.ru", "m.vk.ru", "m.vk.com", "id.vk.ru", "id.vk.com"),
+        "match_suffixes": (),
+        "note": "vk.ru serves the same product and robots.txt as vk.com; the mobile and login hosts are analyzed together as VKontakte. VK Video (vkvideo.ru) stays a separate target.",
+    },
     "gismeteo.ru": {
         "match_hosts": ("gismeteo.by", "gismeteo.kz"),
         "match_suffixes": (),
