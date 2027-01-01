@@ -125,6 +125,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (),
         "note": "The Belarus and Kazakhstan hosts reuse the same place IDs (hreflang alternates) and are analyzed together as Gismeteo.",
     },
+    "softonic.com": {
+        "match_hosts": ("en.softonic.com",),
+        "match_suffixes": (),
+        "note": "The English host (en.softonic.com) serves the same program catalogue and is covered by the softonic.com report; analyzed together as Softonic.",
+    },
     "savefrom.net": {
         "match_hosts": ("en1.savefrom.net",),
         "match_suffixes": (),
