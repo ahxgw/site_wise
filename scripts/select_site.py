@@ -110,6 +110,11 @@ AGGREGATED_HOSTS = {
         "match_suffixes": (".eci.gov.in",),
         "note": "Service subdomains (results., voters., electoralsearch., affidavit., ecinet., etc.) are analyzed together as the Election Commission of India.",
     },
+    "uptodown.com": {
+        "match_hosts": (),
+        "match_suffixes": (".uptodown.com",),
+        "note": "Language hosts (en., br., id., etc.) and per-app subdomains ({app}.{lang}.uptodown.com) serve one catalogue and are analyzed together as Uptodown.",
+    },
     "onlyfans.com": {
         "match_hosts": ("of.tv",),
         "match_suffixes": (".onlyfans.com",),
